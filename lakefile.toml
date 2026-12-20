@@ -22,3 +22,16 @@ name = "Solution"
 
 [[lean_lib]]
 name = "Challenge"
+
+[[lean_lib]]
+name = "WindowRows"
+
+[[lean_lib]]
+name = "Extra"
+globs = ["Extra.+"]
+
+[[lean_lib]]
+name = "AdditionalShifts"
+
+[[lean_lib]]
+name = "FactorEqualityLower"

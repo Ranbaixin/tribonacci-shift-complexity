@@ -1,4 +1,4 @@
-# Exact state complexity of the first 33 shifts of the Tribonacci word
+# State complexity of Tribonacci shifts and equality of factors
 
 Let $r$ be the fixed point beginning in 0 of the substitution $0\mapsto01$, $1\mapsto02$, $2\mapsto0$. Let $s(c)$ count the minimum number of live states in a partial deterministic finite automaton with output computing $r(n+c)$. Inputs are most-significant-digit-first Tribonacci numerals, with weights 1, 2, 4 and their three-term recurrence. Leading zeros are allowed, the empty word represents zero, and inputs containing 111 have undefined output. The initial state counts. The undefined sink is implicit.
 
@@ -20,3 +20,17 @@ With the pinned Lean and Mathlib dependencies, run `lake exe cache get` followed
 The underlying question about shifts is Problem 6 in §4.2 of Delaram Moradi’s thesis. The result here is a finite range in the specified input convention. The growth of $s(c)$ for unbounded $c$ remains outside the theorem. Mousavi and Shallit describe the Tribonacci numeration system and the word. [Moradi’s thesis](https://uwspace.uwaterloo.ca/items/a27e121a-60a5-4fb0-8eec-6181f51164f1) · [Mousavi and Shallit](https://arxiv.org/abs/1407.5841)
 
 Ranbaixin maintains this project. OpenAI Codex developed the Lean argument, generated the finite certificates, and ran verification under the maintainer’s direction. The proof is available under the MIT license.
+
+## Supplementary theorems
+
+The six entries below correspond to successive weights in the Tribonacci numeration system. They use the input convention and the all-input minimality specification described above. The upper bounds come with substitution-window invariants and the lower bounds with reaching words and separating suffixes.
+
+| Shift | 44 | 81 | 149 | 274 | 504 | 927 |
+|---|---:|---:|---:|---:|---:|---:|
+| Minimum live states | 44 | 65 | 90 | 106 | 150 | 200 |
+
+[AdditionalShifts.lean](AdditionalShifts.lean) collects these six exact counts. [WindowRows.lean](WindowRows.lean) lets the kernel check a table in intervals. The generated modules share repeated factors and use the same semantic correctness and minimality theorems as the first 33 entries. Running `python3 generate_weights.py` regenerates the supplementary tables and proofs.
+
+[FactorEqualityLower.lean](FactorEqualityLower.lean) gives a separate lower bound for the three-track factor-equality language in binary, most-significant digit first, with common leading zeroes allowed. For each odd $p\ge 3$, the indicator of multiples of $p$ has a $p$-state residue machine. A partial recognizer for its factor-equality language needs at least $p^2$ live states. The empty-length factor makes all $p^2$ selected prefixes live. Single-symbol factor comparisons distinguish their two position residues. Consequently for input machines of at most $m$ states, every $m\ge3$ admits an example requiring at least $(m-1)^2$ live states. This is an elementary lower bound for Problem 4. The proof leaves a gap to the published general upper bound. The project makes no priority claim. [Moradi, §4.2](https://hdl.handle.net/10012/23044) · [Moradi and coauthors, integer-base version](https://arxiv.org/abs/2512.10017v5)
+
+To build both supplementary modules and replay their local dependencies, restore the pinned Mathlib cache and run `python3 replay_supplement.py --jobs 4`. The command emits a JSON receipt containing the commit, kernel replays and axioms. The programs can run on CPUs. Ranbaixin maintains this supplement. OpenAI Codex implemented and checked its Lean proofs under the maintainer’s direction.
