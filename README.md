@@ -20,3 +20,7 @@ With the pinned Lean and Mathlib dependencies, run `lake exe cache get` followed
 The underlying question about shifts is Problem 6 in §4.2 of Delaram Moradi’s thesis. The result here is a finite range in the specified input convention. The growth of $s(c)$ for unbounded $c$ remains outside the theorem. Mousavi and Shallit describe the Tribonacci numeration system and the word. [Moradi’s thesis](https://uwspace.uwaterloo.ca/items/a27e121a-60a5-4fb0-8eec-6181f51164f1) · [Mousavi and Shallit](https://arxiv.org/abs/1407.5841)
 
 Ranbaixin maintains this project. OpenAI Codex developed the Lean argument, generated the finite certificates, and ran verification under the maintainer’s direction. The proof is available under the MIT license.
+
+## Independent classical benchmark
+
+`lake build ThueMorseOverlap` checks Thue’s overlap-free theorem for the sequence of binary digit-sum parities. For every starting position and positive period, the two factors of length one more than the period differ somewhere. This is the predicate used by the Walnut tutorial. The proof descends on even periods. For an odd period the factors would have to alternate across an odd-length interval and agree at its endpoints. [Walnut tutorial](https://cs.uwaterloo.ca/~shallit/walnut.html)
