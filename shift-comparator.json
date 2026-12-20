@@ -1,0 +1,22 @@
+{
+  "challenge_module": "ShiftChallenge",
+  "solution_module": "ShiftSolution",
+  "theorem_names": [
+    "Tribonacci.Shift33.exact_count"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "external_kernels": {
+    "con-ron": [
+      "con-ron",
+      "--verified",
+      "--jobs=1"
+    ],
+    "nanoda": [
+      "nanoda_bin"
+    ]
+  }
+}
