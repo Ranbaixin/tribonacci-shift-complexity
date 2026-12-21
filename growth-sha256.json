@@ -1,0 +1,14 @@
+{
+  "TribonacciSpec.lean": "256928ba682846af305fa59aba5fb6e4ada8fefbad1419e1b65e285043dd3bd0",
+  "ResidualLayers.lean": "b8a0e9434ee20b8e1f91e7704e75fb462b61d8a28b3b5b2c3cc217887bd81134",
+  "ShiftCut.lean": "d882d43628e69ea92bb88eb913e9cd87803ae22be040b074dc39f6df6d0ebee2",
+  "Growth.lean": "7a6962e4e273cffd0255cabc773912f6130121a179c7e8d47d8ffdd6327b32bc",
+  "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
+  "lakefile.toml": "3e9ecf487dcedd75dfd6eda43e7d82a7a0d7317f370ea867be8e364017457514",
+  "lake-manifest.json": "f1912e56b19a2822dd282635c566f7310bfe331e2388a8e8d0b9de6156740129",
+  "growth.json": "8d61b2bef22c39c6e7e84ac1ba1af85ac03081ddc15c547ed759c3f3d9175672",
+  "GrowthChallenge.lean": "9c51b8a19558959151ca6f9033c85933944314f9800a0df23d9de4e7810f52da",
+  "GrowthSolution.lean": "9b71def0b0d6c590124eddf2243d386aa32051609a2d5052d04bbe026da8706c",
+  "growth-comparator.json": "fda556a6b5a7cffe9dc71aef402a8c5bd524a34831fd81d4c81045f43be2dc05",
+  "growth_audit.py": "01fdf6504f06e89206fb4f56c0b3b3316429a4db2a4482a395233bf54ec3c5cf"
+}

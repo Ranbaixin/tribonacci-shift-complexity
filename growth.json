@@ -1,0 +1,22 @@
+{
+  "id": "growth",
+  "priority": 1,
+  "role": "aux",
+  "kind": "lemma",
+  "repository": "tribonacci-shift-complexity",
+  "source": "5bd53a7a0236dd1152188a89e456fd9d1bf91b8f",
+  "claim": "For every natural shift c and k with c at least 2^k, every n-state partial MSD Tribonacci machine correct on all words has n at least 2k+5. More precisely the same bound holds for c greater than the sum of the first k weights. Empty input and leading zeros allowed, undefined exactly on illegal words. The sink is excluded.",
+  "modules": [
+    "TribonacciSpec",
+    "ResidualLayers",
+    "ShiftCut",
+    "Growth"
+  ],
+  "theorems": [
+    "Tribonacci.Growth.logarithmic",
+    "Tribonacci.Growth.lower",
+    "Tribonacci.Growth.triple",
+    "Tribonacci.Growth.last_split",
+    "Tribonacci.Growth.spell"
+  ]
+}

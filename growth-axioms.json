@@ -1,0 +1,27 @@
+{
+  "Tribonacci.Growth.logarithmic": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Tribonacci.Growth.lower": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Tribonacci.Growth.triple": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Tribonacci.Growth.last_split": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "Tribonacci.Growth.spell": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "challenge_module": "GrowthChallenge",
+  "solution_module": "GrowthSolution",
+  "theorem_names": [
+    "Tribonacci.Growth.logarithmic",
+    "Tribonacci.Growth.lower"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "external_kernels": {
+    "con-ron": [
+      "con-ron",
+      "--verified",
+      "--jobs=1"
+    ],
+    "nanoda": [
+      "nanoda_bin"
+    ]
+  }
+}
