@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+type: software
+message: Please cite this version using its title, author and version.
+title: Quartic state complexity of factor equality for periodic markers
+abstract: In any integer base k >= 2, mark the multiples of k^s, where s >= 0. The
+  minimal generator has s+1 states. Every partial deterministic factor comparator
+  has at least s(s-1)^2(s-2)/6 states, and a total one exists with 8192(s+1)^4 states.
+  Inputs are synchronous, padded and read most significant digit first. For every
+  purely periodic word a correct partial comparator can be completed on the same states.
+version: 5.5.0-rc.8723aa41f5
+authors:
+- family-names: Ranbaixin
+license: MIT
+keywords:
+- Lean 4
+- discrete mathematics
+- formal verification
+references:
+- type: software
+  title: Lower bounds for comparing factors of automatic sequences
+  url: https://github.com/Ranbaixin/tribonacci-shift-complexity/tree/a1b3b43518e3854410e6395f62e6b143078d0b93/results/factor-lower
+  authors:
+  - family-names: Ranbaixin

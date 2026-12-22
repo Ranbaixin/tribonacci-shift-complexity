@@ -1,0 +1,26 @@
+{
+  "access_right": "open",
+  "creators": [
+    {
+      "name": "Ranbaixin"
+    }
+  ],
+  "description": "In any integer base k >= 2, mark the multiples of k^s, where s >= 0. The minimal generator has s+1 states. Every partial deterministic factor comparator has at least s(s-1)^2(s-2)/6 states, and a total one exists with 8192(s+1)^4 states. Inputs are synchronous, padded and read most significant digit first. For every purely periodic word a correct partial comparator can be completed on the same states.",
+  "keywords": [
+    "Lean 4",
+    "discrete mathematics",
+    "formal verification"
+  ],
+  "language": "eng",
+  "license": "mit",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/Ranbaixin/tribonacci-shift-complexity/tree/a1b3b43518e3854410e6395f62e6b143078d0b93/results/factor-lower",
+      "relation": "isDerivedFrom",
+      "resource_type": "software"
+    }
+  ],
+  "title": "Quartic state complexity of factor equality for periodic markers",
+  "upload_type": "software",
+  "version": "5.5.0-rc.8723aa41f5"
+}

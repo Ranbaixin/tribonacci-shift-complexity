@@ -1,0 +1,15 @@
+{
+  "challenge_module": "MarkerChallenge",
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "solution_module": "Quartic",
+  "theorem_names": [
+    "FactorBound.PowerTests.generator_minimum",
+    "FactorBound.PowerTests.quartic",
+    "FactorBound.PowerTests.upper",
+    "FactorBound.Live.totalize"
+  ]
+}

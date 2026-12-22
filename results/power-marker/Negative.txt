@@ -1,0 +1,38 @@
+import Quartic
+
+namespace FactorBound
+
+namespace PowerTests
+variable {k : ℕ} (hk : 2 ≤ k)
+include hk in
+example (s : ℕ) :
+    IsLeast {m : ℕ | ∃ (q : Fin m) (δ : Fin m → Fin k → Fin m) (τ : Fin m → Bool),
+           Generates (mark (k^s)) q δ τ} (s+2) :=
+  generator_minimum hk s
+
+example (k s : ℕ) (hk : 2 ≤ k)
+    (r : ℕ) (q : Fin r) (f : Fin r → Col k → Option (Fin r)) (out : Fin r → Bool)
+    (correct : ∀ w, accepts q f out w ↔ equalAt (mark (k^s)) (w.foldl extend initial)) :
+    s*(s-1)^2*(s-2) ≤ 5*r :=
+  quartic k s hk r q f out correct
+
+example (k s : ℕ) (hk : 2 ≤ k) :
+    let N := 8191 * (s+1)^4
+    ∃ (start : Fin N) (step : Fin N → Col k → Fin N) (out : Fin N → Bool),
+      ∀ w : List (Col k), out (w.foldl step start) = true ↔
+        equalAt (mark (k^s)) (w.foldl extend initial) :=
+  upper k s hk
+end PowerTests
+
+namespace Live
+variable {k n p : ℕ} {A : Type} (hk : 2 ≤ k)
+include hk in
+example (h : ℕ → A) (hp : 0 < p) (per : ∀ i, h (i+p) = h i)
+    (start : Fin n) (f : Fin n → Col k → Option (Fin n)) (out : Fin n → Bool)
+    (correct : ∀ w, accepts start f out w ↔ equalAt h (w.foldl extend initial)) :
+    ∃ g : Fin n → Col k → Fin n,
+      (∀ u d z, g u d = z) ∧
+      ∀ w : List (Col k), out (w.foldl g start) = true ↔ equalAt h (w.foldl extend initial) :=
+  totalize hk h hp per start f out correct
+end Live
+end FactorBound

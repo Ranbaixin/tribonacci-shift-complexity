@@ -1,0 +1,73 @@
+{
+  "axioms": [
+    "'FactorBound.PowerTests.generator_minimum' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'FactorBound.PowerTests.quartic' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'FactorBound.PowerTests.upper' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'FactorBound.Live.totalize' depends on axioms: [propext, Quot.sound]"
+  ],
+  "checks": [
+    "clean build",
+    "leanchecker per module",
+    "Comparator",
+    "con-ron --verified",
+    "NanoDa",
+    "Lean kernel",
+    "axiom audit",
+    "changed signatures rejected"
+  ],
+  "con_ron_declarations": 6131,
+  "local_receipt_sha256": "cb8402f0c827d995f6a87ebc7b4904516db99456319bc6453e899cc6a7d59734",
+  "modules": [
+    "FactorialInput",
+    "Marker",
+    "Absence",
+    "Generator",
+    "Live",
+    "PowerTests",
+    "Suffix",
+    "Double",
+    "History",
+    "Window",
+    "Threshold",
+    "Scale",
+    "Realize",
+    "Upper",
+    "Quartic"
+  ],
+  "negative": "Four tests change the generator size, the lower and upper constants and the transition preservation clause. They reject use of the original proofs at altered types, without asserting that every altered conclusion is false.",
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "proof_inputs": {
+    "Absence.lean": "581ea3db0e19b0f37a948825f0f1a901adc317642cb1a9fdf12d38eaa18c93d4",
+    "Double.lean": "98cefd9a96056721929c680c5d9b416757af367a6471a837dafc65298c841f4d",
+    "FactorialInput.lean": "2794c03b9277076ee2411f3b553bae6694e715ef5892743eaf30c76e73771f9b",
+    "Generator.lean": "425cf2cd645c661c73c7eda97abd294c76df7f2ea02bea7c64add30d7b655923",
+    "History.lean": "302b71cfe950715b3012e51f0265c2ce5c7bd331445df41f6081b3e6788dc59f",
+    "Live.lean": "45572b8b236fb0ee672bef1a769348b22ddb629377df2cd368a046bf7698be58",
+    "Marker.lean": "ce281d52dec70f924a2e65b91d397aa7994af555971f590d08ca993a6168f956",
+    "MarkerChallenge.lean": "4b47ee7a5abbbdefb5bcb43cee74028e3d2e70a69e3d875db1527873cba463ee",
+    "PowerTests.lean": "f170877e89e36a3e407b7aa66f0cf4ffe6d706e664294039873be9818d51bd48",
+    "Quartic.lean": "6365b9b3e82f0c90bf00b2ce6d98f3ea223c0556989e497a1168194238519cfc",
+    "Realize.lean": "d78066a6e7d1e360aef12bdfd59bf95fd6b7031b8ad334120f79235c6a7d1c22",
+    "Scale.lean": "2500ccd7c7f70ab781e368ab23851cb55e5c18d4e3f8841ca9c9935dc4072632",
+    "Suffix.lean": "eae138a2a50a42779b9c24436f090670909a133d1c9ed181a0f3dd4567f8b9b6",
+    "Threshold.lean": "894fde9c429e0aac588b28bf7f2189066744f458756e2d4de7b73157011e45c7",
+    "Upper.lean": "3bfd97c1e37f9077a30b545abfc2be71e0d3584484b2772c2c4a660ac0f75d26",
+    "Window.lean": "7969ccd3c3abd8e3cd6ca38722b83212d2d9c5941bc4b9f48c8b2999918d2e69",
+    "comparator.json": "505ac54eb0affb05bd60d3950641b7e8c54bf4ea5d575825f53a2051a1a7a71c",
+    "lake-manifest.json": "4433c10e8901ef58df7eebe3f65762ed5c4626362887e62655fe6e1cfdcb0061",
+    "lakefile.toml": "4584ad944ca4380c9473f28e92d5d21b71728734becee9db8ffb2785d511d59b",
+    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c"
+  },
+  "proof_inputs_sha256": "2e742c4e53fac61e47875ae2707f551daa62d7eeb8149d3cd07eb59f4ee395fb",
+  "roots": [
+    "FactorBound.PowerTests.generator_minimum",
+    "FactorBound.PowerTests.quartic",
+    "FactorBound.PowerTests.upper",
+    "FactorBound.Live.totalize"
+  ],
+  "scope": "In any integer base k >= 2, mark the multiples of k^s, where s >= 0. The minimal generator has s+1 states. Every partial deterministic factor comparator has at least s(s-1)^2(s-2)/6 states, and a total one exists with 8192(s+1)^4 states. Inputs are synchronous, padded and read most significant digit first. For every purely periodic word a correct partial comparator can be completed on the same states."
+}

@@ -1,0 +1,90 @@
+version: v0.4
+project:
+  name: Quartic state complexity of factor equality for periodic markers
+  description: In any integer base k >= 2, mark the multiples of k^s, where s >= 0.
+    The minimal generator has s+1 states. Every partial deterministic factor comparator
+    has at least s(s-1)^2(s-2)/6 states, and a total one exists with 8192(s+1)^4 states.
+    Inputs are synchronous, padded and read most significant digit first. For every
+    purely periodic word a correct partial comparator can be completed on the same
+    states.
+  authors:
+  - Ranbaixin
+  responsible_maintainers:
+  - Ranbaixin
+  license: MIT
+classification:
+  arxiv:
+  - cs.FL
+  - math.CO
+  msc2020:
+  - 68Q45
+  - 68R15
+sources:
+- title: Lower bounds for comparing factors of automatic sequences
+  id: https://github.com/Ranbaixin/tribonacci-shift-complexity/tree/a1b3b43518e3854410e6395f62e6b143078d0b93/results/factor-lower
+  type: other
+  authors:
+  - Ranbaixin
+  relationship: adapts
+  note: FactorialInput supplies definitions and the query interface. The periodic
+    tests and bounds here are separate.
+- title: A partition bound for factor equality in automatic sequences
+  type: other
+  id: https://github.com/Ranbaixin/tribonacci-shift-complexity/tree/d2c9dfe7c0ddcf791a863e443396fc201974911c/results/factor-profile
+  authors:
+  - Ranbaixin
+  relationship: adapts
+  note: Source of the input convention, via the intermediate lower-bound project.
+    Its upper bound is separate.
+- title: Complexity of Linear Subsequences of k-Automatic Sequences
+  type: other
+  id: https://arxiv.org/abs/2512.10017v5
+  relationship: background
+  note: Section 6, Open Problem 3 motivates the state lower bounds here. We use padded
+    high-digit-first inputs and allow partial comparison automata.
+  authors:
+  - Delaram Moradi
+  - Narad Rampersad
+  - Jeffrey Shallit
+- title: Minimal DFA for testing divisibility
+  authors:
+  - Boris Alexeev
+  type: article
+  id: https://arxiv.org/abs/cs/0309052
+  relationship: background
+  note: Theorem 1 specializes to s+1 generator states for divisibility by a power
+    of the input base. We give a direct proof. The three-track factor bounds concern
+    a different language.
+automation:
+  methods:
+  - method: agent
+    models:
+    - OpenAI GPT-6 family
+    framework: OpenAI Codex
+    prompting_notes: OpenAI Codex helped derive the arguments, write Lean proofs,
+      run checks, compare sources and prepare this distribution. DeepSeek Flash and
+      MiMo assisted earlier work in the wider project. Model outputs supply no axioms.
+review:
+  status: agent-reviewed
+  reviewers:
+  - OpenAI Codex
+  notes: Codex checked the statements and local validation evidence. Kernel checks
+    are independent of these assessments. No external peer review is claimed.
+fidelity:
+  divergences: The generator reads a single input and returns a Boolean. The comparator
+    reads two starts and a common length. Width zero is allowed. A failed transition
+    rejects. Natural subtraction truncates at zero. The bounds have the same degree
+    and need not be exact for a given exponent.
+status:
+  notes: The compared statements give quartic growth for this particular family. The
+    single-track result is a special case of classical divisibility theory. No claim
+    about an optimal leading coefficient is made here.
+related_formalizations:
+- id: https://github.com/Ranbaixin/tribonacci-shift-complexity/tree/a1b3b43518e3854410e6395f62e6b143078d0b93/results/factor-lower
+  relationship: builds-on
+  note: FactorialInput supplies definitions and the query interface. The periodic
+    tests and bounds here are separate.
+- id: https://github.com/Ranbaixin/tribonacci-shift-complexity/tree/d2c9dfe7c0ddcf791a863e443396fc201974911c/results/factor-profile
+  relationship: builds-on
+  note: Source of the input convention, via the intermediate lower-bound project.
+    Its upper bound is separate.
