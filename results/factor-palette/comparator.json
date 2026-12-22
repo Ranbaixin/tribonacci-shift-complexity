@@ -1,0 +1,15 @@
+{
+  "challenge_module": "PaletteChallenge",
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "solution_module": "Palette",
+  "theorem_names": [
+    "FactorBound.Many.partitions",
+    "FactorBound.Many.rows",
+    "FactorBound.many_factorials",
+    "FactorBound.Many.palette"
+  ]
+}

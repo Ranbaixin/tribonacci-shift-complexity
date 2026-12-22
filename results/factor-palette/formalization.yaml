@@ -1,0 +1,100 @@
+version: v0.4
+project:
+  name: Transversal partitions force large factor-equality automata
+  description: Take pairwise coprime positive periods p(i), with 0 <= t(i) < p(i),
+    n = sum t(i) positive and b >= max t(i). There exists a positive c such that c
+    b! is at least the product of the falling factorials (b)_{t(i)}. A binary-output
+    generator with 1 + sum p(i) states in base 1+n+nc forces at least c states in
+    each partial deterministic comparator for equality of two length-specified factors.
+    More generally one can use any family of c distinct transversal partitions. With
+    l+1 rows of width t one can take c = (t!)^l. Digits are synchronized, padded and
+    read most significant first.
+  authors:
+  - Ranbaixin
+  responsible_maintainers:
+  - Ranbaixin
+  license: MIT
+classification:
+  arxiv:
+  - cs.FL
+  - math.CO
+  msc2020:
+  - 68Q45
+  - 68R15
+sources:
+- title: Lower bounds for comparing factors of automatic sequences
+  type: other
+  id: https://github.com/Ranbaixin/tribonacci-shift-complexity/tree/a1b3b43518e3854410e6395f62e6b143078d0b93/results/factor-lower
+  authors:
+  - Ranbaixin
+  relationship: adapts
+  note: FactorialInput supplies the input semantics and counts the permutations of
+    one row. The construction using transversal partitions is new to this version.
+- title: A partition bound for factor equality in automatic sequences
+  type: other
+  id: https://github.com/Ranbaixin/tribonacci-shift-complexity/tree/d2c9dfe7c0ddcf791a863e443396fc201974911c/results/factor-profile
+  authors:
+  - Ranbaixin
+  relationship: adapts
+  note: Earlier generator and three-track semantics. This package imports no upper
+    bound.
+- title: Complexity of Linear Subsequences of k-Automatic Sequences
+  type: other
+  id: https://arxiv.org/abs/2512.10017v5
+  relationship: background
+  note: Section 6, Open Problem 3 studies the comparison problem at a fixed base.
+    Here the base grows with the partition family.
+  authors:
+  - Delaram Moradi
+  - Narad Rampersad
+  - Jeffrey Shallit
+- title: Finite automata and unary languages
+  authors:
+  - Marek Chrobak
+  type: article
+  id: https://www.sciencedirect.com/science/article/pii/0304397586901428
+  relationship: background
+  note: Theoretical Computer Science 47 (1986), 149-158. The use of simultaneous cycles
+    is related to unary automata lower bounds. Here a whole factor tests branches
+    of one deterministic generator.
+- title: Self-Verifying Predicates in Büchi Arithmetic
+  type: other
+  id: https://arxiv.org/abs/2507.19717
+  authors:
+  - Mazen Khodier
+  - Luke Schaeffer
+  - Jeffrey Shallit
+  relationship: background
+  note: Section 4 concerns output-sensitive construction. We count comparator states
+    in terms of generator states, with no algorithmic running-time claim.
+automation:
+  methods:
+  - method: agent
+    models:
+    - OpenAI GPT-6 family
+    framework: OpenAI Codex
+    prompting_notes: OpenAI Codex developed the construction, counting proofs and
+      Lean code, reviewed the statements and assembled the package. DeepSeek Flash
+      and MiMo assisted earlier work in the wider project. Model outputs supply no
+      proof premises.
+review:
+  status: agent-reviewed
+  reviewers:
+  - OpenAI Codex
+  notes: Codex checked the mathematical model and implementation. See VALIDATION.json
+    for independent kernel checks. No external peer review is claimed.
+fidelity:
+  divergences: The base depends on the partition count. The factorial bounds use one
+    fixed row and l permuted rows. Partial comparators may omit the rejecting sink.
+status:
+  notes: Four finite theorems in a growing base. No claim of priority, minimum generator
+    size, asymptotic optimum or solution of the fixed-base problem.
+related_formalizations:
+- id: https://github.com/Ranbaixin/tribonacci-shift-complexity/tree/a1b3b43518e3854410e6395f62e6b143078d0b93/results/factor-lower
+  relationship: builds-on
+  note: FactorialInput supplies the input semantics and counts the permutations of
+    one row. The construction using transversal partitions is new to this version.
+- id: https://github.com/Ranbaixin/tribonacci-shift-complexity/tree/d2c9dfe7c0ddcf791a863e443396fc201974911c/results/factor-profile
+  relationship: builds-on
+  note: Earlier generator and three-track semantics. This package imports no upper
+    bound.

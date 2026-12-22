@@ -1,0 +1,63 @@
+{
+  "axioms": [
+    "'FactorBound.Many.partitions' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'FactorBound.Many.rows' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'FactorBound.many_factorials' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'FactorBound.Many.palette' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  ],
+  "checks": [
+    "clean build",
+    "leanchecker per module",
+    "Comparator",
+    "con-ron --verified",
+    "NanoDa",
+    "Lean kernel",
+    "axiom audit",
+    "changed signatures rejected"
+  ],
+  "con_ron_declarations": 7523,
+  "local_receipt_sha256": "e89261883250d0c05d682943b9e0b121ae4037425a0370972ce06ff48fa50670",
+  "modules": [
+    "FactorialInput",
+    "ManyCRT",
+    "CycleTable",
+    "EqualBlocks",
+    "MarkClass",
+    "Partitions",
+    "PermRows",
+    "RowsBound",
+    "ColorCount",
+    "Palette"
+  ],
+  "negative": "Four negative type tests increase two lower bounds by one, drop the strict spare-phase inequality or omit the common label-permutation factor. They check statement sensitivity only.",
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "proof_inputs": {
+    "ColorCount.lean": "836e56ceead7c12f4463ba4b688f8b90da4a83a94f4fa2e4dd7a3261cbecac27",
+    "CycleTable.lean": "90ca689a2f849f32418677b57f8070229c1c2fff951fc0e5f9cbd1d595ff7605",
+    "EqualBlocks.lean": "b4b8cbee2ad34e3bb9d9fd27c810707abc7c34c67502cb8c1ed7be00642b259f",
+    "FactorialInput.lean": "2794c03b9277076ee2411f3b553bae6694e715ef5892743eaf30c76e73771f9b",
+    "ManyCRT.lean": "15f97d0dc59c94cb708ffc6b5ee28fe3d58b7471d12e26f581a060db2a63e6d5",
+    "MarkClass.lean": "aa2e13647881430ccd79deeb6c2f69d6cbafb4e92cd3d108eb3b63c74ac6e683",
+    "Palette.lean": "787940431783a417fd50624dcdb3b950ad5b85a9ec8c176dd417ab2378366c3e",
+    "PaletteChallenge.lean": "f46310ec79ddc73ea89802fa0316decbd0b3f3c6b60add8f5adb6845de6aa239",
+    "Partitions.lean": "a40f95cfad3ae99f4006f482721104a9ed77a2a88f1ba3dc4c04b6ede3b388fa",
+    "PermRows.lean": "c39c4fbd531ded14c153344b117f2919d5bbca9bc2871b5b66f6f180b4be40a6",
+    "RowsBound.lean": "40aaf04edaf5d770eb53bf823278d241ee03e5b4ceadb93b4fff871a059b02e7",
+    "comparator.json": "8d0081bde4d46572196c2970c5173bb8417d4f885616ccbbdd580296cadcc1da",
+    "lake-manifest.json": "4433c10e8901ef58df7eebe3f65762ed5c4626362887e62655fe6e1cfdcb0061",
+    "lakefile.toml": "6730aec949264f490a36949b7e91908cb8ace15106c433de9469aaf23de5326b",
+    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c"
+  },
+  "proof_inputs_sha256": "b6cb1e9caeeb68313e670b6bc0627a2523be58a7bc8d03a944c46344837daef4",
+  "roots": [
+    "FactorBound.Many.partitions",
+    "FactorBound.Many.rows",
+    "FactorBound.many_factorials",
+    "FactorBound.Many.palette"
+  ],
+  "scope": "Take pairwise coprime positive periods p(i), with 0 <= t(i) < p(i), n = sum t(i) positive and b >= max t(i). There exists a positive c such that c b! is at least the product of the falling factorials (b)_{t(i)}. A binary-output generator with 1 + sum p(i) states in base 1+n+nc forces at least c states in each partial deterministic comparator for equality of two length-specified factors. More generally one can use any family of c distinct transversal partitions. With l+1 rows of width t one can take c = (t!)^l. Digits are synchronized, padded and read most significant first."
+}

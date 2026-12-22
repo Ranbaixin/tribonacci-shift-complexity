@@ -1,0 +1,26 @@
+{
+  "access_right": "open",
+  "creators": [
+    {
+      "name": "Ranbaixin"
+    }
+  ],
+  "description": "Take pairwise coprime positive periods p(i), with 0 <= t(i) < p(i), n = sum t(i) positive and b >= max t(i). There exists a positive c such that c b! is at least the product of the falling factorials (b)_{t(i)}. A binary-output generator with 1 + sum p(i) states in base 1+n+nc forces at least c states in each partial deterministic comparator for equality of two length-specified factors. More generally one can use any family of c distinct transversal partitions. With l+1 rows of width t one can take c = (t!)^l. Digits are synchronized, padded and read most significant first.",
+  "keywords": [
+    "Lean 4",
+    "discrete mathematics",
+    "formal verification"
+  ],
+  "language": "eng",
+  "license": "mit",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/Ranbaixin/tribonacci-shift-complexity/tree/a1b3b43518e3854410e6395f62e6b143078d0b93/results/factor-lower",
+      "relation": "isDerivedFrom",
+      "resource_type": "software"
+    }
+  ],
+  "title": "Transversal partitions force large factor-equality automata",
+  "upload_type": "software",
+  "version": "5.5.0-rc.5179c86f6f"
+}
