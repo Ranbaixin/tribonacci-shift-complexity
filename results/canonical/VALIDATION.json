@@ -1,0 +1,24 @@
+{
+  "checks": [
+    "Lean compilation and replay",
+    "Comparator",
+    "Lean default kernel",
+    "con-ron --verified",
+    "NanoDa",
+    "axiom audit",
+    "negative controls"
+  ],
+  "con_ron_declarations": 3920,
+  "negative_control_count": 1,
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "proof_inputs_sha256": "93a5afa4bfeab0c196aac34a52a0d2a03cc5401d8b4df9e26591685b062b2c1c",
+  "roots": [
+    "Tribonacci.Canonical.lower"
+  ],
+  "scope": "Let T_m be the length of the m-th iterate of the Tribonacci substitution on 0. For m ≥ 3, shift T_m - 1 needs at least 2m states even when outputs are constrained only on canonical inputs. Zero is the empty word. Positive numerals start with 1 and avoid 111 throughout. Other inputs are unrestricted.",
+  "scope_note": "Checks cover the proof inputs and listed declarations. Prior byte-identical proofs reuse existing evidence. No official registry outcome is implied."
+}

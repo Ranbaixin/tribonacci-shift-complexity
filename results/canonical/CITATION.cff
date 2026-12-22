@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+type: software
+message: Please cite this version using its title, author and version.
+title: A Tribonacci state lower bound using only canonical inputs
+abstract: Let T_m be the length of the m-th iterate of the Tribonacci substitution
+  on 0. For m ≥ 3, shift T_m - 1 needs at least 2m states even when outputs are constrained
+  only on canonical inputs. Zero is the empty word. Positive numerals start with 1
+  and avoid 111 throughout. Other inputs are unrestricted.
+version: 5.2.0-rc.93a5afa4bf
+authors:
+- family-names: Ranbaixin
+license: MIT
+keywords:
+- Lean 4
+- discrete mathematics
+- formal verification
+references:
+- type: software
+  title: Source development for A Tribonacci state lower bound using only canonical
+    inputs
+  url: https://github.com/Ranbaixin/tribonacci-shift-complexity/tree/0536941d0d6141e8f60211ee21d0fbc1bf0c8af5
+  authors:
+  - family-names: Ranbaixin

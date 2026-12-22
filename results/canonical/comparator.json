@@ -1,0 +1,12 @@
+{
+  "solution_module": "Canonical",
+  "challenge_module": "Challenge",
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "theorem_names": [
+    "Tribonacci.Canonical.lower"
+  ]
+}
