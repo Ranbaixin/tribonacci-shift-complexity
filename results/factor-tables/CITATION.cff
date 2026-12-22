@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+type: software
+message: Please cite this version using its title, author and version.
+title: Longest row overlaps and factor equality at prescribed widths
+abstract: Fix R tables with m row labels each. In table j every row is a word of length
+  Q_j > 0. A record consists of a nonnegative n and two lists of row labels. After
+  row substitution compare factors at offsets x,y of length n Q_j+z, with x,y,z in
+  [0,Q_j). The number of different response functions on all these tests is at most
+  6m^14 + m^28 (2+4m^2)^R. A first or last occurrence in a one-row window forces a
+  longest suffix-prefix overlap. In a single table at most 4m^2 signed offsets can
+  each be the unique match of some nonempty N rows in N+2 rows at starts 1 through
+  2Q-1. A cyclic difference cover gives every offset by binary pulses. With 2b+1 labels
+  and Q=2b^2+1 all 4b^2+1 occur for b>0.
+version: 5.5.0-rc.f3cffeb050
+authors:
+- family-names: Ranbaixin
+license: MIT
+keywords:
+- Lean 4
+- discrete mathematics
+- formal verification
+references:
+- type: software
+  title: Transversal partitions force large factor-equality automata
+  url: https://github.com/Ranbaixin/tribonacci-shift-complexity/tree/834818f726cb638a1648ba3bae0c3016ae3e0ad4/results/factor-palette
+  authors:
+  - family-names: Ranbaixin

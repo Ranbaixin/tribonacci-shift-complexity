@@ -1,0 +1,16 @@
+{
+  "challenge_module": "ProfileChallenge",
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "solution_module": "Profiles",
+  "theorem_names": [
+    "DiscreteTheory.Rows.extremal_overlap",
+    "DiscreteTheory.Rows.isolated_bound",
+    "DiscreteTheory.Rows.cyclic_pulses",
+    "DiscreteTheory.Rows.all_shifts",
+    "DiscreteTheory.Rows.response_bound"
+  ]
+}
