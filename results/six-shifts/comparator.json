@@ -1,0 +1,17 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "Tribonacci.Shift33.exact_count",
+    "Tribonacci.Shift34.exact_count",
+    "Tribonacci.Shift43.exact_count",
+    "Tribonacci.Shift45.exact_count",
+    "Tribonacci.Shift80.exact_count",
+    "Tribonacci.Shift82.exact_count"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ]
+}

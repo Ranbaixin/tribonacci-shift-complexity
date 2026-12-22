@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+type: software
+message: Please cite this version using its title, author and version.
+title: Six exact live-state counts for shifted Tribonacci words
+abstract: Tribonacci shifts 33, 34, 43, 45, 80 and 82 have minimum live-state counts
+  37, 44, 55, 55, 78 and 60 respectively. The forbidden run is 111. Numerals are binary,
+  most significant digit first. The empty word and leading zeros are allowed. Inputs
+  with a forbidden run of ones have undefined output. Counts exclude any rejecting
+  sink.
+version: 5.2.0-rc.465c1884fb
+authors:
+- family-names: Ranbaixin
+license: MIT
+keywords:
+- Lean 4
+- discrete mathematics
+- formal verification
+references:
+- type: software
+  title: Source development for Six exact live-state counts for shifted Tribonacci
+    words
+  url: https://github.com/Ranbaixin/tribonacci-shift-complexity/tree/0259b677a5de57d6286339fb32ec231cca207656
+  authors:
+  - family-names: Ranbaixin

@@ -1,0 +1,64 @@
+version: v0.4
+project:
+  name: Six exact live-state counts for shifted Tribonacci words
+  description: Tribonacci shifts 33, 34, 43, 45, 80 and 82 have minimum live-state
+    counts 37, 44, 55, 55, 78 and 60 respectively. The forbidden run is 111. Numerals
+    are binary, most significant digit first. The empty word and leading zeros are
+    allowed. Inputs with a forbidden run of ones have undefined output. Counts exclude
+    any rejecting sink.
+  authors:
+  - Ranbaixin
+  responsible_maintainers:
+  - Ranbaixin
+  license: MIT
+classification:
+  arxiv:
+  - cs.FL
+  - math.CO
+  msc2020:
+  - 68Q45
+  - 68R15
+sources:
+- title: Prior Lean development for Six exact live-state counts for shifted Tribonacci
+    words
+  type: other
+  relationship: adapts
+  id: https://github.com/Ranbaixin/tribonacci-shift-complexity/tree/0259b677a5de57d6286339fb32ec231cca207656
+  authors:
+  - Ranbaixin
+  note: This standalone comparison project includes the substantive proofs. Its challenge
+    states the indicated results independently.
+- title: Exact minimal automata for shifted Tribonacci words
+  type: other
+  authors:
+  - Zixuan He
+  relationship: background
+  id: https://doi.org/10.5281/zenodo.25035456
+  note: Public DataCite description only. No priority claim.
+automation:
+  methods:
+  - method: agent
+    models:
+    - OpenAI GPT-6 family
+    framework: OpenAI Codex
+    prompting_notes: Mathematical derivations, formal verification and reproducible
+      finite certificates.
+  - method: agent
+    models:
+    - DeepSeek Flash
+    - MiMo V2.6 Flash
+    - MiMo V2.6 Pro
+    prompting_notes: Earlier project-level mathematical investigations and checks.
+      No model output is an axiom.
+review:
+  status: agent-reviewed
+  reviewers:
+  - OpenAI Codex
+  notes: Independent Codex checks and local kernel replay. No human peer review is
+    claimed.
+fidelity:
+  divergences: The compared scope is given in the project description and the complete
+    challenge declarations.
+status:
+  notes: Compared roots are listed in comparator.json. This project includes the substantive
+    Lean development.
