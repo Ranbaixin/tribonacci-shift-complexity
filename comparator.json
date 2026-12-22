@@ -1,0 +1,12 @@
+{
+  "solution_module": "Late",
+  "challenge_module": "Challenge",
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "theorem_names": [
+    "Multinacci.Late.cutoff"
+  ]
+}
