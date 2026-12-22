@@ -1,0 +1,91 @@
+version: v0.4
+project:
+  name: Sharp position tests for a promised occurrence
+  description: A length n word has at least K occurrences among starts 0 through D.
+    A mask tests a fixed set of positions for equality with a candidate. Over any
+    alphabet with two distinct letters, for K at least two a mask works at all starts
+    exactly when it includes the first and last max(0,D+1-K) positions, truncated
+    to the pattern. For K=0, or K=1 and D positive, every position is necessary. For
+    D=0 and K=1 every mask works. For an individual start f and 2 <= K <= D+1, the
+    solution gives the full criterion. With k=K-1, all positions are required for
+    n <= D-k. Otherwise positions i with f+i < D-k or f+i >= n+k are required. For
+    K=2 the residue graph condition in the README is also necessary and together they
+    suffice. For K>=3 the indicated positions alone suffice except at D=2k, f=k, k
+    odd, where precisely the masks meeting [0,n) work.
+  authors:
+  - Ranbaixin
+  responsible_maintainers:
+  - Ranbaixin
+  license: MIT
+classification:
+  arxiv:
+  - cs.FL
+  - math.CO
+  msc2020:
+  - 68Q45
+  - 68R15
+sources:
+- title: Longest row overlaps and factor equality at prescribed widths
+  type: other
+  id: https://github.com/Ranbaixin/tribonacci-shift-complexity/tree/eb3285167bb381c688bb5c4668bd05e07d26c441/results/factor-tables
+  authors:
+  - Ranbaixin
+  relationship: adapts
+  note: Earlier sufficient condition for two hits in a signed row window. This version
+    reuses RepeatBlock.lean and classifies common and candidate-dependent masks for
+    arbitrary word lengths.
+- title: Uniqueness theorems for periodic functions
+  type: article
+  id: https://www.ams.org/proc/1965-016-01/S0002-9939-1965-0174934-9/
+  authors:
+  - N. J. Fine
+  - H. S. Wilf
+  relationship: background
+  note: Periodic agreement is background. We give an elementary orbit proof for translates.
+- title: Internal Pattern Matching Queries in a Text and Applications
+  type: other
+  id: https://arxiv.org/abs/1311.6235
+  authors:
+  - Tomasz Kociumaka
+  - Jakub Radoszewski
+  - Wojciech Rytter
+  - Tomasz Waleń
+  relationship: background
+  note: Preprint Fact 1.1 concerns the progression of close matches. No external progression
+    lemma is assumed.
+- title: Deterministic Sampling – A New Technique for Fast Pattern Matching
+  type: article
+  id: https://epubs.siam.org/doi/10.1137/0220002
+  authors:
+  - Uzi Vishkin
+  relationship: background
+  note: Pattern-specific sampling is a different problem from the universal tests
+    considered here.
+automation:
+  methods:
+  - method: agent
+    models:
+    - OpenAI GPT-6 family
+    framework: OpenAI Codex
+    prompting_notes: OpenAI Codex developed both mask arguments, wrote the Lean proofs
+      and prepared the package. DeepSeek Flash and MiMo assisted earlier work in the
+      wider project. No model output is a proof premise.
+review:
+  status: agent-reviewed
+  reviewers:
+  - OpenAI Codex
+  notes: Codex reviewed the arguments and signatures. See VALIDATION.json for local
+    kernel checks. No external peer review is claimed.
+fidelity:
+  divergences: Words and masks are total functions restricted to finite intervals.
+    The three common-mask roots and two prescribed-start roots are stated for at least
+    K occurrences. The local rule uses k+1 for the hit count.
+status:
+  notes: Only the lower-count promise is formalized. No priority or external peer
+    review claim.
+related_formalizations:
+- id: https://github.com/Ranbaixin/tribonacci-shift-complexity/tree/eb3285167bb381c688bb5c4668bd05e07d26c441/results/factor-tables
+  relationship: builds-on
+  note: Earlier sufficient condition for two hits in a signed row window. This version
+    reuses RepeatBlock.lean and classifies common and candidate-dependent masks for
+    arbitrary word lengths.

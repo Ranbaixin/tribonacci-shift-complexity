@@ -1,0 +1,26 @@
+{
+  "access_right": "open",
+  "creators": [
+    {
+      "name": "Ranbaixin"
+    }
+  ],
+  "description": "A length n word has at least K occurrences among starts 0 through D. A mask tests a fixed set of positions for equality with a candidate. Over any alphabet with two distinct letters, for K at least two a mask works at all starts exactly when it includes the first and last max(0,D+1-K) positions, truncated to the pattern. For K=0, or K=1 and D positive, every position is necessary. For D=0 and K=1 every mask works. For an individual start f and 2 <= K <= D+1, the solution gives the full criterion. With k=K-1, all positions are required for n <= D-k. Otherwise positions i with f+i < D-k or f+i >= n+k are required. For K=2 the residue graph condition in the README is also necessary and together they suffice. For K>=3 the indicated positions alone suffice except at D=2k, f=k, k odd, where precisely the masks meeting [0,n) work.",
+  "keywords": [
+    "Lean 4",
+    "discrete mathematics",
+    "formal verification"
+  ],
+  "language": "eng",
+  "license": "mit",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/Ranbaixin/tribonacci-shift-complexity/tree/eb3285167bb381c688bb5c4668bd05e07d26c441/results/factor-tables",
+      "relation": "isDerivedFrom",
+      "resource_type": "software"
+    }
+  ],
+  "title": "Sharp position tests for a promised occurrence",
+  "upload_type": "software",
+  "version": "5.5.0-rc.e3f0405af6"
+}

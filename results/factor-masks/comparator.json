@@ -1,0 +1,16 @@
+{
+  "challenge_module": "SharpChallenge",
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "solution_module": "TwoStarts",
+  "theorem_names": [
+    "DiscreteTheory.Rows.optimal_mask",
+    "DiscreteTheory.Rows.weak_mask",
+    "DiscreteTheory.Rows.fixed_start",
+    "DiscreteTheory.Rows.optimal_at",
+    "DiscreteTheory.Rows.optimal_two"
+  ]
+}

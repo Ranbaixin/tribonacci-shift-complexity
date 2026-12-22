@@ -1,0 +1,21 @@
+import TwoStarts
+open DiscreteTheory.Rows
+universe u
+variable (α : Type u) (diff : ∃ x y : α, x ≠ y) (n D K : Nat) (S : Int → Prop)
+
+example (two : 2 ≤ K) : reliable α n D K S ↔ coversEnds n (D-K) S :=
+  optimal_mask α diff n D K two S
+
+example (few : K ≤ 1) (space : K ≤ D) :
+    reliable α n D K S ↔ coversAll (n+1) S :=
+  weak_mask α diff n D K few space S
+
+example : reliable α n 1 1 S := fixed_start α n S
+
+example (k f : Nat) (two : 2 ≤ k) (space : k ≤ D) (ok : f ≤ D) :
+    reliableAt α n D k f S ↔ localRule n D k f S :=
+  optimal_at α diff n D k f two space ok S
+
+example (f : Nat) (space : 1 ≤ D) (ok : f ≤ D) :
+    reliableAt α n D 2 f S ↔ pairRule n D (f+1) S :=
+  optimal_two α diff n D f space ok S
