@@ -1,0 +1,13 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "TotalShift",
+  "theorem_names": [
+    "Tribonacci.Exact.complete",
+    "Tribonacci.six_total"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ]
+}
