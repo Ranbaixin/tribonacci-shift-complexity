@@ -1,0 +1,3 @@
+import FactorEqualityLower
+open FactorEquality
+example (m : Nat) (h : 3 ≤ m) : ∃ p, 3 ≤ p ∧ Odd p ∧ p ≤ m ∧ ∀ n (a : Machine n), (∀ w, accepts a w ↔ EqualFactors p w) → m^2 ≤ n := worst_case_lower m h

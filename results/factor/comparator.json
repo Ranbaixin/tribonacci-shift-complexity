@@ -1,0 +1,14 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "FactorEqualityLower",
+  "theorem_names": [
+    "FactorEquality.p_state_input",
+    "FactorEquality.quadratic_lower",
+    "FactorEquality.worst_case_lower"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

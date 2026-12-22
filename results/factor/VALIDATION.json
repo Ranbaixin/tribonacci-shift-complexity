@@ -1,0 +1,53 @@
+{
+  "axioms": {
+    "FactorEquality.p_state_input": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "FactorEquality.quadratic_lower": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "FactorEquality.worst_case_lower": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "con_ron_declarations": 6000,
+  "external_status": "Local evidence only",
+  "kernels": [
+    "Lean",
+    "con-ron --verified",
+    "NanoDa"
+  ],
+  "leanchecker": "passed",
+  "mechanical_evidence_sha256": {
+    "axioms.log": "f2ae42abe777990da67149fdcc749bb8f8f00a94f1c051b8effd2e28de9cb8d6",
+    "check.log": "1fd72b2c33648364274d3cd1a4b0f224a65950db51631a1dd4c020f04b8a8984",
+    "negative.log": "06b85cb58e85c2b3a74479f9ea7576bc70eb05511e6e6f278376f99b8b04a110",
+    "wrapper.log": "de49562acbb6d33687fde6b7c86690d3a97220ded25b6903b7318d25a182b1ec"
+  },
+  "modules": [
+    "FactorEqualityLower"
+  ],
+  "negative": "Demand m squared instead of (m-1) squared from the worst-case theorem.",
+  "negative_result": "rejected for type mismatch",
+  "proof_inputs": {
+    "Challenge.lean": "c4268fcff8184dcc5e09e3f674d88b061d05df42781d8d757634123790b516b8",
+    "FactorEqualityLower.lean": "44f3f44563907718c664206424132e06dc97331e7ed8d21001d9a5b228194feb",
+    "comparator.json": "c941e8f27de7ea4e5545c0b36f74bd813f857c19fda4e826aa02fbb56d1173d0",
+    "lake-manifest.json": "3f4f14c8438ea1d3b0a67cbe9e0b031eb0a6694874cbdef97e4bd780757a5b4d",
+    "lakefile.toml": "4f244088d66f0fa96e7c2547824f1ea3cdfeadd3b37aac399118bc053517bfc4",
+    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c"
+  },
+  "receipt_sha256": "5e20d325b9f4e8b51a5e99e354e38bd58e15d944c2f89fd5ed089fd6cc095211",
+  "reuse": "unchanged historical proof and comparison pair",
+  "roots": [
+    "FactorEquality.p_state_input",
+    "FactorEquality.quadratic_lower",
+    "FactorEquality.worst_case_lower"
+  ]
+}
