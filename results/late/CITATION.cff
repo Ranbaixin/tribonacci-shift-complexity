@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+type: software
+message: Please cite this version using its title, author and version.
+title: The last distinguishing suffix length for equal phases of shifted d-bonacci
+  words
+abstract: For shift s > 0 and d ≥ 2, let j be the unique index with cut(j) < s ≤ cut(j+1),
+  where cut sums the initial positional weights. Legal prefixes with the same trailing
+  count of ones agree on every suffix longer than j. Some pair differs on a suffix
+  of length j with both extensions legal. This measures a distinguishing length within
+  one phase, without claiming a minimum machine size.
+version: 5.2.0-rc.27e8a7370b
+authors:
+- family-names: Ranbaixin
+license: MIT
+keywords:
+- Lean 4
+- discrete mathematics
+- formal verification
+references:
+- type: software
+  title: Source development for The last distinguishing suffix length for equal phases
+    of shifted d-bonacci words
+  url: https://github.com/Ranbaixin/tribonacci-shift-complexity/tree/86d9616196833e4427de9f5799f702eee1896bb8
+  authors:
+  - family-names: Ranbaixin
