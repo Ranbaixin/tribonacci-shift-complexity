@@ -1,0 +1,26 @@
+{
+  "access_right": "open",
+  "creators": [
+    {
+      "name": "Ranbaixin"
+    }
+  ],
+  "description": "The series takes a legal shift to the minimum state count of its shifted Fibonacci generator. Over a nontrivial commutative semiring distinguishing successive natural numbers the minimum linear dimensions are six for unrestricted illegal shifts and nine for the zero extension. In general the former minimum is one exactly when 3 = 4 in the semiring. When 4 = 5 the zero extension needs exactly two coordinates, and the unrestricted minimum is two if 3 differs from 4.",
+  "keywords": [
+    "Lean 4",
+    "discrete mathematics",
+    "formal verification"
+  ],
+  "language": "eng",
+  "license": "mit",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/Ranbaixin/tribonacci-shift-complexity/tree/3ecc8af29d8cb07049d3b1058da9cb42ffe9fbab/results/fibonacci-ring",
+      "relation": "isDerivedFrom",
+      "resource_type": "software"
+    }
+  ],
+  "title": "Linear dimensions of Fibonacci shift counts over commutative semirings",
+  "upload_type": "software",
+  "version": "5.5.0-rc.ddd46ab7de"
+}

@@ -1,0 +1,16 @@
+{
+  "challenge_module": "ThresholdChallenge",
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "solution_module": "SharpCount",
+  "theorem_names": [
+    "FibShift.Over.zero_separated",
+    "FibShift.Over.legal_separated",
+    "FibShift.Over.one_iff",
+    "FibShift.Over.legal_two",
+    "FibShift.Over.zero_low"
+  ]
+}

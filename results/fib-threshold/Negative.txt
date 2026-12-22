@@ -1,0 +1,15 @@
+import SharpCount
+open FibShift.Over
+
+variable (R : Type) [CommSemiring R]
+
+example (h : ∀ z : ℕ, ((z + 1 : ℕ) : R) ≠ (z : R)) : IsLeast (ZeroDimensions R) 8 :=
+  zero_separated R h
+example (h : ∀ z : ℕ, ((z + 1 : ℕ) : R) ≠ (z : R)) : IsLeast (LegalDimensions R) 5 :=
+  legal_separated R h
+
+variable [Nontrivial R]
+
+example : IsLeast (LegalDimensions R) 1 ↔ (4 : R) = 5 := one_iff R
+example (h : (4 : R) = 5) (t : (3 : R) ≠ 4) : IsLeast (LegalDimensions R) 1 := legal_two R h t
+example (h : (4 : R) = 5) : IsLeast (ZeroDimensions R) 1 := zero_low R h

@@ -1,0 +1,129 @@
+version: v0.4
+project:
+  name: Linear dimensions of Fibonacci shift counts over commutative semirings
+  description: The series takes a legal shift to the minimum state count of its shifted
+    Fibonacci generator. Over a nontrivial commutative semiring distinguishing successive
+    natural numbers the minimum linear dimensions are six for unrestricted illegal
+    shifts and nine for the zero extension. In general the former minimum is one exactly
+    when 3 = 4 in the semiring. When 4 = 5 the zero extension needs exactly two coordinates,
+    and the unrestricted minimum is two if 3 differs from 4.
+  authors:
+  - Ranbaixin
+  responsible_maintainers:
+  - Ranbaixin
+  license: MIT
+classification:
+  arxiv:
+  - cs.FL
+  - math.CO
+  msc2020:
+  - 68Q45
+  - 68R15
+sources:
+- title: Linear dimensions six and nine for the state complexity of Fibonacci shifts
+  id: https://github.com/Ranbaixin/tribonacci-shift-complexity/tree/3ecc8af29d8cb07049d3b1058da9cb42ffe9fbab/results/fibonacci-ring
+  type: other
+  authors:
+  - Ranbaixin
+  relationship: adapts
+  note: This source supplies the word definitions, natural minima, integral inverse
+    certificates and two constructions.
+- title: The zero-extended state complexity of Fibonacci shifts has least linear dimension
+    nine
+  type: other
+  id: https://github.com/Ranbaixin/tribonacci-shift-complexity/tree/ede20e6a9c08dd05a027da039ea859802c85f6d4/results/fibonacci-nine
+  authors:
+  - Ranbaixin
+  relationship: adapts
+  note: The earlier construction gives the upper bound for the zero extension.
+- title: Common suffixes and the exact state complexity of Fibonacci shifts
+  type: other
+  id: https://github.com/Ranbaixin/tribonacci-shift-complexity/tree/39effc94c79cf8218fb2514ee0cf3827a934e4cc/results/fibonacci-msd
+  authors:
+  - Ranbaixin
+  relationship: adapts
+  note: Original state-count semantics, including the small shifts.
+- title: Exact msd-first state complexity of shifts of the Fibonacci word
+  type: other
+  id: https://lean.up.railway.app/papers/fib-shift-msd-v1.pdf
+  authors:
+  - Korea Superintelligence Labs
+  relationship: background
+  note: Definition 2.1 sets the position convention. Section 8, Question 3 asks for
+    regularity. The question does not specify a least dimension.
+- title: State Complexity of Shifts of the Fibonacci Word
+  type: other
+  id: https://arxiv.org/abs/2603.18858v1
+  relationship: background
+  note: Section 4 gives the interval method for an upper bound.
+  authors:
+  - Delaram Moradi
+  - Pierre Popoli
+  - Jeffrey Shallit
+  - Ingrid Vukusic
+- title: 'Decision Algorithms for Fibonacci-Automatic Words, III: Enumeration and
+    Abelian Properties'
+  type: other
+  id: https://cs.uwaterloo.ca/~shallit/Papers/part3.pdf
+  authors:
+  - Chen Fei Du
+  - Hamoon Mousavi
+  - Luke Schaeffer
+  - Jeffrey Shallit
+  relationship: background
+  note: Page 2 defines the all-word series with zero on invalid inputs.
+- title: Linear independence over tropical semirings and beyond
+  id: https://arxiv.org/abs/0812.3496
+  authors:
+  - Marianne Akian
+  - Stéphane Gaubert
+  - Alexander Guterman
+  type: other
+  relationship: background
+  note: Theorem 3.3 and the Binet-Cauchy example give background on transferring determinant
+    identities. We use a direct pairing.
+- title: Mathlib, determinant of a matrix
+  id: https://github.com/leanprover-community/mathlib4/blob/56a005855ea17e0b0958f73ec801ae140b0a1679/Mathlib/LinearAlgebra/Matrix/Determinant/Basic.lean
+  authors:
+  - Kenny Lau
+  - Chris Hughes
+  - Anne Baanen
+  type: other
+  relationship: background
+  note: Matrix.det_mul_aux uses the related collision argument. The new parity lemma
+    directly reindexes one fibre, without subtraction in the target.
+automation:
+  methods:
+  - method: agent
+    models:
+    - OpenAI GPT-6 family
+    framework: OpenAI Codex
+    prompting_notes: OpenAI Codex developed the semiring arguments and formalization,
+      independently checked samples and prepared delivery files. DeepSeek Flash and
+      MiMo assisted earlier work in the wider project. No model output is a proof
+      premise.
+review:
+  status: agent-reviewed
+  reviewers:
+  - OpenAI Codex
+  notes: Codex checked the mathematical definitions and proof inputs. Kernel checks
+    are independent of model assessments. No external peer review is claimed.
+fidelity:
+  divergences: Words are stored units first and read in reverse list order. Position
+    inputs are constrained only when legal. The two conventions for invalid shift
+    words are separate. The integer state minimum is taken before casting.
+status:
+  notes: Five targets cover two coefficient regimes and the exact scalar criterion.
+    The dimensions over semirings with a later first saturation need not be decided
+    here. No priority claim.
+related_formalizations:
+- id: https://github.com/Ranbaixin/tribonacci-shift-complexity/tree/3ecc8af29d8cb07049d3b1058da9cb42ffe9fbab/results/fibonacci-ring
+  relationship: builds-on
+  note: This source supplies the word definitions, natural minima, integral inverse
+    certificates and two constructions.
+- id: https://github.com/Ranbaixin/tribonacci-shift-complexity/tree/ede20e6a9c08dd05a027da039ea859802c85f6d4/results/fibonacci-nine
+  relationship: builds-on
+  note: The earlier construction gives the upper bound for the zero extension.
+- id: https://github.com/Ranbaixin/tribonacci-shift-complexity/tree/39effc94c79cf8218fb2514ee0cf3827a934e4cc/results/fibonacci-msd
+  relationship: builds-on
+  note: Original state-count semantics, including the small shifts.
