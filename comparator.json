@@ -1,0 +1,14 @@
+{
+  "challenge_module": "MultiChallenge",
+  "solution_module": "MultiSolution",
+  "theorem_names": [
+    "Multinacci.logarithmic",
+    "Multinacci.lower",
+    "Multinacci.fibonacci"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ]
+}
