@@ -1,0 +1,30 @@
+import LayerOrbit
+open NP13
+
+variable {Q B : Type} {k : ℕ}
+
+example [Fintype Q] (φ : Q → List Q) (u : ∀ x, (φ x).length = k) (h : Q → B) :
+    ∃ s d : ℕ, s ≤ max 1 (Fintype.card Q - 2) * (Fintype.card Q).choose 2 ∧
+      0 < d ∧ R φ h = s+d+1 ∧
+      (∀ m : ℕ, (∀ q : ℕ, 0 < q → q ≤ (Fintype.card Q).choose 2 → q ∣ m) → d ∣ m) ∧
+      ∀ (i e : ℕ), 0 < e → (At φ h i = At φ h (i+e) ↔ s ≤ i ∧ d ∣ e) :=
+  classify φ u h
+
+example {n k : ℕ} (hn : 0 < n) (hk : 2 ≤ k) (σ : Equiv.Perm (Fin n)) :
+    Exact (n+1) k (orderOf σ + 1) :=
+  exact_permutation hn hk σ
+
+open NP13.Paper
+example (n k : ℕ) (hn : 2 ≤ n) (hk : 2 ≤ k) :
+    ∃ (φ : Fin n → List (Fin n)) (h : Fin n → Bool) (z : Fin n),
+      (∀ x, (φ x).length = k) ∧
+      (∃ u, φ z = z :: u) ∧
+      (∀ x, ∃ r : ℕ, x ∈ (List.flatMap φ)^[r] [z]) ∧
+      (h z = false ∧ ∃ x, h x = true) ∧
+      0 < (Finset.univ : Finset (Equiv.Perm (Fin (n-1)))).sup orderOf ∧
+      (∀ p : ℕ, (∃ s : ℕ, ∀ r, s ≤ r → ∀ x y,
+        level φ h r x y ↔ level φ h (r+p) x y) ↔
+        p ∣ (Finset.univ : Finset (Equiv.Perm (Fin (n-1)))).sup orderOf) ∧
+      (Finset.univ : Finset (Equiv.Perm (Fin (n-1)))).sup orderOf ≤
+        Nat.card (Set.range (level φ h)) :=
+  original n k hn hk

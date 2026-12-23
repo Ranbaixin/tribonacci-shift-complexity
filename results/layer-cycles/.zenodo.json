@@ -1,0 +1,31 @@
+{
+  "access_right": "open",
+  "creators": [
+    {
+      "name": "Ranbaixin"
+    }
+  ],
+  "description": "For a uniform substitution on n letters followed by a letter coding, count the distinct labelled equality relations of the coded blocks across all iteration levels. We classify every repetition, prove that the least onset is at most max(1,n-2) times binom(n,2), and show that the least positive eventual period divides lcm(1,...,binom(n,2)). For n and substitution length k both at least two, every permutation order on n-1 symbols occurs as the exact eventual period, even with all letters reachable from a prolongable start and both binary output values used. The maximum such order therefore bounds the maximum relation count from below.",
+  "keywords": [
+    "Lean 4",
+    "discrete mathematics",
+    "formal verification"
+  ],
+  "language": "eng",
+  "license": "mit",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/Ranbaixin/tribonacci-shift-complexity/tree/edad72c6d96748c20bcfbf9d4a62a8b392b51028/results/edge-periods",
+      "relation": "isDerivedFrom",
+      "resource_type": "software"
+    },
+    {
+      "identifier": "https://doi.org/10.1142/S0129054109006966",
+      "relation": "references",
+      "resource_type": "publication"
+    }
+  ],
+  "title": "Repeated relations and permutation periods of uniform substitutions",
+  "upload_type": "software",
+  "version": "5.5.0-rc.b2042f0dbf"
+}

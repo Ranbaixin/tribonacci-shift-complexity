@@ -1,0 +1,43 @@
+name = "RelationCycles"
+version = "1.0.0"
+defaultTargets = ["LayerOrbit"]
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4.git"
+rev = "56a005855ea17e0b0958f73ec801ae140b0a1679"
+
+[[lean_lib]]
+name = "PairTools"
+[[lean_lib]]
+name = "PairRank"
+[[lean_lib]]
+name = "PairLoop"
+[[lean_lib]]
+name = "PairUniform"
+[[lean_lib]]
+name = "LayerBlocks"
+[[lean_lib]]
+name = "LayerCount"
+[[lean_lib]]
+name = "OrbitSize"
+[[lean_lib]]
+name = "UniformRows"
+[[lean_lib]]
+name = "CycleRows"
+[[lean_lib]]
+name = "Reachable"
+[[lean_lib]]
+name = "Landau"
+[[lean_lib]]
+name = "AllLengths"
+[[lean_lib]]
+name = "ExactPeriod"
+[[lean_lib]]
+name = "ExactLandau"
+[[lean_lib]]
+name = "Paper"
+[[lean_lib]]
+name = "LayerOrbit"
+[[lean_lib]]
+name = "LayerChallenge"
