@@ -1,0 +1,20 @@
+name: Dyadic oscillation of a sum of maximal prime powers preflight
+'on':
+  push:
+    branches:
+    - research/v55-preflight-prime-oscillation
+permissions:
+  contents: read
+jobs:
+  mechanical:
+    uses: PalomarRegistry/PalomarSubmission/.github/workflows/submission.yml@44e9b92236abf993fa0e97c7d01046bd661a8d61
+    with:
+      repository: ${{ github.repository }}
+      commit: ${{ github.sha }}
+      pipeline_commit: 44e9b92236abf993fa0e97c7d01046bd661a8d61
+      request_id: cbacf8499136
+      mode: full
+      execution_profile: palomar-standard-v1
+      options: '{"authorization_relationship": "I am a responsible author or maintainer",
+        "comparator_config_path": "results/prime-oscillation/comparator.json", "project_path":
+        "results/prime-oscillation"}'

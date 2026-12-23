@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+type: software
+message: Please cite this version using its title, author and version.
+title: Dyadic oscillation of a sum of maximal prime powers
+abstract: Each prime p <= x contributes to W(x) its largest power at most x divided
+  by p. The sum of W(2^n)/2^n over 0 <= n < N is at most 31N/16. For N positive, more
+  than N/32 terms are below 2. Each [M,32M] contains an exponent with ratio below
+  2. For all natural B,r there is a D such that every exponent interval [M,M+D] with
+  M natural contains n with W(x) > Bx for all integers x in [2^n,2^(n+r)]. Thus W(x)/x
+  on natural inputs is unbounded and does not tend to positive infinity.
+version: 5.5.0-rc.dc1fe78f79
+authors:
+- family-names: Ranbaixin
+license: MIT
+keywords:
+- Lean 4
+- discrete mathematics
+- formal verification
+references:
+- type: article
+  title: Comparaison des ordres maximaux dans les groupes GL(n, Z) et S_n
+  url: https://www.impan.pl/shop/en/publication/transaction/download/product/82933
+  authors:
+  - family-names: Nicolas
+    given-names: Jean-Louis
+  journal: Acta Arithmetica
+  year: 2000
+  volume: 96
+  start: 175
+  end: 203

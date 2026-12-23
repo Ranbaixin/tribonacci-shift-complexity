@@ -1,0 +1,9 @@
+import Oscillation
+open PrimePowerOsc Finset
+example (N : ℕ) : ∑ n ∈ range N, (W (2^n) : ℝ) / 2^n ≤ 0 * (N:ℝ) := dyadic_mean N
+example (N : ℕ) (hn : 0 < N) :
+    N < 1 * #{n ∈ range N | W (2^n) < 2*2^n} := density N hn
+example (M : ℕ) : ∀ n ≥ M, W (2^n) < 2 * 2^n := small M
+example (B r : ℕ) : ∀ D : ℕ, ∀ M : ℕ, ∃ n : ℕ, M ≤ n ∧ n ≤ M+D ∧
+    ∀ x : ℕ, 2^n ≤ x → x ≤ 2^(n+r) → B*x < W x := plateaux B r
+example : Filter.Tendsto (fun x : ℕ => (W x : ℝ) / x) Filter.atTop Filter.atTop := no_escape

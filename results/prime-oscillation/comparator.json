@@ -1,0 +1,16 @@
+{
+  "challenge_module": "OscillationChallenge",
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "solution_module": "Oscillation",
+  "theorem_names": [
+    "PrimePowerOsc.dyadic_mean",
+    "PrimePowerOsc.density",
+    "PrimePowerOsc.small",
+    "PrimePowerOsc.plateaux",
+    "PrimePowerOsc.no_escape"
+  ]
+}

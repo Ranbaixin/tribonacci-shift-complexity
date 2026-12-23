@@ -1,0 +1,78 @@
+version: v0.4
+project:
+  name: Dyadic oscillation of a sum of maximal prime powers
+  description: Each prime p <= x contributes to W(x) its largest power at most x divided
+    by p. The sum of W(2^n)/2^n over 0 <= n < N is at most 31N/16. For N positive,
+    more than N/32 terms are below 2. Each [M,32M] contains an exponent with ratio
+    below 2. For all natural B,r there is a D such that every exponent interval [M,M+D]
+    with M natural contains n with W(x) > Bx for all integers x in [2^n,2^(n+r)].
+    Thus W(x)/x on natural inputs is unbounded and does not tend to positive infinity.
+  authors:
+  - Ranbaixin
+  responsible_maintainers:
+  - Ranbaixin
+  license: MIT
+classification:
+  arxiv:
+  - math.NT
+  msc2020:
+  - 11N37
+  - 11B05
+sources:
+- title: Mathlib, Primorial
+  type: other
+  id: https://github.com/leanprover-community/mathlib4/blob/56a005855ea17e0b0958f73ec801ae140b0a1679/Mathlib/NumberTheory/Primorial.lean
+  authors:
+  - Patrick Stevens
+  - Yury Kudryashov
+  - Bhavik Mehta
+  relationship: background
+  note: Combines primorial_add_le with the central binomial estimate to count primes
+    in dyadic intervals.
+- title: Mathlib, The sum of the reciprocals of the primes diverges
+  type: other
+  id: https://github.com/leanprover-community/mathlib4/blob/56a005855ea17e0b0958f73ec801ae140b0a1679/Mathlib/NumberTheory/SumPrimeReciprocals.lean
+  authors:
+  - Michael Stoll
+  relationship: background
+  note: Imports not_summable_one_div_on_primes for the finite coloring argument.
+- title: Comparaison des ordres maximaux dans les groupes GL(n, Z) et S_n
+  type: article
+  id: https://www.impan.pl/shop/en/publication/transaction/download/product/82933
+  authors:
+  - Jean-Louis Nicolas
+  relationship: adapts
+  note: Acta Arithmetica 96 (2000), 175-203. Uses the sum in (5.24) on page 194, restricted
+    to natural arguments. Compare the final sentence on that page.
+automation:
+  methods:
+  - method: agent
+    models:
+    - OpenAI GPT-6 family
+    framework: OpenAI Codex
+    prompting_notes: OpenAI Codex developed the arithmetic arguments, implemented
+      and checked the Lean proofs and prepared these materials. DeepSeek Flash and
+      MiMo assisted earlier work in the wider project. No model outputs are proof
+      premises.
+review:
+  status: agent-reviewed
+  reviewers:
+  - OpenAI Codex
+  notes: Local Codex review and deterministic verification. See VALIDATION.json for
+    the scope of the checks.
+fidelity:
+  divergences: We restrict (5.24) to integers x >= 1 and use W(0) = 0. We distinguish
+    unbounded values from divergence to infinity. This is an independent result about
+    W, with no assumption on the logarithms of primes. It does not address the sums
+    U and V or the ratio of maximal orders.
+status:
+  notes: Five comparison roots. No priority claim, claim of external peer review or
+    assertion about the intended meaning of the original text.
+related_formalizations:
+- id: https://github.com/leanprover-community/mathlib4/blob/56a005855ea17e0b0958f73ec801ae140b0a1679/Mathlib/NumberTheory/Primorial.lean
+  relationship: builds-on
+  note: Combines primorial_add_le with the central binomial estimate to count primes
+    in dyadic intervals.
+- id: https://github.com/leanprover-community/mathlib4/blob/56a005855ea17e0b0958f73ec801ae140b0a1679/Mathlib/NumberTheory/SumPrimeReciprocals.lean
+  relationship: builds-on
+  note: Imports not_summable_one_div_on_primes for the finite coloring argument.

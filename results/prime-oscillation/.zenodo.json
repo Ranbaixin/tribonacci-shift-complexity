@@ -1,0 +1,26 @@
+{
+  "access_right": "open",
+  "creators": [
+    {
+      "name": "Ranbaixin"
+    }
+  ],
+  "description": "Each prime p <= x contributes to W(x) its largest power at most x divided by p. The sum of W(2^n)/2^n over 0 <= n < N is at most 31N/16. For N positive, more than N/32 terms are below 2. Each [M,32M] contains an exponent with ratio below 2. For all natural B,r there is a D such that every exponent interval [M,M+D] with M natural contains n with W(x) > Bx for all integers x in [2^n,2^(n+r)]. Thus W(x)/x on natural inputs is unbounded and does not tend to positive infinity.",
+  "keywords": [
+    "Lean 4",
+    "discrete mathematics",
+    "formal verification"
+  ],
+  "language": "eng",
+  "license": "mit",
+  "related_identifiers": [
+    {
+      "identifier": "https://www.impan.pl/shop/en/publication/transaction/download/product/82933",
+      "relation": "references",
+      "resource_type": "publication"
+    }
+  ],
+  "title": "Dyadic oscillation of a sum of maximal prime powers",
+  "upload_type": "software",
+  "version": "5.5.0-rc.dc1fe78f79"
+}

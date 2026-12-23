@@ -1,0 +1,61 @@
+{
+  "axioms": [
+    "'PrimePowerOsc.dyadic_mean' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'PrimePowerOsc.density' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'PrimePowerOsc.small' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'PrimePowerOsc.plateaux' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'PrimePowerOsc.no_escape' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  ],
+  "checks": [
+    "clean build",
+    "leanchecker per module",
+    "Comparator",
+    "con-ron --verified",
+    "NanoDa",
+    "Lean kernel",
+    "axiom audit",
+    "changed signatures rejected"
+  ],
+  "con_ron_declarations": 16496,
+  "local_receipt_sha256": "32efe2557e6dd8ebb96253bbb5bff0eb912d24d830b378baf076af29061d47b6",
+  "modules": [
+    "Contributions",
+    "Charge",
+    "Fees",
+    "Blocks",
+    "Mean",
+    "Buckets",
+    "Returns",
+    "Oscillation"
+  ],
+  "negative": "Five rejected changes set the mean bound to zero, force more than N small terms, require every late term to be small, require every gap bound to work or assert ordinary divergence.",
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "proof_inputs": {
+    "Blocks.lean": "84cf14204b44475b337e91b0d028f754743e7a230ca940c8f287d0a0d31442e4",
+    "Buckets.lean": "886b97afc7e1b3073b6353a5008039515ccdf011d2faae72bdb44096f7cf68cc",
+    "Charge.lean": "285cdd13a725ad6844bf3d6f26648ec88a9fb478a01157f27c24573fb9e05a3b",
+    "Contributions.lean": "88d48c56bee565dbe3f81e2aa7158a8110d890f9a04bc38ee112cf2b1ed816fc",
+    "Fees.lean": "50cff0d550b0443fac06e289a6661ef39bf262c67f300c010b59d88ca5b95030",
+    "Mean.lean": "086a299793347dee3eece077da6e7271a45ac28ab2c524d973a856addbf6714c",
+    "Oscillation.lean": "afd7c0c523c7eaa718028dd7427226cb5827126563f9a9eea66da949974a9201",
+    "OscillationChallenge.lean": "ea67e0776c0d081c16b7bdc7cb2121e558b5c85c69fe174ee0e5b61c35204f9a",
+    "Returns.lean": "b2201fcee9a51a8e2d81c2a827af2cbd3a19a3f88a38e7c9457a976215a17036",
+    "comparator.json": "34c7ddaa1798d7d718ec30d832e6e72f9631212e18736de921c14d08c724fce3",
+    "lake-manifest.json": "05fc09647bf7bc8ae78c720ebfec46be6a6c87b4cc03771b1eee1325deca72ec",
+    "lakefile.toml": "099afb92a8148b07378264a776217013b9cb2c8e58a2065aa8f732feefc917f2",
+    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c"
+  },
+  "proof_inputs_sha256": "4a8c194e059f1162f624648c78dee211bac3c79a76f67c5e8da61cdcf3311ecf",
+  "roots": [
+    "PrimePowerOsc.dyadic_mean",
+    "PrimePowerOsc.density",
+    "PrimePowerOsc.small",
+    "PrimePowerOsc.plateaux",
+    "PrimePowerOsc.no_escape"
+  ],
+  "scope": "Each prime p <= x contributes to W(x) its largest power at most x divided by p. The sum of W(2^n)/2^n over 0 <= n < N is at most 31N/16. For N positive, more than N/32 terms are below 2. Each [M,32M] contains an exponent with ratio below 2. For all natural B,r there is a D such that every exponent interval [M,M+D] with M natural contains n with W(x) > Bx for all integers x in [2^n,2^(n+r)]. Thus W(x)/x on natural inputs is unbounded and does not tend to positive infinity."
+}
