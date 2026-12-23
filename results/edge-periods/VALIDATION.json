@@ -1,0 +1,65 @@
+{
+  "axioms": [
+    "'ExactWidth.uniform_shift' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'ExactWidth.onset_bound' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'ExactWidth.tight' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'ExactWidth.cyclic_test' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'ExactWidth.period_120' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  ],
+  "checks": [
+    "clean build",
+    "leanchecker per module",
+    "Comparator",
+    "con-ron --verified",
+    "NanoDa",
+    "Lean kernel",
+    "axiom audit",
+    "changed signatures rejected"
+  ],
+  "con_ron_declarations": 4802,
+  "local_receipt_sha256": "78431c7e9110311b905b60a784258a0be90d56741d979d340bafb9d3929fd5cc",
+  "modules": [
+    "EdgeRows",
+    "Periods",
+    "Counting",
+    "Signals",
+    "Colors",
+    "Onset",
+    "Output",
+    "Sharp",
+    "Fourteen",
+    "WidthTheorems"
+  ],
+  "negative": "Five type checks change the shift threshold, the onset hypothesis, the sharp threshold, the edge iterate or the divisor 120. They check statement fidelity. Rejection alone does not refute an altered proposition.",
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "proof_inputs": {
+    "Colors.lean": "fd7483fa24caf53cbf4c87381950a239512b7a653478fad96c9f9b9ba90edeb2",
+    "Counting.lean": "9cf28ee870b7c31e9e221b1659aa31b89cfae8eeeb3ee86ec202fce017a36cc6",
+    "EdgeRows.lean": "169494981126584a42a8ac3eb84ff00b3a3003e92a0a00b8b823614fc1786b39",
+    "Fourteen.lean": "b205e7d38aa0154276f82963dcdef352318686ba71023dbe0f54ef405e900288",
+    "Onset.lean": "2b33300a2bef82c9ac42b7840d9d02f261ecad8a255264d11ff4788e0a63c7b3",
+    "Output.lean": "4ef8e017323bf501e3a404a39c66352bfa36da5a2914e972ed270d059bffeabe",
+    "Periods.lean": "5cf4f1137724c4b5d3173a55e719a74a5b584c70d007666c24ffb50f5b7084e5",
+    "Sharp.lean": "40b30ae06b9545fb34b49281b6f83310b0de785658119c951d631db1914afa62",
+    "Signals.lean": "b6905d307cbb0ad00f21b7a305581e6d1c9b157daf178fad33f56c40fbe8fdc6",
+    "WidthChallenge.lean": "c568ec8a41344dc083ae94e2114dc2bceaa40ec818ce226d306ce40bb4d84a00",
+    "WidthTheorems.lean": "2ecc01f2d7e27cfe1eecd2d207c575c35d008bc5d0b399b036c815d4a02ef981",
+    "comparator.json": "0812d529e8072c9acd2e0b2b25bd543abf30e3e2483b93af8cd54973aaf48c84",
+    "lake-manifest.json": "008106b81f027cc0202c4d96d292c7fc4f9f128e98b2964d3c2ab9d526462cbd",
+    "lakefile.toml": "df5a5c21acb058fee3447f649a2fab9c3222a87b05c47f029624d58448b3137d",
+    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c"
+  },
+  "proof_inputs_sha256": "cce64fb48cc83cabaa933c193fd4883954b48527638a7a88747b7677d331591e",
+  "roots": [
+    "ExactWidth.uniform_shift",
+    "ExactWidth.onset_bound",
+    "ExactWidth.tight",
+    "ExactWidth.cyclic_test",
+    "ExactWidth.period_120"
+  ],
+  "scope": "For an m-state deterministic machine compare two states by their outputs on every word of length exactly n. Assume a nonempty finite connected spanning family of non-loop edges. On each edge one letter maps its ends onto a designated successor edge in either order and every other letter merges them. Every eventual period of the resulting partitions works from length m-2, with a common positive period for all output assignments. This bound is sharp for each m >= 3. We prove a binary-output test for cyclic edge actions and construct a minimal reachable binary 14-state example with least positive period 120."
+}

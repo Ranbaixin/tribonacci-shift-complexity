@@ -1,0 +1,16 @@
+{
+  "challenge_module": "WidthChallenge",
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "solution_module": "WidthTheorems",
+  "theorem_names": [
+    "ExactWidth.uniform_shift",
+    "ExactWidth.onset_bound",
+    "ExactWidth.tight",
+    "ExactWidth.cyclic_test",
+    "ExactWidth.period_120"
+  ]
+}

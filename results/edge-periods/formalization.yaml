@@ -1,0 +1,100 @@
+version: v0.4
+project:
+  name: A sharp onset bound for exact-length state equivalence
+  description: For an m-state deterministic machine compare two states by their outputs
+    on every word of length exactly n. Assume a nonempty finite connected spanning
+    family of non-loop edges. On each edge one letter maps its ends onto a designated
+    successor edge in either order and every other letter merges them. Every eventual
+    period of the resulting partitions works from length m-2, with a common positive
+    period for all output assignments. This bound is sharp for each m >= 3. We prove
+    a binary-output test for cyclic edge actions and construct a minimal reachable
+    binary 14-state example with least positive period 120.
+  authors:
+  - Ranbaixin
+  responsible_maintainers:
+  - Ranbaixin
+  license: MIT
+classification:
+  arxiv:
+  - cs.FL
+  - math.CO
+  msc2020:
+  - 68Q45
+  - 05C20
+sources:
+- title: Mathlib, cardinality of finite sets
+  type: other
+  id: https://github.com/leanprover-community/mathlib4/blob/56a005855ea17e0b0958f73ec801ae140b0a1679/Mathlib/Data/Finset/Card.lean
+  authors:
+  - Leonardo de Moura
+  - Jeremy Avigad
+  relationship: background
+  note: Finset.card_image_iff detects strict partition refinement.
+- title: Mathlib, pigeonhole principle
+  type: other
+  id: https://github.com/leanprover-community/mathlib4/blob/56a005855ea17e0b0958f73ec801ae140b0a1679/Mathlib/Data/Fintype/Pigeonhole.lean
+  authors:
+  - Mario Carneiro
+  relationship: background
+  note: Finite.exists_ne_map_eq_of_infinite yields a common return of the edge maps.
+- title: A sharp onset bound for exact-length state equivalence
+  type: original-proof
+  relationship: other
+  note: The exact-length results are presented here. The other references provide
+    library support and context.
+- title: 'Automatic Sequences: Theory, Applications, Generalizations'
+  type: book
+  id: https://doi.org/10.1017/CBO9780511546563.007
+  authors:
+  - Jean-Paul Allouche
+  - Jeffrey Shallit
+  relationship: background
+  note: Chapter 6, proof of Lemma 6.9.1, uses equality of coded blocks.
+- title: On Uniformly Recurrent Morphic Sequences
+  type: paper
+  id: https://doi.org/10.1142/S0129054109006966
+  authors:
+  - François Nicolas
+  - Yuri Pritykin
+  relationship: background
+  note: Section 4.1, Lemmas 11 and 12 already give ultimate periodicity. Question
+    13 asks about total partition count.
+- title: On the average complexity of Moore's state minimization algorithm
+  type: paper
+  id: https://arxiv.org/abs/0902.1048
+  authors:
+  - Frédérique Bassino
+  - Julien David
+  - Cyril Nicaud
+  relationship: background
+  note: Section 2.2 and Proposition 2.1 use all words up to a cutoff. Our partitions
+    use one exact length.
+automation:
+  methods:
+  - method: agent
+    models:
+    - OpenAI GPT-6 family
+    framework: OpenAI Codex
+    prompting_notes: OpenAI Codex developed the proofs and examples, formalized and
+      independently reviewed them and prepared the submission. DeepSeek Flash and
+      MiMo assisted earlier work in the wider project only.
+review:
+  status: agent-reviewed
+  reviewers:
+  - OpenAI Codex
+  notes: Local Codex review and deterministic verification. See VALIDATION.json.
+fidelity:
+  divergences: The sharp onset bound goes beyond eventual periodicity of coded block
+    equality and assumes a connected family closed under the specified edge action.
+    Only the cyclic test requires binary outputs and a common edge return. The examples
+    themselves use binary outputs.
+status:
+  notes: Five comparison roots. We make no claim of a minimum realization size for
+    period 120, priority or peer review.
+related_formalizations:
+- id: https://github.com/leanprover-community/mathlib4/blob/56a005855ea17e0b0958f73ec801ae140b0a1679/Mathlib/Data/Finset/Card.lean
+  relationship: builds-on
+  note: Finset.card_image_iff detects strict partition refinement.
+- id: https://github.com/leanprover-community/mathlib4/blob/56a005855ea17e0b0958f73ec801ae140b0a1679/Mathlib/Data/Fintype/Pigeonhole.lean
+  relationship: builds-on
+  note: Finite.exists_ne_map_eq_of_infinite yields a common return of the edge maps.

@@ -1,0 +1,36 @@
+{
+  "access_right": "open",
+  "creators": [
+    {
+      "name": "Ranbaixin"
+    }
+  ],
+  "description": "For an m-state deterministic machine compare two states by their outputs on every word of length exactly n. Assume a nonempty finite connected spanning family of non-loop edges. On each edge one letter maps its ends onto a designated successor edge in either order and every other letter merges them. Every eventual period of the resulting partitions works from length m-2, with a common positive period for all output assignments. This bound is sharp for each m >= 3. We prove a binary-output test for cyclic edge actions and construct a minimal reachable binary 14-state example with least positive period 120.",
+  "keywords": [
+    "Lean 4",
+    "discrete mathematics",
+    "formal verification"
+  ],
+  "language": "eng",
+  "license": "mit",
+  "related_identifiers": [
+    {
+      "identifier": "https://arxiv.org/abs/0902.1048",
+      "relation": "references",
+      "resource_type": "publication"
+    },
+    {
+      "identifier": "https://doi.org/10.1017/CBO9780511546563.007",
+      "relation": "references",
+      "resource_type": "publication"
+    },
+    {
+      "identifier": "https://doi.org/10.1142/S0129054109006966",
+      "relation": "references",
+      "resource_type": "publication"
+    }
+  ],
+  "title": "A sharp onset bound for exact-length state equivalence",
+  "upload_type": "software",
+  "version": "5.5.0-rc.6fefae4a56"
+}

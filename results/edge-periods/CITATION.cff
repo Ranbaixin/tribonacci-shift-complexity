@@ -1,0 +1,47 @@
+cff-version: 1.2.0
+type: software
+message: Please cite this version using its title, author and version.
+title: A sharp onset bound for exact-length state equivalence
+abstract: For an m-state deterministic machine compare two states by their outputs
+  on every word of length exactly n. Assume a nonempty finite connected spanning family
+  of non-loop edges. On each edge one letter maps its ends onto a designated successor
+  edge in either order and every other letter merges them. Every eventual period of
+  the resulting partitions works from length m-2, with a common positive period for
+  all output assignments. This bound is sharp for each m >= 3. We prove a binary-output
+  test for cyclic edge actions and construct a minimal reachable binary 14-state example
+  with least positive period 120.
+version: 5.5.0-rc.6fefae4a56
+authors:
+- family-names: Ranbaixin
+license: MIT
+keywords:
+- Lean 4
+- discrete mathematics
+- formal verification
+references:
+- type: article
+  title: On the average complexity of Moore's state minimization algorithm
+  url: https://arxiv.org/abs/0902.1048
+  authors:
+  - family-names: Bassino
+    given-names: Frédérique
+  - family-names: David
+    given-names: Julien
+  - family-names: Nicaud
+    given-names: Cyril
+- type: book
+  title: 'Automatic Sequences: Theory, Applications, Generalizations'
+  url: https://doi.org/10.1017/CBO9780511546563.007
+  authors:
+  - family-names: Allouche
+    given-names: Jean-Paul
+  - family-names: Shallit
+    given-names: Jeffrey
+- type: article
+  title: On Uniformly Recurrent Morphic Sequences
+  url: https://doi.org/10.1142/S0129054109006966
+  authors:
+  - family-names: Nicolas
+    given-names: François
+  - family-names: Pritykin
+    given-names: Yuri
