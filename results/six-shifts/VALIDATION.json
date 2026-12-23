@@ -1,0 +1,29 @@
+{
+  "checks": [
+    "Lean compilation and replay",
+    "Comparator",
+    "Lean default kernel",
+    "con-ron --verified",
+    "NanoDa",
+    "axiom audit",
+    "negative controls"
+  ],
+  "con_ron_declarations": 4032,
+  "negative_control_count": 19,
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "proof_inputs_sha256": "465c1884fb05152f4e62d45d345e49ae81ee2dc2dd5f58322fbbb0ae0bee54fe",
+  "roots": [
+    "Tribonacci.Shift33.exact_count",
+    "Tribonacci.Shift34.exact_count",
+    "Tribonacci.Shift43.exact_count",
+    "Tribonacci.Shift45.exact_count",
+    "Tribonacci.Shift80.exact_count",
+    "Tribonacci.Shift82.exact_count"
+  ],
+  "scope": "Tribonacci shifts 33, 34, 43, 45, 80 and 82 have minimum live-state counts 37, 44, 55, 55, 78 and 60 respectively. The forbidden run is 111. Numerals are binary, most significant digit first. The empty word and leading zeros are allowed. Inputs with a forbidden run of ones have undefined output. Counts exclude any rejecting sink.",
+  "scope_note": "Checks cover the proof inputs and listed declarations. Prior byte-identical proofs reuse existing evidence. No official registry outcome is implied."
+}
