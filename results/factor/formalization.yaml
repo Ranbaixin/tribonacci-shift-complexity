@@ -1,0 +1,75 @@
+version: v0.4
+project:
+  name: A quadratic lower bound for factor equality in binary automatic sequences
+  description: For odd p at least three, marking the multiples of p uses p input states.
+    Testing equality of factors on synchronized binary tracks for two starts and a
+    length needs at least p^2 states, even with partial transitions. An input budget
+    m at least three gives a worst-case lower bound (m-1)^2.
+  authors:
+  - Ranbaixin
+  responsible_maintainers:
+  - Ranbaixin
+  license: MIT
+classification:
+  arxiv:
+  - cs.FL
+  - math.CO
+  msc2020:
+  - 68Q45
+  - 68R15
+sources:
+- title: Related Lean source for A quadratic lower bound for factor equality in binary
+    automatic sequences
+  type: other
+  id: https://github.com/Ranbaixin/tribonacci-shift-complexity/tree/c6775483e5bb3b098081a65359f508db0311cdec
+  authors:
+  - Ranbaixin
+  relationship: adapts
+  note: The proof is byte-identical to the linked development. The standalone comparison
+    is packaged separately.
+- title: Complexity of Linear Subsequences of k-Automatic Sequences, Section 6
+  id: https://arxiv.org/abs/2512.10017v5
+  type: other
+  relationship: background
+  authors:
+  - Delaram Moradi
+  - Narad Rampersad
+  - Jeffrey Shallit
+automation:
+  methods:
+  - method: agent
+    models:
+    - OpenAI GPT-6 family
+    framework: OpenAI Codex
+    prompting_notes: Mathematical derivations, formal verification and reproducible
+      finite certificates.
+  - method: agent
+    models:
+    - DeepSeek Flash
+    - MiMo V2.6 Flash
+    - MiMo V2.6 Pro
+    prompting_notes: Historical exploration and checks across the project. No external
+      answer is an axiom.
+review:
+  status: agent-reviewed
+  reviewers:
+  - OpenAI Codex
+  notes: Separate Codex sessions checked the theorem statements, Lean evidence and
+    distribution files. Local kernel checks are independent of these assessments.
+    No peer review is claimed.
+fidelity:
+  divergences: For odd p at least three, marking the multiples of p uses p input states.
+    Testing equality of factors on synchronized binary tracks for two starts and a
+    length needs at least p^2 states, even with partial transitions. An input budget
+    m at least three gives a worst-case lower bound (m-1)^2. The complete scope is
+    specified in the compared declarations.
+status:
+  notes: Compared roots are listed in comparator.json. This project includes the substantive
+    Lean development.
+
+related_formalizations:
+- id: https://github.com/Ranbaixin/tribonacci-shift-complexity/tree/c6775483e5bb3b098081a65359f508db0311cdec
+  relationship: builds-on
+  note: The Lean proof is byte-identical to the pinned development. This package independently
+    states the Challenge and supplies a separate Comparator configuration; it does
+    not claim an independent proof.

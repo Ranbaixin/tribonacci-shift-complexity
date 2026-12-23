@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+type: software
+message: Please cite this version using its title, author and version.
+title: A quadratic lower bound for factor equality in binary automatic sequences
+abstract: For odd p at least three, marking the multiples of p uses p input states.
+  Testing equality of factors on synchronized binary tracks for two starts and a length
+  needs at least p^2 states, even with partial transitions. An input budget m at least
+  three gives a worst-case lower bound (m-1)^2.
+version: 5.3.1-rc.b95405747f
+authors:
+- family-names: Ranbaixin
+license: MIT
+keywords:
+- Lean 4
+- discrete mathematics
+- formal verification
+references:
+- type: software
+  title: Source development for A quadratic lower bound for factor equality in binary
+    automatic sequences
+  url: https://github.com/Ranbaixin/tribonacci-shift-complexity/tree/c6775483e5bb3b098081a65359f508db0311cdec
+  authors:
+  - family-names: Ranbaixin
