@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+type: software
+message: Please cite this version using its title, author and version.
+title: When boundary layers determine the cost of factor equality for periodic markers
+abstract: For the indicator of multiples of any p >= 3 in any radix k >= 2, compare
+  two factors given their starts and common length n. We give exact counts of residual
+  languages over n = 0, over n >= p and over k*n >= p-1. Let H be the sum of the first
+  and third counts. The minimum over partial deterministic comparators equals H exactly
+  when p <= k+1. For every L >= 0 with k^L <= p-2, at least H + max(0,5L - [k=2 and
+  p even]) states are necessary.
+version: 5.5.0-rc.84860b82e1
+authors:
+- family-names: Ranbaixin
+license: MIT
+keywords:
+- Lean 4
+- discrete mathematics
+- formal verification
+references:
+- type: software
+  title: Exact state counts for factor equality in a periodic sequence
+  url: https://github.com/Ranbaixin/tribonacci-shift-complexity/tree/e06be6d88465821465c95f816ecce19289cd8513/results/marker-exact
+  authors:
+  - family-names: Ranbaixin

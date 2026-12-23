@@ -1,0 +1,14 @@
+import Boundaries
+open MarkerWindows
+variable {p k R L m : ℕ} (hp : 3 ≤ p) (hk : 2 ≤ k) (big : p ≤ k^R)
+example : Nat.card (Set.range (atZero p k)) = total p k (vz p) 1 R ^ 3 :=
+  zero_size hp hk big
+example : Nat.card (Set.range (atFull p k)) = total p k (va p) 1 R + 1 :=
+  full_size hp hk big
+example : Nat.card (Set.range (later p k)) = lateNumber p k R + 1 :=
+  late_size hp hk big
+example (l : k^L+2 ≤ p) (h : m ∈ sizes p k) :
+    baseline p k R + credit p k L + 1 ≤ m :=
+  lower hp hk big l h
+example : IsLeast (sizes p k) (baseline p k R) ↔ p ≤ k + 2 :=
+  tight hp hk big

@@ -1,0 +1,16 @@
+{
+  "challenge_module": "BoundaryChallenge",
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "solution_module": "Boundaries",
+  "theorem_names": [
+    "MarkerWindows.zero_size",
+    "MarkerWindows.full_size",
+    "MarkerWindows.late_size",
+    "MarkerWindows.lower",
+    "MarkerWindows.tight"
+  ]
+}

@@ -1,0 +1,69 @@
+name = "FactorBound"
+version = "1.0.0"
+defaultTargets = ["Boundaries"]
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4.git"
+rev = "56a005855ea17e0b0958f73ec801ae140b0a1679"
+
+[[lean_lib]]
+name = "FactorialInput"
+[[lean_lib]]
+name = "Marker"
+[[lean_lib]]
+name = "Absence"
+[[lean_lib]]
+name = "Live"
+[[lean_lib]]
+name = "Suffix"
+[[lean_lib]]
+name = "Realize"
+[[lean_lib]]
+name = "Refine"
+[[lean_lib]]
+name = "Coordinates"
+[[lean_lib]]
+name = "Layers"
+[[lean_lib]]
+name = "Intervals"
+[[lean_lib]]
+name = "Windows"
+[[lean_lib]]
+name = "Observations"
+[[lean_lib]]
+name = "Signals"
+[[lean_lib]]
+name = "Probe"
+[[lean_lib]]
+name = "Recover"
+[[lean_lib]]
+name = "ZeroSplit"
+[[lean_lib]]
+name = "Saturated"
+[[lean_lib]]
+name = "Census"
+[[lean_lib]]
+name = "Realization"
+[[lean_lib]]
+name = "Late"
+[[lean_lib]]
+name = "LateWitness"
+[[lean_lib]]
+name = "LateCount"
+[[lean_lib]]
+name = "BaseCount"
+[[lean_lib]]
+name = "Gap"
+[[lean_lib]]
+name = "Moving"
+[[lean_lib]]
+name = "Bonus"
+[[lean_lib]]
+name = "Growth"
+[[lean_lib]]
+name = "Limits"
+[[lean_lib]]
+name = "Boundaries"
+[[lean_lib]]
+name = "BoundaryChallenge"
