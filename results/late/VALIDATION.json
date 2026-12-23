@@ -1,0 +1,25 @@
+{
+  "checks": [
+    "Lean compilation and replay",
+    "Comparator",
+    "Lean default kernel",
+    "con-ron --verified",
+    "NanoDa",
+    "axiom audit",
+    "negative controls"
+  ],
+  "con_ron_declarations": 1717,
+  "negative_control_count": 1,
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "proof_inputs_sha256": "27e8a7370bb7f48abdae165a5cb7e4b1aeab3990751c8b722bfb6de5ef480b27",
+  "roots": [
+    "Multinacci.Late.cutoff",
+    "Multinacci.Late.precise"
+  ],
+  "scope": "For shift s > 0 and d ≥ 2, let j be the unique index with cut(j) < s ≤ cut(j+1), where cut sums the initial positional weights. Legal prefixes with the same trailing count of ones agree on every suffix longer than j. Some pair differs on a suffix of length j with both extensions legal. This measures a distinguishing length within one phase, without claiming a minimum machine size.",
+  "scope_note": "Checks cover the proof inputs and listed declarations. Prior byte-identical proofs reuse existing evidence. No official registry outcome is implied."
+}

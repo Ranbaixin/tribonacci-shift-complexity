@@ -1,0 +1,13 @@
+{
+  "challenge_module": "CutoffChallenge",
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "solution_module": "CutoffSolution",
+  "theorem_names": [
+    "Multinacci.Late.cutoff",
+    "Multinacci.Late.precise"
+  ]
+}
