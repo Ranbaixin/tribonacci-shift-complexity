@@ -1,0 +1,45 @@
+name = "TribonacciShifts"
+version = "1.0.0"
+defaultTargets = ["ProbeCount"]
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4.git"
+rev = "56a005855ea17e0b0958f73ec801ae140b0a1679"
+[[lean_lib]]
+name = "MultinacciSpec"
+[[lean_lib]]
+name = "LayerBound"
+[[lean_lib]]
+name = "MultiCut"
+[[lean_lib]]
+name = "MultiGrowth"
+[[lean_lib]]
+name = "CanonicalPoint"
+[[lean_lib]]
+name = "Phase"
+[[lean_lib]]
+name = "Frame"
+[[lean_lib]]
+name = "Triple"
+[[lean_lib]]
+name = "Opposite"
+[[lean_lib]]
+name = "Placement"
+[[lean_lib]]
+name = "ProbeLift"
+[[lean_lib]]
+name = "Ruler"
+[[lean_lib]]
+name = "Nearby"
+[[lean_lib]]
+name = "Far"
+[[lean_lib]]
+name = "Reply"
+[[lean_lib]]
+name = "OneProbe"
+[[lean_lib]]
+name = "ProbeWidth"
+[[lean_lib]]
+name = "ProbeCount"
+[[lean_lib]]
+name = "ProbeChallenge"

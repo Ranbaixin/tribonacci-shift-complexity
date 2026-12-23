@@ -1,0 +1,13 @@
+import ProbeCount
+open Multinacci Multinacci.Probes Multinacci.CanonicalPoint
+
+variable (d s l : ℕ) (hd : 2 ≤ d) (w : List Bool) (pos : Bool)
+
+example (h : s < 2^d) : ∃! u, Probe d s pos u := unique_small d s hd h pos
+example (h : 1 ≤ d) : ∃! u, Probe d 0 pos u := unique_small d 0 h (Nat.two_pow_pos _) pos
+example : Probe d s pos w ↔ safeProbe d w ∧ (value d w + s = cut d w.length ∨
+    value d w + s = cut d w.length + 2^(d-2)) := one_probe d s hd pos w
+example : (∃ u : List Bool, Probe d s pos u ∧ u.length ≤ l) ↔
+    (if s < 2^(d-1) then s else s-2^(d-1)) ≤ cut d l := width d s l hd pos
+example : (∃ u : List Bool, Probe d s true u ∧ u.length ≤ l) ↔
+    s ≤ cut d l := width d s l hd false

@@ -1,0 +1,15 @@
+{
+  "challenge_module": "ProbeChallenge",
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "solution_module": "ProbeCount",
+  "theorem_names": [
+    "Multinacci.Probes.one_probe",
+    "Multinacci.Probes.unique_small",
+    "Multinacci.Probes.exactly_two",
+    "Multinacci.Probes.width"
+  ]
+}

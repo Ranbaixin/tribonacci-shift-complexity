@@ -1,0 +1,26 @@
+{
+  "access_right": "open",
+  "creators": [
+    {
+      "name": "Ranbaixin"
+    }
+  ],
+  "description": "For d >= 2 and shift s >= 0, recover the number of trailing ones of a legal prefix by reading the shifted d-bonacci letter after a common legal suffix. Consider either all padded legal prefixes or just those beginning in 1. Write c(r) for the sum of the first r weights and H = 2^(d-2). A suffix of length r legal from every phase works exactly when its value plus s equals c(r), or equals c(r)+H with r >= d-1. There is one test if s < 2H and exactly two otherwise. Their lengths differ by at most one. The minimum length is the first r with c(r) >= s for s < 2H, or c(r) >= s-H otherwise.",
+  "keywords": [
+    "Lean 4",
+    "discrete mathematics",
+    "formal verification"
+  ],
+  "language": "eng",
+  "license": "mit",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/Ranbaixin/tribonacci-shift-complexity/tree/655e9385823f5ac940350f0828510bb4e4028d7c/results/positive-canonical",
+      "relation": "isDerivedFrom",
+      "resource_type": "software"
+    }
+  ],
+  "title": "Classifying all single-suffix phase tests for shifted d-bonacci words",
+  "upload_type": "software",
+  "version": "5.5.0-rc.c374ddbca5"
+}

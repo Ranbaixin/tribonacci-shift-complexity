@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+type: software
+message: Please cite this version using its title, author and version.
+title: Classifying all single-suffix phase tests for shifted d-bonacci words
+abstract: For d >= 2 and shift s >= 0, recover the number of trailing ones of a legal
+  prefix by reading the shifted d-bonacci letter after a common legal suffix. Consider
+  either all padded legal prefixes or just those beginning in 1. Write c(r) for the
+  sum of the first r weights and H = 2^(d-2). A suffix of length r legal from every
+  phase works exactly when its value plus s equals c(r), or equals c(r)+H with r >=
+  d-1. There is one test if s < 2H and exactly two otherwise. Their lengths differ
+  by at most one. The minimum length is the first r with c(r) >= s for s < 2H, or
+  c(r) >= s-H otherwise.
+version: 5.5.0-rc.c374ddbca5
+authors:
+- family-names: Ranbaixin
+license: MIT
+keywords:
+- Lean 4
+- discrete mathematics
+- formal verification
+references:
+- type: software
+  title: Positive canonical inputs preserve the state complexity of shifted d-bonacci
+    words
+  url: https://github.com/Ranbaixin/tribonacci-shift-complexity/tree/655e9385823f5ac940350f0828510bb4e4028d7c/results/positive-canonical
+  authors:
+  - family-names: Ranbaixin

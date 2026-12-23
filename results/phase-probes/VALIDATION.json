@@ -1,0 +1,79 @@
+{
+  "axioms": [
+    "'Multinacci.Probes.one_probe' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Multinacci.Probes.unique_small' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Multinacci.Probes.exactly_two' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Multinacci.Probes.width' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  ],
+  "checks": [
+    "clean build",
+    "leanchecker per module",
+    "Comparator",
+    "con-ron --verified",
+    "NanoDa",
+    "Lean kernel",
+    "axiom audit",
+    "changed signatures rejected"
+  ],
+  "con_ron_declarations": 2386,
+  "local_receipt_sha256": "4c26a4eb17e83a36555cc665867d1ebd0443a0613a5d641f582679f9224e9376",
+  "modules": [
+    "MultinacciSpec",
+    "LayerBound",
+    "MultiCut",
+    "MultiGrowth",
+    "CanonicalPoint",
+    "Phase",
+    "Frame",
+    "Triple",
+    "Opposite",
+    "Placement",
+    "ProbeLift",
+    "Ruler",
+    "Nearby",
+    "Far",
+    "Reply",
+    "OneProbe",
+    "ProbeWidth",
+    "ProbeCount"
+  ],
+  "negative": "Five type errors check changes to the threshold, domain of d, minimum width of the second offset, the power of two and the positive-input formula. These are type checks against the original statements.",
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "proof_inputs": {
+    "CanonicalPoint.lean": "f0ff1951feaf82002d61c3c753254f039a7a562188b0a68e9c30306a2e4b8f22",
+    "Far.lean": "82d58b5ce25677c5625d8f4cd57c9433b57ef9323afe61794ec1417d31ad5706",
+    "Frame.lean": "62fb9b018ae029f75329c7aecd7cd6385369d8b343db602877b88030b47b2141",
+    "LayerBound.lean": "894b9f563b5fdafcb27d851df76064ae6b8d3be42ff535d0be89810934d8f769",
+    "MultiCut.lean": "539aa26bf9638f69d13309fdb86df6f49f4f60bb76c5adad162b0098d880f3e4",
+    "MultiGrowth.lean": "520f075a2dabb050070b3fd162244112791f67f9c89c6b75a2555e4ef5427cb4",
+    "MultinacciSpec.lean": "3cd70ca6860c0fb58a0b48f7914d19d62735be07ab641c4bea45c914f882eef1",
+    "Nearby.lean": "eb1f7f0b6c777a6515b0533d82d8b7eadeac9cdc5b8c959b2901854e092d4582",
+    "OneProbe.lean": "3d7beb5a62b374de89be26d972a9f46061c2da13aa749ba80c685c4c7de99de5",
+    "Opposite.lean": "1a589afdf6fbd806370e34b02135af3d5f9981ab38a70bfc99413989c5a6de20",
+    "Phase.lean": "a1d283c971373f02acfe82ea2ad1f1773f00e51897804764d0d61c4f25d47aab",
+    "Placement.lean": "538af02152602818ef5bc250d5a7d4c0b4f2b57dd943cedd87924e4b43605bb1",
+    "ProbeChallenge.lean": "39697dba2bfa87df4c18c8df966ca2772b76142a1bcab70a8b58250e01a0a4b9",
+    "ProbeCount.lean": "a5e669d71a5ebfd95c2c1b63a56e74f913f6795c4567129114a23dbbfa16e20c",
+    "ProbeLift.lean": "c4c06d54d6264272170101367a08215f474e0c6015f412718af1318e1c42c3f5",
+    "ProbeWidth.lean": "de5b2e869d26678fab8e915274ac95d45fa362652d40d38db414700ed4aed46b",
+    "Reply.lean": "f59afb8599a6fa32844a49941ced2688d0b5988329c903d23f63e423fa1c1f75",
+    "Ruler.lean": "2432cf725f2b1767ef7235073286b88e4781e25f66801ce8417acec2c92442b6",
+    "Triple.lean": "5dee6b9c9f82e8b74510e3e8dc2ed0b9d21b4107518b1e207e846144fbc55915",
+    "comparator.json": "ec21d0b51ed4bb9dbfb3542cadb74f8a208fd8a586030ba43f083732631392b1",
+    "lake-manifest.json": "f1912e56b19a2822dd282635c566f7310bfe331e2388a8e8d0b9de6156740129",
+    "lakefile.toml": "e6fe79818e1d8b44a8a06f35e6dae4fa71d167edabc8d6b1e99054f70a03301c",
+    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c"
+  },
+  "proof_inputs_sha256": "c6b3025602b204478b3d8178a4a4d7f7a0ab017b28c4301fa9163e89222ac572",
+  "roots": [
+    "Multinacci.Probes.one_probe",
+    "Multinacci.Probes.unique_small",
+    "Multinacci.Probes.exactly_two",
+    "Multinacci.Probes.width"
+  ],
+  "scope": "For d >= 2 and shift s >= 0, recover the number of trailing ones of a legal prefix by reading the shifted d-bonacci letter after a common legal suffix. Consider either all padded legal prefixes or just those beginning in 1. Write c(r) for the sum of the first r weights and H = 2^(d-2). A suffix of length r legal from every phase works exactly when its value plus s equals c(r), or equals c(r)+H with r >= d-1. There is one test if s < 2H and exactly two otherwise. Their lengths differ by at most one. The minimum length is the first r with c(r) >= s for s < 2H, or c(r) >= s-H otherwise."
+}

@@ -1,0 +1,102 @@
+version: v0.4
+project:
+  name: Classifying all single-suffix phase tests for shifted d-bonacci words
+  description: For d >= 2 and shift s >= 0, recover the number of trailing ones of
+    a legal prefix by reading the shifted d-bonacci letter after a common legal suffix.
+    Consider either all padded legal prefixes or just those beginning in 1. Write
+    c(r) for the sum of the first r weights and H = 2^(d-2). A suffix of length r
+    legal from every phase works exactly when its value plus s equals c(r), or equals
+    c(r)+H with r >= d-1. There is one test if s < 2H and exactly two otherwise. Their
+    lengths differ by at most one. The minimum length is the first r with c(r) >=
+    s for s < 2H, or c(r) >= s-H otherwise.
+  authors:
+  - Ranbaixin
+  responsible_maintainers:
+  - Ranbaixin
+  license: MIT
+classification:
+  arxiv:
+  - cs.FL
+  - math.CO
+  msc2020:
+  - 68Q45
+  - 68R15
+sources:
+- title: Positive canonical inputs preserve the state complexity of shifted d-bonacci
+    words
+  type: other
+  id: https://github.com/Ranbaixin/tribonacci-shift-complexity/tree/655e9385823f5ac940350f0828510bb4e4028d7c/results/positive-canonical
+  authors:
+  - Ranbaixin
+  relationship: adapts
+  note: Reuses definitions, prefix lemmas and positive access from the earlier existence
+    proof. The new classification proves necessity, multiplicities and minimum length.
+- title: State lower bounds for positive shifts of d-bonacci words
+  type: other
+  relationship: adapts
+  id: https://github.com/Ranbaixin/tribonacci-shift-complexity/tree/799bb94c8b328742e587af421b0512d4c7c12bcc
+  authors:
+  - Ranbaixin
+  note: Earlier all-input lower bound and finite d-bonacci substitution lemmas inherited
+    through the canonical-input project.
+- title: Exact minimal automata for shifted Tribonacci words
+  type: other
+  authors:
+  - Zixuan He
+  relationship: background
+  id: https://worldresearchstate.com/research/papers/WRS-P006010/v/1/
+  note: Section 3 treats strict illegal-input rejection in a window algorithm. We
+    study a single suffix legal from all phases.
+- title: Some algorithms to compute the conjugates of episturmian morphisms
+  type: article
+  id: https://www.numdam.org/item/ITA_2003__37_1_85_0.pdf
+  authors:
+  - Gwénaël Richomme
+  relationship: background
+  note: Lemma 2.2(4) gives the general composition rule. Here the finite identity
+    is proved directly.
+- title: Thermodynamic formalism and k-bonacci substitutions
+  type: other
+  id: https://arxiv.org/abs/1602.08340
+  authors:
+  - Jordan Emme
+  relationship: background
+  note: Proposition 5.1 identifies the nonempty bispecial prefixes. The proof here
+    needs only their finite recursion.
+automation:
+  methods:
+  - method: agent
+    models:
+    - OpenAI GPT-6 family
+    framework: OpenAI Codex
+    prompting_notes: OpenAI Codex developed the arguments, implemented the Lean proofs
+      and prepared and checked the package. Earlier project assistance is recorded
+      separately. No model output is a premise.
+  - method: agent
+    models:
+    - DeepSeek Flash
+    - MiMo V2.6 Flash
+    - MiMo V2.6 Pro
+    prompting_notes: Earlier project-level mathematical investigations and checks.
+      No model output is an axiom.
+review:
+  status: agent-reviewed
+  reviewers:
+  - OpenAI Codex
+  notes: Separate Codex reviews of the mathematics and statements. Local evidence
+    is summarized in VALIDATION.json.
+fidelity:
+  divergences: Prefix words are read most significant digit first. Empty suffixes
+    are allowed. Both canonical positive and padded inputs are covered. The test must
+    remain legal for every prefix. Multiple observations are outside the statement.
+status:
+  notes: Four comparison roots. No claim of priority or external peer review.
+related_formalizations:
+- id: https://github.com/Ranbaixin/tribonacci-shift-complexity/tree/655e9385823f5ac940350f0828510bb4e4028d7c/results/positive-canonical
+  relationship: builds-on
+  note: Reuses definitions, prefix lemmas and positive access from the earlier existence
+    proof. The new classification proves necessity, multiplicities and minimum length.
+- id: https://github.com/Ranbaixin/tribonacci-shift-complexity/tree/799bb94c8b328742e587af421b0512d4c7c12bcc
+  relationship: builds-on
+  note: Earlier all-input lower bound and finite d-bonacci substitution lemmas inherited
+    through the canonical-input project.
