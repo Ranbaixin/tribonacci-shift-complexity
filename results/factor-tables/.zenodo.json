@@ -1,0 +1,26 @@
+{
+  "access_right": "open",
+  "creators": [
+    {
+      "name": "Ranbaixin"
+    }
+  ],
+  "description": "Fix R word tables sharing m row labels. Table j has width Q_j > 0. A record consists of n >= 0 and two label sequences. Compare the two expansions in each table at offsets x,y for length n Q_j+z, where x,y,z range from 0 to Q_j-1. There are at most 6m^14 + m^28 (2+4m^2)^R different response functions. For N >= 1 and Q > 0, if a word of N rows first or last occurs at t in a word of N+1 rows of width Q, an aligned row pair has longest suffix-prefix overlap Q-t or t. For a fixed table of width Q, at most 4m^2 signed offsets d can each give the unique matching start Q+d among starts 1 through 2Q-1 for some N >= 1 rows within N+2 rows. A cyclic difference cover gives every offset using binary pulses. For b > 0, a binary table with 2b+1 labels and Q = 2b^2+1 realizes all 4b^2+1 offsets.",
+  "keywords": [
+    "Lean 4",
+    "discrete mathematics",
+    "formal verification"
+  ],
+  "language": "eng",
+  "license": "mit",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/Ranbaixin/tribonacci-shift-complexity/tree/834818f726cb638a1648ba3bae0c3016ae3e0ad4/results/factor-palette",
+      "relation": "isDerivedFrom",
+      "resource_type": "software"
+    }
+  ],
+  "title": "Longest row overlaps and factor equality at prescribed widths",
+  "upload_type": "software",
+  "version": "5.6.0-rc.a32f283e84"
+}

@@ -1,0 +1,27 @@
+import Profiles
+open DiscreteTheory.Rows
+universe u v w z
+variable {α : Type u} {M : Type v} {J : Type w} {I : Type z}
+
+example (Q : Int) (N : Nat) (X Y : Int → α) (t : Int)
+    (pos : 0 < Q) (len : 0 < N) (ok : occurs Q N X Y t)
+    (ex : (∀ v, occurs Q N X Y v → t ≤ v) ∨ (∀ v, occurs Q N X Y v → v ≤ t)) :
+    witness Q N X Y (t+1) := extremal_overlap Q N X Y t pos len ok ex
+
+example [Fintype I] [Fintype M] (W : M → Int → α)
+    (Q : Int) (D : I → Int) (inj : Function.Injective D) (ok : ∀ i, isolated W Q (D i)) :
+    Fintype.card I ≤ 3 * (Fintype.card M)^2 := isolated_bound W Q D inj ok
+
+example (Q : Int) (P : M → Int) (ok : covers Q P)
+    (d : Int) (dl : -Q < d) (du : d < Q) :
+    isolated (signals P) Q (d+1) := cyclic_pulses Q P ok d dl du
+
+example (b : Nat) (h : 0 < b) :
+    ∃ W : Option (Fin b × Bool) → Int → Bool,
+      ∀ d : Int, -(2*(b : Int)*b+1) ≤ d → d < 2*(b : Int)*b+1 →
+        isolated W (2*(b : Int)*b+1) d := all_shifts b h
+
+example [Fintype M] [Fintype J] [Fintype I] (W : J → M → Int → α)
+    (Q : J → Int) (pos : ∀ j, 0 < Q j) (R : I → Record M) (h : separated W Q R) :
+    Fintype.card I ≤ 6*(Fintype.card M)^14 +
+      (Fintype.card M)^28 * (1+4*(Fintype.card M)^2)^(Fintype.card J) := response_bound W Q pos R h

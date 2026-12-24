@@ -1,0 +1,91 @@
+version: v0.4
+project:
+  name: Longest row overlaps and factor equality at prescribed widths
+  description: Fix R word tables sharing m row labels. Table j has width Q_j > 0.
+    A record consists of n >= 0 and two label sequences. Compare the two expansions
+    in each table at offsets x,y for length n Q_j+z, where x,y,z range from 0 to Q_j-1.
+    There are at most 6m^14 + m^28 (2+4m^2)^R different response functions. For N
+    >= 1 and Q > 0, if a word of N rows first or last occurs at t in a word of N+1
+    rows of width Q, an aligned row pair has longest suffix-prefix overlap Q-t or
+    t. For a fixed table of width Q, at most 4m^2 signed offsets d can each give the
+    unique matching start Q+d among starts 1 through 2Q-1 for some N >= 1 rows within
+    N+2 rows. A cyclic difference cover gives every offset using binary pulses. For
+    b > 0, a binary table with 2b+1 labels and Q = 2b^2+1 realizes all 4b^2+1 offsets.
+  authors:
+  - Ranbaixin
+  responsible_maintainers:
+  - Ranbaixin
+  license: MIT
+classification:
+  arxiv:
+  - cs.FL
+  - math.CO
+  msc2020:
+  - 68Q45
+  - 68R15
+sources:
+- title: Transversal partitions force large factor-equality automata
+  type: other
+  id: https://github.com/Ranbaixin/tribonacci-shift-complexity/tree/834818f726cb638a1648ba3bae0c3016ae3e0ad4/results/factor-palette
+  authors:
+  - Ranbaixin
+  relationship: background
+  note: Previous factor-equality results in the same project. Only the pinned environment
+    is reused. The present proof derives an upper bound for a fixed collection of
+    tables.
+- title: Complexity of Linear Subsequences of k-Automatic Sequences
+  type: other
+  id: https://arxiv.org/abs/2512.10017v5
+  authors:
+  - Delaram Moradi
+  - Narad Rampersad
+  - Jeffrey Shallit
+  relationship: background
+  note: Section 6, Open Problem 3 motivates comparison. We restrict the tests to prescribed
+    suffix widths.
+- title: Uniqueness theorems for periodic functions
+  type: article
+  id: https://www.ams.org/proc/1965-016-01/S0002-9939-1965-0174934-9/
+  authors:
+  - N. J. Fine
+  - H. S. Wilf
+  relationship: adapts
+  note: The overlap argument adapts periodic agreement to two adjacent row boundaries.
+    The elementary p+q version is proved here. We do not claim to formalize the sharp
+    threshold.
+- title: Difference bases in cyclic groups
+  type: other
+  id: https://arxiv.org/abs/1702.02631
+  authors:
+  - Taras Banakh
+  - Volodymyr Gavrylkiv
+  relationship: background
+  note: Background for modular differences. The explicit pulse positions are verified
+    without an external theorem.
+automation:
+  methods:
+  - method: agent
+    models:
+    - OpenAI GPT-6 family
+    framework: OpenAI Codex
+    prompting_notes: OpenAI Codex developed the arguments and formalization, reviewed
+      the proofs and prepared the package.
+review:
+  status: agent-reviewed
+  reviewers:
+  - OpenAI Codex
+  notes: Codex reviewed the arguments and signatures. See VALIDATION.json for local
+    kernel checks. No external peer review is claimed.
+fidelity:
+  divergences: Tables have common row labels and output type. Only finite intervals
+    are read. The application to generator prefixes is explained in the README. No
+    conversion theorem is assumed.
+status:
+  notes: Five finite statements on words and tables. No claim of priority, optimal
+    constants, external peer review or resolution of unrestricted state complexity.
+related_formalizations:
+- id: https://github.com/Ranbaixin/tribonacci-shift-complexity/tree/834818f726cb638a1648ba3bae0c3016ae3e0ad4/results/factor-palette
+  relationship: builds-on
+  note: Previous factor-equality results in the same project. Only the pinned environment
+    is reused. The present proof derives an upper bound for a fixed collection of
+    tables.

@@ -1,0 +1,69 @@
+{
+  "axioms": [
+    "'DiscreteTheory.Rows.extremal_overlap' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'DiscreteTheory.Rows.isolated_bound' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'DiscreteTheory.Rows.cyclic_pulses' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'DiscreteTheory.Rows.all_shifts' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'DiscreteTheory.Rows.response_bound' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  ],
+  "checks": [
+    "clean build",
+    "leanchecker per module",
+    "Comparator",
+    "con-ron --verified",
+    "NanoDa",
+    "Lean kernel",
+    "axiom audit",
+    "changed signatures rejected"
+  ],
+  "con_ron_declarations": 4622,
+  "local_receipt_sha256": "5ea6b9efcc0133fa88fe6ba7c9790b12ed38ade970bfbc04d2bca7a636d7336c",
+  "modules": [
+    "RepeatBlock",
+    "Bands",
+    "WordRows",
+    "Extremes",
+    "Offsets",
+    "Dictionary",
+    "Pulses",
+    "Ends",
+    "Records",
+    "Borders",
+    "Tokens",
+    "Profiles"
+  ],
+  "negative": "The checks alter the extremal offset, the counting constant, the pulse shift, an endpoint and the response bound. They check rejection of altered types and make no claim that every altered statement is false.",
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "proof_inputs": {
+    "Bands.lean": "f99a505bd934d2c16c1ba4e0964e5bc4daf15a0f546ac1ce3994a43bf92a437d",
+    "Borders.lean": "2275a2a0038b03c10e5d1227baa450cbd11b1995a293fe98f41daf974b907cd2",
+    "Dictionary.lean": "e3857ada4099f77c819abca3cb68e5dac9e7659f6405e28c4f17a34f0ef24635",
+    "Ends.lean": "a983511c06339c8f3398ba602dfcad8049f5a2b448cc8ce4aaefbac64b17cf9a",
+    "Extremes.lean": "7a192efb127592bd43ee8caeb74cacd8c234c468c7f87e44b652ab7970a77aa2",
+    "Offsets.lean": "5e1440bdfac91330c72f958aa3ab7f24faf5dab7d1f8ab7eb282f5cfe8cc1d22",
+    "ProfileChallenge.lean": "c5057556e96718ebc1dc7795122dbc67821b7a25d7a9712e55894ae6b6c95006",
+    "Profiles.lean": "8e1c169c43710fa2e82de18a2c65d8075e2dc7500864cd62f3820c21ed7c4f56",
+    "Pulses.lean": "89d9cca9fdf6e53c5292befc9eaf7366a80f520f30d753ea4a8f4741f2cddb2a",
+    "Records.lean": "77a9bd11c1f1848068c800c34a4f7699f696535bec8fa0388f95bd4483a10d52",
+    "RepeatBlock.lean": "c73e00dd52f56128bd2645d601916664484f981208ac267bbc25a8d56798e662",
+    "Tokens.lean": "1d97c21058667ee17394aac5b2b76f959050441009df4e3a52d0988644e987c6",
+    "WordRows.lean": "f66b98de3da2a524118c781d02441ac847c4f547dfe3845826139f6650317cf6",
+    "comparator.json": "6ba87cd1524051bb3e49550e6339b736a5799a6c82d7c7be2b46294411f39ace",
+    "lake-manifest.json": "4433c10e8901ef58df7eebe3f65762ed5c4626362887e62655fe6e1cfdcb0061",
+    "lakefile.toml": "dfc9aeb7c8eb06c5c173deac68dc1e4dadc41764cf25f1a619b55a42416ee031",
+    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c"
+  },
+  "proof_inputs_sha256": "cfdae389aa27d64c84f80906f01db4ffff8270fd66aa8491ed2b70d21060db1c",
+  "roots": [
+    "DiscreteTheory.Rows.extremal_overlap",
+    "DiscreteTheory.Rows.isolated_bound",
+    "DiscreteTheory.Rows.cyclic_pulses",
+    "DiscreteTheory.Rows.all_shifts",
+    "DiscreteTheory.Rows.response_bound"
+  ],
+  "scope": "Fix R word tables sharing m row labels. Table j has width Q_j > 0. A record consists of n >= 0 and two label sequences. Compare the two expansions in each table at offsets x,y for length n Q_j+z, where x,y,z range from 0 to Q_j-1. There are at most 6m^14 + m^28 (2+4m^2)^R different response functions. For N >= 1 and Q > 0, if a word of N rows first or last occurs at t in a word of N+1 rows of width Q, an aligned row pair has longest suffix-prefix overlap Q-t or t. For a fixed table of width Q, at most 4m^2 signed offsets d can each give the unique matching start Q+d among starts 1 through 2Q-1 for some N >= 1 rows within N+2 rows. A cyclic difference cover gives every offset using binary pulses. For b > 0, a binary table with 2b+1 labels and Q = 2b^2+1 realizes all 4b^2+1 offsets."
+}
