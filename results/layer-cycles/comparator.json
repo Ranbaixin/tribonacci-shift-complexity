@@ -1,0 +1,14 @@
+{
+  "challenge_module": "LayerChallenge",
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "solution_module": "LayerOrbit",
+  "theorem_names": [
+    "NP13.classify",
+    "NP13.exact_permutation",
+    "NP13.Paper.original"
+  ]
+}

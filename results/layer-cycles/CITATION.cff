@@ -1,0 +1,39 @@
+cff-version: 1.2.0
+type: software
+message: Please cite this version using its title, author and version.
+title: Repeated relations and permutation periods of uniform substitutions
+abstract: For a uniform substitution on n letters followed by a letter coding, count
+  the distinct labelled equality relations of the coded blocks across all iteration
+  levels. We classify every repetition, prove that the least onset is at most max(1,n-2)
+  times binom(n,2), and show that the least positive eventual period divides lcm(1,...,binom(n,2)).
+  For n and substitution length k both at least two, every permutation order on n-1
+  symbols occurs as the exact eventual period, even with all letters reachable from
+  a prolongable start and both binary output values used. The maximum such order therefore
+  bounds the maximum relation count from below.
+version: 5.5.0-rc.c53c80c037
+authors:
+- family-names: Ranbaixin
+license: MIT
+keywords:
+- Lean 4
+- discrete mathematics
+- formal verification
+references:
+- type: software
+  title: A sharp onset bound for exact-length state equivalence
+  url: https://github.com/Ranbaixin/tribonacci-shift-complexity/tree/edad72c6d96748c20bcfbf9d4a62a8b392b51028/results/edge-periods
+  authors:
+  - family-names: Ranbaixin
+- type: article
+  title: On Uniformly Recurrent Morphic Sequences
+  url: https://doi.org/10.1142/S0129054109006966
+  authors:
+  - family-names: Nicolas
+    given-names: François
+  - family-names: Pritykin
+    given-names: Yuri
+  journal: International Journal of Foundations of Computer Science
+  year: 2009
+  volume: 20
+  start: 919
+  end: 940

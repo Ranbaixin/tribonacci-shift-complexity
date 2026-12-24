@@ -1,0 +1,112 @@
+version: v0.4
+project:
+  name: Repeated relations and permutation periods of uniform substitutions
+  description: For a uniform substitution on n letters followed by a letter coding,
+    count the distinct labelled equality relations of the coded blocks across all
+    iteration levels. We classify every repetition, prove that the least onset is
+    at most max(1,n-2) times binom(n,2), and show that the least positive eventual
+    period divides lcm(1,...,binom(n,2)). For n and substitution length k both at
+    least two, every permutation order on n-1 symbols occurs as the exact eventual
+    period, even with all letters reachable from a prolongable start and both binary
+    output values used. The maximum such order therefore bounds the maximum relation
+    count from below.
+  authors:
+  - Ranbaixin
+  responsible_maintainers:
+  - Ranbaixin
+  license: MIT
+classification:
+  arxiv:
+  - cs.FL
+  - math.CO
+  msc2020:
+  - 68R15
+  - 68Q45
+sources:
+- title: A sharp onset bound for exact-length state equivalence
+  type: other
+  id: https://github.com/Ranbaixin/tribonacci-shift-complexity/tree/edad72c6d96748c20bcfbf9d4a62a8b392b51028/results/edge-periods
+  authors:
+  - Ranbaixin
+  relationship: background
+  note: PairTools adapts finite counting arguments from EdgeRows and Counting. No
+    special edge hypothesis is required.
+- title: Mathlib, cardinality of finite sets
+  type: other
+  id: https://github.com/leanprover-community/mathlib4/blob/56a005855ea17e0b0958f73ec801ae140b0a1679/Mathlib/Data/Finset/Card.lean
+  authors:
+  - Leonardo de Moura
+  - Jeremy Avigad
+  relationship: background
+  note: Finset.card_image_iff bounds the number of strict coarsenings of the partitions
+    of test profiles.
+- title: Mathlib, pigeonhole principle
+  type: other
+  id: https://github.com/leanprover-community/mathlib4/blob/56a005855ea17e0b0958f73ec801ae140b0a1679/Mathlib/Data/Fintype/Pigeonhole.lean
+  authors:
+  - Mario Carneiro
+  relationship: background
+  note: Finite.exists_ne_map_eq_of_infinite gives a repetition along multiples of
+    a return length.
+- title: Mathlib, cycle type of a permutation
+  type: other
+  id: https://github.com/leanprover-community/mathlib4/blob/56a005855ea17e0b0958f73ec801ae140b0a1679/Mathlib/GroupTheory/Perm/Cycle/Type.lean
+  authors:
+  - Thomas Browning
+  relationship: background
+  note: Equiv.Perm.lcm_cycleType identifies the lcm of cycle lengths with the permutation
+    order.
+- title: On Uniformly Recurrent Morphic Sequences
+  type: paper
+  id: https://doi.org/10.1142/S0129054109006966
+  authors:
+  - François Nicolas
+  - Yuri Pritykin
+  relationship: background
+  note: Section 4.1, Lemmas 11 and 12, Question 13 and the proof of Theorem 19. The
+    relation, eventual periodicity and unordered-pair graph are prior work.
+- title: Repeated relations and permutation periods of uniform substitutions
+  type: original-proof
+  relationship: other
+  note: The formal proofs of the quantitative onset bound and realizable periods are
+    given here.
+automation:
+  methods:
+  - method: agent
+    models:
+    - OpenAI GPT-6 family
+    framework: OpenAI Codex
+    prompting_notes: OpenAI Codex developed the mathematics, formalized the proofs,
+      performed independent checks and prepared this submission. DeepSeek Flash and
+      MiMo assisted earlier work in the wider project only.
+review:
+  status: agent-reviewed
+  reviewers:
+  - OpenAI Codex
+  notes: Local Codex review and deterministic verification. See VALIDATION.json.
+fidelity:
+  divergences: The quantitative period and onset statements address part of Question
+    13. The upper theorem allows arbitrary finite alphabets, uniform lengths and output
+    maps. The examples satisfy the starting-letter and reachability conditions. The
+    source allows up to n output letters, and our witnesses use exactly two. These
+    statements do not decide whether the maximum total count can grow exponentially.
+status:
+  notes: Three comparison roots. Realizing permutation orders as periods gives a lower
+    bound on the maximum count. No claim of priority or external peer review.
+related_formalizations:
+- id: https://github.com/Ranbaixin/tribonacci-shift-complexity/tree/edad72c6d96748c20bcfbf9d4a62a8b392b51028/results/edge-periods
+  relationship: builds-on
+  note: PairTools adapts finite counting arguments from EdgeRows and Counting. No
+    special edge hypothesis is required.
+- id: https://github.com/leanprover-community/mathlib4/blob/56a005855ea17e0b0958f73ec801ae140b0a1679/Mathlib/Data/Finset/Card.lean
+  relationship: builds-on
+  note: Finset.card_image_iff bounds the number of strict coarsenings of the partitions
+    of test profiles.
+- id: https://github.com/leanprover-community/mathlib4/blob/56a005855ea17e0b0958f73ec801ae140b0a1679/Mathlib/Data/Fintype/Pigeonhole.lean
+  relationship: builds-on
+  note: Finite.exists_ne_map_eq_of_infinite gives a repetition along multiples of
+    a return length.
+- id: https://github.com/leanprover-community/mathlib4/blob/56a005855ea17e0b0958f73ec801ae140b0a1679/Mathlib/GroupTheory/Perm/Cycle/Type.lean
+  relationship: builds-on
+  note: Equiv.Perm.lcm_cycleType identifies the lcm of cycle lengths with the permutation
+    order.
