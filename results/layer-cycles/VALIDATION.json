@@ -1,0 +1,73 @@
+{
+  "axioms": [
+    "'NP13.classify' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'NP13.exact_permutation' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'NP13.Paper.original' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  ],
+  "checks": [
+    "clean build",
+    "leanchecker per module",
+    "Comparator",
+    "con-ron --verified",
+    "NanoDa",
+    "Lean kernel",
+    "axiom audit",
+    "changed signatures rejected"
+  ],
+  "con_ron_declarations": 10326,
+  "local_receipt_sha256": "65c8905903eb856cc281a5350e18a80f4cc61bfe7a27506935c9d24c5b2da5d6",
+  "modules": [
+    "PairTools",
+    "PairRank",
+    "PairLoop",
+    "PairUniform",
+    "LayerBlocks",
+    "LayerCount",
+    "OrbitSize",
+    "UniformRows",
+    "CycleRows",
+    "Reachable",
+    "Landau",
+    "AllLengths",
+    "ExactPeriod",
+    "ExactLandau",
+    "Paper",
+    "LayerOrbit"
+  ],
+  "negative": "Three altered signatures add one to the relation count, add one to the prescribed permutation order and reverse period divisibility. Each original proof fails the corresponding type check. These are signature tests.",
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "proof_inputs": {
+    "AllLengths.lean": "44ad87296b2c0a37ce6705c06a5cc1acfe978479b69af680b61f277a0a5b9040",
+    "CycleRows.lean": "85dab59672eb625ed4bed7cb9fbeb580b961d404d014292efc8e337f59219f15",
+    "ExactLandau.lean": "863224b5673201391d084186b58f51e9d52d16f39efc3129b1bf69e19bf56452",
+    "ExactPeriod.lean": "266e30b83da8f65f07383ed21e3375257aeab6f78ca308a064838c3d6b747d57",
+    "Landau.lean": "e0d7c6cc169dc3dc61db613b88aef0620788d0b5c13a32f95cde7616466bd62c",
+    "LayerBlocks.lean": "60c8967a0b08a488200546c9bfecf29650a4bac992ef4da2b28683d35888726b",
+    "LayerChallenge.lean": "057b4500b34c76f590ebc07a609fcedb15d5bd742d5304eb6b198c189bfb7120",
+    "LayerCount.lean": "580449f861b18e7aa5ac6151e9e3e36b4cbab3273bf8f9044775e6a94cd76c0f",
+    "LayerOrbit.lean": "2a67ee190d95852857d221412427e808135815958031cb4e16ad0775c6eeacf3",
+    "OrbitSize.lean": "3b4cdc5edc507052d1286cf6e5c4e7ab6b0917126c6748a77d0e201c23f62aee",
+    "PairLoop.lean": "3f347eddbdc253b25028c72a8c8b91bd94ff016cbf6bf3e2901854f662a1511e",
+    "PairRank.lean": "4d66e488d6b4f5d320be92af49140cd836088cc61b5386ef3966b4b7d3b956a0",
+    "PairTools.lean": "30bbbfe34680fae30a7f8f117e01b02a17d22de72247de829c8cf1e542bc8572",
+    "PairUniform.lean": "e698bb0a6c52a5e906eecc71e0c18efcf4b1cab87ec79c71ccfa9f7ac5ab286e",
+    "Paper.lean": "ff415be565a85221b871c3f8524a19c887fc88db24681035ce215e3086ea6ac3",
+    "Reachable.lean": "48051e072b3b1c4cc0c2f8a23824e92c81e6ec30a1cad42410b1547ecab3ff42",
+    "UniformRows.lean": "73a41c3f3854151dbabfb5d2b7809565988ad82282fb87320d4df0dc33f62161",
+    "comparator.json": "e077dfb898d482e5f9197c0badeedd7b69e3549388819c71315974c13d126aff",
+    "lake-manifest.json": "1f2de8425467602abf3bdfc852114aa048542a3392ea582032ab6f8385a77d96",
+    "lakefile.toml": "e5621db4abb325ceff4e1b0c1495346aa75e157111126d64c8500d792ed24834",
+    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c"
+  },
+  "proof_inputs_sha256": "aee68810eda385dbd9b0eb9ade4edc6975a583a903c19df94fb85d90dee93af6",
+  "roots": [
+    "NP13.classify",
+    "NP13.exact_permutation",
+    "NP13.Paper.original"
+  ],
+  "scope": "For a uniform substitution on n letters followed by a letter coding, count the distinct labelled equality relations of the coded blocks across all iteration levels. We classify every repetition, prove that the least onset is at most max(1,n-2) times binom(n,2), and show that the least positive eventual period divides lcm(1,...,binom(n,2)). For n and substitution length k both at least two, every permutation order on n-1 symbols occurs as the exact eventual period, even with all letters reachable from a prolongable start and both binary output values used. The maximum such order therefore bounds the maximum relation count from below."
+}
