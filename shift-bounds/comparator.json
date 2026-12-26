@@ -1,0 +1,30 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "Tribonacci.Growth.step",
+    "Tribonacci.Growth.cap",
+    "Multinacci.step",
+    "Multinacci.cap",
+    "ceilOffset",
+    "OffsetGeneral.step",
+    "OffsetGeneral.cap",
+    "sharpSubtraction",
+    "triThreshold"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "external_kernels": {
+    "con-ron": [
+      "con-ron",
+      "--verified",
+      "--jobs=1"
+    ],
+    "nanoda": [
+      "nanoda_bin"
+    ]
+  }
+}

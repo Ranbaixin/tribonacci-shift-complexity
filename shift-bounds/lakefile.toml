@@ -1,0 +1,41 @@
+name = "TribonacciShifts"
+version = "1.0.0"
+defaultTargets = ["Solution"]
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4.git"
+rev = "56a005855ea17e0b0958f73ec801ae140b0a1679"
+
+[[lean_lib]]
+name = "TribonacciSpec"
+[[lean_lib]]
+name = "ResidualLayers"
+[[lean_lib]]
+name = "ShiftCut"
+[[lean_lib]]
+name = "Growth"
+[[lean_lib]]
+name = "MultinacciSpec"
+[[lean_lib]]
+name = "LayerBound"
+[[lean_lib]]
+name = "MultiCut"
+[[lean_lib]]
+name = "MultiGrowth"
+[[lean_lib]]
+name = "TribonacciCap"
+[[lean_lib]]
+name = "MultinacciCap"
+[[lean_lib]]
+name = "Offset"
+[[lean_lib]]
+name = "OffsetGeneral"
+[[lean_lib]]
+name = "Bridge"
+[[lean_lib]]
+name = "Solution"
+[[lean_lib]]
+name = "OffsetGoal"
+[[lean_lib]]
+name = "Challenge"
