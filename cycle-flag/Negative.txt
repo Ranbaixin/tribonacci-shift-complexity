@@ -1,0 +1,13 @@
+import CycleFlag
+
+variable {V : Type*} [AddCommGroup V] [Module ℚ V]
+set_option pp.fullNames true
+example (T : V →ₗ[ℚ] V) (U F : ℕ → Submodule ℚ V)
+    {D a b r : ℕ} (hD : 0 < D) (per : ∀ j, U (j+D) = U j)
+    (base : F 0 ≤ ⨅ j, U j) (top : (⨆ j, U j) ≤ F r)
+    (shift : ∀ j x, x ∈ U j → T x ∈ U (j+1))
+    (stable : ∀ i x, x ∈ F i → T x ∈ F i)
+    (drop : ∀ i, i < r → ∀ x, x ∈ F (i+1) → T (T x) - T x ∈ F i)
+    (hb : 0 < b) (cycle : ∀ x, T^[a+b] x = T^[a] x) (x : V) (hx : x ∈ ⨆ j, U j) :
+    x ∈ ⨅ j, U j :=
+  NP13.cycle_flag T U F hD per base top shift stable drop hb cycle x hx

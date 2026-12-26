@@ -1,0 +1,25 @@
+name = "TribonacciShifts"
+version = "1.0.0"
+defaultTargets = ["PointSolution"]
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4.git"
+rev = "56a005855ea17e0b0958f73ec801ae140b0a1679"
+[[lean_lib]]
+name = "MultinacciSpec"
+[[lean_lib]]
+name = "LayerBound"
+[[lean_lib]]
+name = "MultiCut"
+[[lean_lib]]
+name = "MultiGrowth"
+[[lean_lib]]
+name = "CanonicalPoint"
+[[lean_lib]]
+name = "SafeLayers"
+[[lean_lib]]
+name = "Endpoint"
+[[lean_lib]]
+name = "PointSolution"
+[[lean_lib]]
+name = "PointChallenge"

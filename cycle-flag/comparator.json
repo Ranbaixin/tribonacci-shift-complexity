@@ -1,0 +1,12 @@
+{
+  "challenge_module": "FlagChallenge",
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "solution_module": "CycleFlag",
+  "theorem_names": [
+    "NP13.cycle_flag"
+  ]
+}

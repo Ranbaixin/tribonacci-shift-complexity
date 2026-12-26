@@ -1,0 +1,6 @@
+import Endpoint
+open Multinacci Multinacci.CanonicalPoint
+example (d : ℕ) (hd : 2 ≤ d) (n : ℕ) (m : Machine n)
+    (ok : ∀ v, legal d 0 (true :: v) = true →
+      observe m (true :: v) = shiftedBy d 0 (true :: v)) :
+    d+1 ≤ n := zero_shift d hd n m ok
