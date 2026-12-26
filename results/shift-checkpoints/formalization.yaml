@@ -1,0 +1,134 @@
+version: v0.4
+project:
+  name: Two exact shifts and a place-value bound for d-bonacci words
+  description: For every d >= 2 the minimum live-state counts at shifts 1 and 2 of
+    the d-bonacci word are 2d-1 and 3d-2. These hold both for exact rejection of illegal
+    inputs and for correctness only on positive canonical inputs. We verify explicit
+    machines reading most significant digit first. For m >= 1, the shift U_m-1 requires
+    at least d+(d-1)m states even on positive canonical inputs, where U_m is the length
+    of the m-th substitution iterate on 0. This gives 2m+3 for d=3.
+  authors:
+  - Ranbaixin
+  responsible_maintainers:
+  - Ranbaixin
+  license: MIT
+classification:
+  arxiv:
+  - cs.FL
+  - math.CO
+  msc2020:
+  - 68Q45
+  - 68R15
+sources:
+- title: Exact minimal automata for shifted Tribonacci words
+  type: paper
+  id: https://worldresearchstate.com/research/papers/WRS-P006010/v/1/paper.pdf
+  authors:
+  - Zixuan He
+  relationship: adapts
+  note: Sections 1 and 3. The full-domain factor windows give upper bounds. Here we
+    implement indexed machines for the first two positive shifts and transfer the
+    bounds to another input convention.
+- title: On non-repetitive complexity of Arnoux–Rauzy words
+  type: paper
+  id: https://arxiv.org/abs/2002.12593
+  authors:
+  - Kateřina Medková
+  - Edita Pelantová
+  - Élise Vandomme
+  relationship: background
+  note: Definition 2 and Example 3 give ordinary factor counts for the same word.
+    Used to compare the mathematical results, not as a Lean assumption.
+- title: Exact MSD-First State Complexity of Shifts of the Fibonacci Word
+  type: paper
+  id: https://lean.up.railway.app/papers/fib-shift-msd-v1.pdf
+  authors:
+  - Korea Superintelligence Labs
+  relationship: background
+  note: See Definition 2.1 on valid padded inputs and Theorem 5.1 for the two Fibonacci
+    values.
+- title: State complexity of Fibonacci shifts and minimal linear representations
+  type: paper
+  id: https://aixiv.online/pdf/2612.10195v2
+  authors:
+  - Xiao Yichen
+  relationship: background
+  note: Theorem 1 covers the Fibonacci endpoint counts. The registered conversion
+    is needed to transfer the lower bound to positive inputs.
+- title: State counts near Tribonacci place values – Minimal automata, common recurrences
+    and Hankel determinants
+  type: paper
+  id: https://aixiv.online/pdf/2612.10257v2
+  authors:
+  - Xiao Yichen
+  relationship: background
+  note: The strict-domain sequence at offsets one below a place value includes the
+    order-three family. Its asymptotic estimates are not imported here.
+automation:
+  methods:
+  - method: agent
+    framework: OpenAI Codex
+    models:
+    - OpenAI GPT-6 family
+    prompting_notes: Development of the mathematics, Lean implementation, separate
+      reviews, testing and preparation of the proof supplement.
+  - method: agent
+    models:
+    - DeepSeek Flash
+    - MiMo V2.6 Flash
+    - MiMo V2.6 Pro
+    prompting_notes: DeepSeek Flash assisted earlier analysis of the input conventions
+      and the canonical-input argument. MiMo helped check statements.
+review:
+  status: agent-reviewed
+  reviewers:
+  - OpenAI Codex
+  notes: Independent Codex sessions compared both original challenges with the implementation,
+    tested the scope and checked references. See README.md and VALIDATION.json. No
+    independent human review is claimed.
+fidelity:
+  divergences: The full domain includes the empty word and padded legal words. The
+    positive domain constrains only legal words starting in 1. No rejecting sink is
+    counted. The two exact values follow also from previous window and factor counts
+    with the earlier lower bound and domain conversion. The last two statements are
+    lower bounds, one a specialization of the other.
+status:
+  notes: Reproduction supplement with four comparison targets. No priority claim.
+related_formalizations:
+- id: https://github.com/Ranbaixin/tribonacci-shift-complexity/tree/9ea6455fc12758402cbd674c97f15051b246ad48/results/phase-probes
+  relationship: builds-on
+  note: Eight unchanged modules including Frame and Triple. The earlier phase probes
+    are different from the two shift minima.
+- id: https://github.com/Ranbaixin/tribonacci-shift-complexity/tree/a2ecd828cee1056b0a303c5a78b7cdd9d0d0f26b/results/late
+  relationship: other
+  note: Shares MultiCut.lean. The earlier result gives sharp suffix thresholds for
+    equal phases. Selected prefixes here give state bounds.
+- id: https://github.com/Ranbaixin/tribonacci-shift-complexity/tree/655e9385823f5ac940350f0828510bb4e4028d7c/results/positive-canonical
+  relationship: builds-on
+  note: Same-budget conversion and strict cut bound on positive inputs.
+- id: https://github.com/Ranbaixin/tribonacci-shift-complexity/tree/1d1e342657ac8c63e853f5c5dca45243c05b5412/results/multinacci
+  relationship: builds-on
+  note: Partial machines, d-bonacci numerals and all-input cut lower bound.
+- id: https://github.com/Ranbaixin/tribonacci-shift-complexity/tree/799bb94c8b328742e587af421b0512d4c7c12bcc
+  relationship: other
+  note: Earlier strict-domain development. The reused files come from the MIT versions
+    above.
+- id: https://github.com/Ranbaixin/tribonacci-shift-complexity/tree/3cdcf46ef85936dbde2d4cf5631a86abb9e47bef
+  relationship: other
+  note: Earlier Tribonacci-only bound in growth-comparator.json. We use the general
+    d-bonacci implementation.
+- id: https://github.com/Ranbaixin/tribonacci-shift-complexity/tree/135682b6be15213a688de9c9942d98e2bc820b4e/results/canonical
+  relationship: other
+  note: A different Tribonacci input convention also constrains the empty input.
+- id: https://github.com/Ranbaixin/tribonacci-shift-complexity/tree/5bd53a7a0236dd1152188a89e456fd9d1bf91b8f
+  relationship: other
+  note: Exact strict-domain minima for Tribonacci shifts zero through 32.
+- id: https://github.com/Ranbaixin/tribonacci-shift-complexity/tree/5282d57149639e2db2e5039d5873de0f95c7e12f/results/six-shifts
+  relationship: other
+  note: Additional exact Tribonacci shifts, including 43 and 80.
+- id: https://github.com/Ranbaixin/tribonacci-shift-complexity/tree/39effc94c79cf8218fb2514ee0cf3827a934e4cc/results/fibonacci-msd
+  relationship: other
+  note: Fibonacci special case with all legal inputs and separate domain results.
+- id: https://github.com/Ranbaixin/tribonacci-shift-complexity/tree/4519c5a357499249b727accfb11424924063e07b/results/fib-distribution
+  relationship: other
+  note: Fibonacci endpoint formulas. No inter-library identification is assumed.

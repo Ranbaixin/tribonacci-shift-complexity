@@ -1,0 +1,15 @@
+{
+  "challenge_module": "BoundsChallenge",
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "solution_module": "BoundsSolution",
+  "theorem_names": [
+    "Multinacci.Dyadic.exact_one",
+    "Multinacci.Dyadic.exact_two",
+    "Multinacci.CanonicalPoint.weight_bound",
+    "Multinacci.CanonicalPoint.tribonacci_weight_bound"
+  ]
+}

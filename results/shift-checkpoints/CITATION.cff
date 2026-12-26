@@ -1,0 +1,58 @@
+cff-version: 1.2.0
+type: software
+message: Please cite this version using its title, author and version.
+title: Two exact shifts and a place-value bound for d-bonacci words
+abstract: For every d >= 2 the minimum live-state counts at shifts 1 and 2 of the
+  d-bonacci word are 2d-1 and 3d-2. These hold both for exact rejection of illegal
+  inputs and for correctness only on positive canonical inputs. We verify explicit
+  machines reading most significant digit first. For m >= 1, the shift U_m-1 requires
+  at least d+(d-1)m states even on positive canonical inputs, where U_m is the length
+  of the m-th substitution iterate on 0. This gives 2m+3 for d=3.
+version: 5.5.0-rc.590fb20fc8
+authors:
+- family-names: Ranbaixin
+license: MIT
+keywords:
+- Lean 4
+- discrete mathematics
+- formal verification
+references:
+- type: software
+  title: Classifying all single-suffix phase tests for shifted d-bonacci words
+  url: https://github.com/Ranbaixin/tribonacci-shift-complexity/tree/9ea6455fc12758402cbd674c97f15051b246ad48/results/phase-probes
+  authors:
+  - family-names: Ranbaixin
+- type: article
+  title: Exact minimal automata for shifted Tribonacci words
+  url: https://worldresearchstate.com/research/papers/WRS-P006010/v/1/paper.pdf
+  authors:
+  - family-names: He
+    given-names: Zixuan
+- type: article
+  title: On non-repetitive complexity of Arnoux–Rauzy words
+  url: https://arxiv.org/abs/2002.12593
+  authors:
+  - family-names: Medková
+    given-names: Kateřina
+  - family-names: Pelantová
+    given-names: Edita
+  - family-names: Vandomme
+    given-names: Élise
+- type: article
+  title: Exact MSD-First State Complexity of Shifts of the Fibonacci Word
+  url: https://lean.up.railway.app/papers/fib-shift-msd-v1.pdf
+  authors:
+  - name: Korea Superintelligence Labs
+- type: article
+  title: State complexity of Fibonacci shifts and minimal linear representations
+  url: https://aixiv.online/pdf/2612.10195v2
+  authors:
+  - family-names: Xiao
+    given-names: Yichen
+- type: article
+  title: State counts near Tribonacci place values – Minimal automata, common recurrences
+    and Hankel determinants
+  url: https://aixiv.online/pdf/2612.10257v2
+  authors:
+  - family-names: Xiao
+    given-names: Yichen

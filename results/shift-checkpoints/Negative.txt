@@ -1,0 +1,25 @@
+import BoundsSolution
+open Multinacci.Dyadic
+
+variable (d : ℕ) (hd : 2 ≤ d)
+
+example : IsLeast (full d 1) (2 * d - 2) := (exact_one d hd).1
+example : IsLeast (positive d 2) (3 * d - 1) := (exact_two d hd).2
+example : IsLeast (positive d 3) (3 * d - 2) := (exact_two d hd).2
+example (h : 1 ≤ d) : IsLeast (full d 2) (3 * d - 2) := (exact_two d h).1
+
+open Multinacci Multinacci.CanonicalPoint
+example (m : ℕ) (hm : 1 ≤ m) (n : ℕ) (a : Machine n)
+    (ok : ∀ v, legal 3 0 (true :: v) = true →
+      observe a (true :: v) = shiftedBy 3 (weight 3 m - 1) (true :: v)) :
+    2 * m + 4 ≤ n := tribonacci_weight_bound m hm n a ok
+
+example (n : ℕ) (a : Machine n)
+    (ok : ∀ v, legal 2 0 (true :: v) = true →
+      observe a (true :: v) = shiftedBy 2 (weight 2 1 - 1) (true :: v)) :
+    4 ≤ n := weight_bound 2 1 (by decide) (by decide) n a ok
+
+example (m : ℕ) (hm : 0 ≤ m) (n : ℕ) (a : Machine n)
+    (ok : ∀ v, legal 3 0 (true :: v) = true →
+      observe a (true :: v) = shiftedBy 3 (weight 3 m - 1) (true :: v)) :
+    2 * m + 3 ≤ n := tribonacci_weight_bound m hm n a ok

@@ -1,0 +1,69 @@
+{
+  "axioms": [
+    "'Multinacci.Dyadic.exact_one' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Multinacci.Dyadic.exact_two' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Multinacci.CanonicalPoint.weight_bound' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Multinacci.CanonicalPoint.tribonacci_weight_bound' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  ],
+  "checks": [
+    "clean build",
+    "leanchecker per module",
+    "Comparator",
+    "con-ron --verified",
+    "NanoDa",
+    "Lean kernel",
+    "axiom audit",
+    "changed signatures rejected"
+  ],
+  "con_ron_declarations": 4543,
+  "local_receipt_sha256": "e9a4ca3f5aee7f8d3c015f43b8d7794d388953b65b5b23902a16d313c69c0ce6",
+  "modules": [
+    "MultinacciSpec",
+    "LayerBound",
+    "MultiCut",
+    "MultiGrowth",
+    "CanonicalPoint",
+    "Phase",
+    "Frame",
+    "Triple",
+    "Coding",
+    "SmallShift",
+    "SmallExact",
+    "Weight",
+    "BoundsSolution"
+  ],
+  "negative": "The seven controls change the two minima, the second shift, two lower bounds and the lower thresholds for d and m. A rejection concerns that particular application, not the truth of the alternative statement.",
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "proof_inputs": {
+    "BoundsChallenge.lean": "b75437f944d6e0343a78d88ef3269ac9c0e9d0d540e0d58645ca6eebe18e163d",
+    "BoundsSolution.lean": "8b53d0d7b4f65e1f93291f2bf7c1d0b455106ade8d5d37838987ca1dd0d1f65f",
+    "CanonicalPoint.lean": "f0ff1951feaf82002d61c3c753254f039a7a562188b0a68e9c30306a2e4b8f22",
+    "Coding.lean": "52e0a1e2a46ed2d9b8b777aee1a42f1ffaa03acf91ec5baa0e2fee98669c71a4",
+    "Frame.lean": "62fb9b018ae029f75329c7aecd7cd6385369d8b343db602877b88030b47b2141",
+    "LayerBound.lean": "894b9f563b5fdafcb27d851df76064ae6b8d3be42ff535d0be89810934d8f769",
+    "MultiCut.lean": "539aa26bf9638f69d13309fdb86df6f49f4f60bb76c5adad162b0098d880f3e4",
+    "MultiGrowth.lean": "520f075a2dabb050070b3fd162244112791f67f9c89c6b75a2555e4ef5427cb4",
+    "MultinacciSpec.lean": "3cd70ca6860c0fb58a0b48f7914d19d62735be07ab641c4bea45c914f882eef1",
+    "Phase.lean": "a1d283c971373f02acfe82ea2ad1f1773f00e51897804764d0d61c4f25d47aab",
+    "SmallExact.lean": "47fca92338a4b113a480e1fc0daa0a374101c25d44f47430d20a390d2db23834",
+    "SmallShift.lean": "9c610379dfa16e092b0a2a7f43f8afc7dfb05625cc9849edafb867b322630432",
+    "Triple.lean": "5dee6b9c9f82e8b74510e3e8dc2ed0b9d21b4107518b1e207e846144fbc55915",
+    "Weight.lean": "a6e52ebbaf969ee2034a69314c4b99ab656a41865fd5723e95708c1a23d647e2",
+    "comparator.json": "adc2ae2640b2979e1dae2fcf3acc0cbec5163c5ac0d00c926b33b80282c72d23",
+    "lake-manifest.json": "f1912e56b19a2822dd282635c566f7310bfe331e2388a8e8d0b9de6156740129",
+    "lakefile.toml": "121a913a8d6905add99df02c3c4f997fcfbb7736db2b849d3e758bb0fae452ad",
+    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c"
+  },
+  "proof_inputs_sha256": "75281c90d4e143671b7113aaca70e09318aa502cbc6b85ad850bb0a75605a3ba",
+  "roots": [
+    "Multinacci.Dyadic.exact_one",
+    "Multinacci.Dyadic.exact_two",
+    "Multinacci.CanonicalPoint.weight_bound",
+    "Multinacci.CanonicalPoint.tribonacci_weight_bound"
+  ],
+  "scope": "For every d >= 2 the minimum live-state counts at shifts 1 and 2 of the d-bonacci word are 2d-1 and 3d-2. These hold both for exact rejection of illegal inputs and for correctness only on positive canonical inputs. We verify explicit machines reading most significant digit first. For m >= 1, the shift U_m-1 requires at least d+(d-1)m states even on positive canonical inputs, where U_m is the length of the m-th substitution iterate on 0. This gives 2m+3 for d=3."
+}

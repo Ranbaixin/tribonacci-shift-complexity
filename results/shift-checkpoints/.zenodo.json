@@ -1,0 +1,51 @@
+{
+  "access_right": "open",
+  "creators": [
+    {
+      "name": "Ranbaixin"
+    }
+  ],
+  "description": "For every d >= 2 the minimum live-state counts at shifts 1 and 2 of the d-bonacci word are 2d-1 and 3d-2. These hold both for exact rejection of illegal inputs and for correctness only on positive canonical inputs. We verify explicit machines reading most significant digit first. For m >= 1, the shift U_m-1 requires at least d+(d-1)m states even on positive canonical inputs, where U_m is the length of the m-th substitution iterate on 0. This gives 2m+3 for d=3.",
+  "keywords": [
+    "Lean 4",
+    "discrete mathematics",
+    "formal verification"
+  ],
+  "language": "eng",
+  "license": "mit",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/Ranbaixin/tribonacci-shift-complexity/tree/9ea6455fc12758402cbd674c97f15051b246ad48/results/phase-probes",
+      "relation": "isDerivedFrom",
+      "resource_type": "software"
+    },
+    {
+      "identifier": "https://worldresearchstate.com/research/papers/WRS-P006010/v/1/paper.pdf",
+      "relation": "references",
+      "resource_type": "publication"
+    },
+    {
+      "identifier": "https://arxiv.org/abs/2002.12593",
+      "relation": "references",
+      "resource_type": "publication"
+    },
+    {
+      "identifier": "https://lean.up.railway.app/papers/fib-shift-msd-v1.pdf",
+      "relation": "references",
+      "resource_type": "publication"
+    },
+    {
+      "identifier": "https://aixiv.online/pdf/2612.10195v2",
+      "relation": "references",
+      "resource_type": "publication"
+    },
+    {
+      "identifier": "https://aixiv.online/pdf/2612.10257v2",
+      "relation": "references",
+      "resource_type": "publication"
+    }
+  ],
+  "title": "Two exact shifts and a place-value bound for d-bonacci words",
+  "upload_type": "software",
+  "version": "5.5.0-rc.590fb20fc8"
+}
