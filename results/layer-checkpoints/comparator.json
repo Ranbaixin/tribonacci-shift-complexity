@@ -1,0 +1,18 @@
+{
+  "challenge_module": "LayerChallenge",
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "solution_module": "LayerSolution",
+  "theorem_names": [
+    "NP13.weight_dilate",
+    "NP13.weight_of_blocks",
+    "NP13.subexponential",
+    "NP13.layer_subexp_of_blocks",
+    "NP13.permuted_period",
+    "NP13.permuted_bound",
+    "NP13.permuted_subexponential"
+  ]
+}

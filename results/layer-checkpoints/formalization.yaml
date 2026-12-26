@@ -1,0 +1,117 @@
+version: v0.4
+project:
+  name: Period costs and permutation columns for coded uniform substitutions
+  description: Count the distinct labelled equality relations on n letters induced
+    by coding the substitution iterates, starting at depth zero. For a uniform substitution
+    with a permutation column σ the least positive eventual period P divides the order
+    of σ. Its totient cost is at most n-1 and the relation count R is at most max(1,n-2)
+    binom(n,2) plus the order of σ. Here n-1 uses truncated subtraction. For every
+    fixed positive integer m, R^m < 2^n for all sufficiently large n in this class.
+    A separate conditional theorem gives the same asymptotic inequality given numerical
+    block certificates for the least period. We prove three arithmetic lemmas including
+    a dilation bound and the implication from certificates to cost.
+  authors:
+  - Ranbaixin
+  responsible_maintainers:
+  - Ranbaixin
+  license: MIT
+classification:
+  arxiv:
+  - cs.FL
+  - math.CO
+  msc2020:
+  - 68R15
+  - 68Q45
+sources:
+- title: On uniformly recurrent morphic sequences
+  type: paper
+  id: https://doi.org/10.1142/S0129054109006966
+  authors:
+  - François Nicolas
+  - Yuri Pritykin
+  relationship: adapts
+  note: Section 4.1, Lemmas 11 and 12, Question 13 and the proof of Theorem 19. We
+    specialize the layer count problem to a bijective column and give an additional
+    conditional estimate.
+- title: Comparaison des ordres maximaux dans les groupes GL(n, Z) et Sₙ
+  type: paper
+  id: https://doi.org/10.4064/aa96-2-6
+  authors:
+  - Jean-Louis Nicolas
+  relationship: background
+  note: The same totient weight occurs in the study of orders of integral matrices.
+- title: The complexity of computing the period and the exponent of a digraph
+  type: paper
+  id: https://arxiv.org/abs/2408.05762v2
+  authors:
+  - Stefan Kiefer
+  - Andrew Ryzhikov
+  relationship: background
+  note: After Example 1.2, the description of the period by component cycle lengths
+    gives another way to derive divisibility from the pair graph.
+- title: Short alphabets for prescribed periods of coded substitutions and the cost
+    of one-bit comparisons
+  type: paper
+  id: https://aixiv.online/pdf/2612.10256v2
+  authors:
+  - Xiao Yichen
+  relationship: background
+  note: Section 5.1 gives a stronger asymptotic maximum at widths at least two. This
+    software does not formalize that estimate.
+automation:
+  methods:
+  - method: agent
+    framework: OpenAI Codex
+    models:
+    - OpenAI GPT-6 family
+    prompting_notes: Development of the mathematics, Lean implementation, separate
+      reviews, testing and preparation of the proof supplement.
+  - method: agent
+    models:
+    - DeepSeek Flash
+    - MiMo V2.6 Flash
+    - MiMo V2.6 Pro
+    prompting_notes: DeepSeek Flash and MiMo assisted earlier work in the wider project.
+review:
+  status: agent-reviewed
+  reviewers:
+  - OpenAI Codex
+  notes: Independent Codex sessions compared both original challenges with the implementation,
+    tested the scope and checked references. See README.md and VALIDATION.json. No
+    independent human review is claimed.
+fidelity:
+  divergences: The certificate implication allows any uniform length but does not
+    prove that certificates always exist. The permutation argument requires one bijective
+    column. No initial letter, reachability or fixed point is required. The unrestricted
+    asymptotic maximum is outside this formalization.
+status:
+  notes: Of seven targets, weight_of_blocks and layer_subexp_of_blocks assume numerical
+    block certificates. The three permutation-column results do not assume them. No
+    priority claim.
+related_formalizations:
+- id: https://github.com/Ranbaixin/tribonacci-shift-complexity/tree/9d36bdc1b813ad7b08b1f2df49d51a4378a655d6/results/layer-cycles
+  relationship: builds-on
+  note: Sixteen unchanged modules up to LayerOrbit. The challenge in the present,
+    separate Lake project has seven different targets.
+- id: https://github.com/Ranbaixin/tribonacci-shift-complexity/tree/f8373ce5d03797aa3504b903ff6aa6bb87b5d551/results/layer-solver
+  relationship: other
+  note: The solver shares the sixteen input modules. No solver code is needed here.
+- id: https://github.com/Ranbaixin/tribonacci-shift-complexity/tree/176f0ee3dc47337d934a1363215ab21042bfef7d/results/edge-periods
+  relationship: other
+  note: Revision with the same counting ingredients as the earlier edge result.
+- id: https://github.com/Ranbaixin/tribonacci-shift-complexity/tree/edad72c6d96748c20bcfbf9d4a62a8b392b51028/results/edge-periods
+  relationship: builds-on
+  note: PairTools adapts finite counting arguments from EdgeRows and Counting. No
+    special edge hypothesis is required.
+- id: https://github.com/leanprover-community/mathlib4/blob/56a005855ea17e0b0958f73ec801ae140b0a1679/Mathlib/Data/Finset/Card.lean
+  relationship: builds-on
+  note: Finset.card_image_iff bounds the number of strict coarsenings of the partitions
+    of test profiles.
+- id: https://github.com/leanprover-community/mathlib4/blob/56a005855ea17e0b0958f73ec801ae140b0a1679/Mathlib/Data/Fintype/Pigeonhole.lean
+  relationship: builds-on
+  note: Finite.exists_ne_map_eq_of_infinite gives a repetition along multiples of
+    a return length.
+- id: https://github.com/leanprover-community/mathlib4/blob/56a005855ea17e0b0958f73ec801ae140b0a1679/Mathlib/GroupTheory/Perm/Cycle/Type.lean
+  relationship: builds-on
+  note: Equiv.Perm.lcm_cycleType identifies the lcm of cycle lengths with the permutation
+    order.

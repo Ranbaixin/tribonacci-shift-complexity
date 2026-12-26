@@ -1,0 +1,56 @@
+cff-version: 1.2.0
+type: software
+message: Please cite this version using its title, author and version.
+title: Period costs and permutation columns for coded uniform substitutions
+abstract: Count the distinct labelled equality relations on n letters induced by coding
+  the substitution iterates, starting at depth zero. For a uniform substitution with
+  a permutation column σ the least positive eventual period P divides the order of
+  σ. Its totient cost is at most n-1 and the relation count R is at most max(1,n-2)
+  binom(n,2) plus the order of σ. Here n-1 uses truncated subtraction. For every fixed
+  positive integer m, R^m < 2^n for all sufficiently large n in this class. A separate
+  conditional theorem gives the same asymptotic inequality given numerical block certificates
+  for the least period. We prove three arithmetic lemmas including a dilation bound
+  and the implication from certificates to cost.
+version: 5.5.0-rc.e71c6c5ab2
+authors:
+- family-names: Ranbaixin
+license: MIT
+keywords:
+- Lean 4
+- discrete mathematics
+- formal verification
+references:
+- type: software
+  title: Repeated relations and permutation periods of uniform substitutions
+  url: https://github.com/Ranbaixin/tribonacci-shift-complexity/tree/9d36bdc1b813ad7b08b1f2df49d51a4378a655d6/results/layer-cycles
+  authors:
+  - family-names: Ranbaixin
+- type: article
+  title: On uniformly recurrent morphic sequences
+  url: https://doi.org/10.1142/S0129054109006966
+  authors:
+  - family-names: Nicolas
+    given-names: François
+  - family-names: Pritykin
+    given-names: Yuri
+- type: article
+  title: Comparaison des ordres maximaux dans les groupes GL(n, Z) et Sₙ
+  url: https://doi.org/10.4064/aa96-2-6
+  authors:
+  - family-names: Nicolas
+    given-names: Jean-Louis
+- type: article
+  title: The complexity of computing the period and the exponent of a digraph
+  url: https://arxiv.org/abs/2408.05762v2
+  authors:
+  - family-names: Kiefer
+    given-names: Stefan
+  - family-names: Ryzhikov
+    given-names: Andrew
+- type: article
+  title: Short alphabets for prescribed periods of coded substitutions and the cost
+    of one-bit comparisons
+  url: https://aixiv.online/pdf/2612.10256v2
+  authors:
+  - family-names: Xiao
+    given-names: Yichen

@@ -1,0 +1,32 @@
+import LayerSolution
+open NP13
+
+example {a n : ℕ} (ha : 0 < a) (hn : 0 < n) :
+    weight (a*n) ≤ a * weight n := weight_dilate ha hn
+
+example {n P : ℕ} (cert : HasBlocks n P) : weight P < n - 1 := weight_of_blocks cert
+
+example (m : ℕ) (hm : 0 < m) :
+    ∃ n₀ : ℕ, ∀ n : ℕ, n₀ ≤ n → ∀ s N : ℕ, 0 < N →
+      s ≤ max 1 (n-2) * n.choose 2 → (s+N)^m < 2^n := subexponential m hm
+
+example (m : ℕ) (hm : 0 < m) :
+    ∃ n₀ : ℕ, ∀ (Q B : Type) [Fintype Q], n₀ ≤ Fintype.card Q →
+      ∀ (k : ℕ) (φ : Q → List Q) (_ : ∀ x, (φ x).length = k) (h : Q → B),
+        (R φ h)^m < 2^Fintype.card Q := layer_subexp_of_blocks m hm
+
+variable {Q B : Type} [Fintype Q] {k : ℕ}
+  (φ : Q → List Q) (u : ∀ x, (φ x).length = k) (h : Q → B)
+
+example (d : Fin k) (σ : Equiv.Perm Q)
+    (col : IsColumn φ u d σ) (P : ℕ) (least : Least φ h P) :
+    orderOf σ ∣ P ∧ weight P ≤ Fintype.card Q - 1 :=
+  permuted_period φ u h d σ col P least
+
+example (d : Fin k) (σ : Equiv.Perm Q) (col : IsColumn φ u d σ) :
+    R φ h ≤ orderOf σ := permuted_bound φ u h d σ col
+
+example (m : ℕ) (hm : 0 < m) :
+    ∃ n₀ : ℕ, ∀ (Q B : Type) [Fintype Q], n₀ ≤ Fintype.card Q →
+      ∀ (k : ℕ) (φ : Q → List Q) (_ : ∀ x, (φ x).length = k) (h : Q → B),
+        (R φ h)^m < 2^Fintype.card Q := permuted_subexponential m hm
