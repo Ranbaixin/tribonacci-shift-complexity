@@ -1,8 +1,10 @@
 #!/usr/bin/env python3
-"""Rebuild the 39 fixed Tribonacci shift certificates using only Python's standard library.
+"""Replay either of two fixed Tribonacci certificate sets using Python's standard library.
 
 Adapted from Ranbaixin's MIT-licensed generate.py at
 https://github.com/Ranbaixin/tribonacci-shift-complexity/blob/5bd53a7a0236dd1152188a89e456fd9d1bf91b8f/generate.py
+The two additional shifts come from the MIT-licensed sources at
+https://github.com/Ranbaixin/tribonacci-shift-complexity/tree/c6775483e5bb3b098081a65359f508db0311cdec
 The Lean output preserves its Apache-2.0 contribution header. See README.md for scope.
 """
 # MIT License
@@ -36,12 +38,15 @@ import sys
 
 
 SHIFTS = tuple(range(33)) + (33, 34, 43, 45, 80, 82)
+SHIFTS_41 = tuple(sorted((*SHIFTS, 44, 81)))
 SUBST = {"a": "ab", "b": "ac", "c": "a"}
 DIGIT = {None: 0, "a": 1, "b": 2, "c": 3}
 
 # SHA-256 of the sorted sha256sum lines for the selected Git blobs at
 # 2877a05ab491dc61466bebbff7a8e7aa06017a34. This value never feeds the algorithm.
 EXPECTED = "097fba053fb186100de1e941ae54efe2846585cf22ee9909dd286a2d44ed0f26"
+# The extended target adds the documented ports for shifts 44 and 81 to those same files.
+EXPECTED_41 = "3dbb35ef1f1580a2f3a9ea1bfe34aca43ed2c8a801b71db454095e4e4003c2b5"
 
 
 class ReplayError(Exception):
@@ -79,7 +84,7 @@ def expand(word: str) -> str:
 
 def windows_for(shift: int):
     """Enumerate reachable windows in discovery order, reading 0 before 1."""
-    require(shift in SHIFTS, "The replay covers only the 39 pinned shifts.")
+    require(shift in SHIFTS_41, "Shift outside the two fixed certificate sets.")
     width = shift + 1
     prefix = "a"
     depth = 0
@@ -257,13 +262,13 @@ def wrap(line: str) -> str:
 def render(c: Certificate) -> bytes:
     """The same Lean proof template is instantiated exactly once per selected shift."""
     k, w, n = c.shift, len(c.windows), c.live
-    require(k in SHIFTS, "Unexpected shift.")
+    require(k in SHIFTS_41, "Unexpected shift.")
     def words(rows):
         return ",\n    ".join(lean_list(word) for word in rows)
 
     # Lean 4.36's compiler reaches the default recursion limit on the
-    # 167-row literal for shift 82. Use two contiguous, zero-based lookups.
-    if k == 82:
+    # 167-row literal for shift 82. The port of shift 81 uses the same split.
+    if k in (81, 82):
         mid = w // 2
         lookup = f"""private def earlyWindows : List (List Letter) :=
   [{words(c.windows[:mid])}]
@@ -351,9 +356,12 @@ end Tribonacci.Shift{k}
     return "\n".join(map(wrap, text.split("\n"))).encode("utf-8")
 
 
-def generate():
+def generate(mode: int = 39):
+    require(mode in (39, 41), "Choose mode 39 or 41.")
+    shifts = SHIFTS if mode == 39 else SHIFTS_41
+    expected = EXPECTED if mode == 39 else EXPECTED_41
     files, stats = {}, []
-    for shift in SHIFTS:
+    for shift in shifts:
         c = certificate(shift)
         body = render(c)
         files[f"Shift{shift}.lean"] = body
@@ -362,8 +370,8 @@ def generate():
     manifest = "".join(f"{sha256(files[name]).hexdigest()}  {name}\n"
                        for name in sorted(files)).encode("ascii")
     actual = sha256(manifest).hexdigest()
-    require(len(files) == 39 and actual == EXPECTED,
-            f"Recomputed manifest {actual} differs from baseline {EXPECTED}.")
+    require(len(files) == mode and actual == expected,
+            f"Recomputed manifest {actual} differs from baseline {expected}.")
     return files, stats, manifest
 
 
@@ -401,12 +409,14 @@ def write(directory: Path, expected: dict[str, bytes]) -> None:
 
 def main() -> int:
     parser = argparse.ArgumentParser(
-        description="Rebuild or check the 39 fixed Tribonacci shift certificates.",
+        description="Rebuild or check a fixed set of Tribonacci shift certificates.",
         allow_abbrev=False,
     )
+    parser.add_argument("--mode", choices=("39", "41"), default="39",
+                        help="use the original 39 files (default) or add shifts 44 and 81")
     action = parser.add_mutually_exclusive_group(required=True)
     action.add_argument("--output", type=Path, metavar="DIR",
-                        help="write 39 files to a new or empty directory")
+                        help="write the selected files to a new or empty directory")
     action.add_argument("--check", type=Path, metavar="DIR",
                         help="compare Shift*.lean in place without writing")
     action.add_argument("--manifest", action="store_true",
@@ -415,7 +425,7 @@ def main() -> int:
                         help="print the cost table as tab-separated values")
     args = parser.parse_args()
     try:
-        files, stats, manifest = generate()
+        files, stats, manifest = generate(int(args.mode))
         if args.manifest:
             sys.stdout.buffer.write(manifest)
         elif args.stats:
@@ -427,7 +437,7 @@ def main() -> int:
                 write(args.output, files)
             else:
                 check(args.check, files)
-            print(f"Verified {len(files)} files. Manifest SHA-256 {EXPECTED}")
+            print(f"Verified {len(files)} files. Manifest SHA-256 {sha256(manifest).hexdigest()}")
         return 0
     except (ReplayError, OSError) as error:
         print(f"Replay failed: {error}", file=sys.stderr)
