@@ -1,0 +1,417 @@
+[
+  {
+    "URL": "https://github.com/Ranbaixin/tribonacci-shift-complexity/tree/39effc94c79cf8218fb2514ee0cf3827a934e4cc/results/fibonacci-msd",
+    "author": [
+      {
+        "literal": "Ranbaixin"
+      }
+    ],
+    "id": "Ranbaixin39effc94c79c",
+    "note": "Lean 4 formalization. Git revision 39effc94c79cf8218fb2514ee0cf3827a934e4cc",
+    "publisher": "GitHub",
+    "title": "Common suffixes and the exact state complexity of Fibonacci shifts",
+    "type": "software",
+    "version": "5.3.1-rc.6ce9554bc0"
+  },
+  {
+    "URL": "https://github.com/Ranbaixin/tribonacci-shift-complexity/tree/ede20e6a9c08dd05a027da039ea859802c85f6d4/results/fibonacci-nine",
+    "author": [
+      {
+        "literal": "Ranbaixin"
+      }
+    ],
+    "id": "Ranbaixinede20e6a9c08",
+    "note": "Lean 4 formalization. Git revision ede20e6a9c08dd05a027da039ea859802c85f6d4",
+    "publisher": "GitHub",
+    "title": "The zero-extended state complexity of Fibonacci shifts has least linear dimension nine",
+    "type": "software",
+    "version": "5.3.4-rc.ec0e63518a"
+  },
+  {
+    "URL": "https://github.com/Ranbaixin/tribonacci-shift-complexity/tree/3ecc8af29d8cb07049d3b1058da9cb42ffe9fbab/results/fibonacci-ring",
+    "author": [
+      {
+        "literal": "Ranbaixin"
+      }
+    ],
+    "id": "Ranbaixin3ecc8af29d8c",
+    "note": "Lean 4 formalization. Git revision 3ecc8af29d8cb07049d3b1058da9cb42ffe9fbab",
+    "publisher": "GitHub",
+    "title": "Linear dimensions six and nine for the state complexity of Fibonacci shifts",
+    "type": "software",
+    "version": "5.5.0-rc.12f8042438"
+  },
+  {
+    "URL": "https://github.com/Ranbaixin/tribonacci-shift-complexity/tree/4519c5a357499249b727accfb11424924063e07b/results/fib-distribution",
+    "author": [
+      {
+        "literal": "Ranbaixin"
+      }
+    ],
+    "id": "Ranbaixin4519c5a35749",
+    "note": "Lean 4 formalization. Git revision 4519c5a357499249b727accfb11424924063e07b",
+    "publisher": "GitHub",
+    "title": "The distribution of state counts for shifts of the Fibonacci word",
+    "type": "software",
+    "version": "5.5.0-rc.c0e53aa7ae"
+  },
+  {
+    "URL": "https://github.com/Ranbaixin/tribonacci-shift-complexity/tree/91e939f73808391b7521237fceb88a0fe1583f18/results/fibonacci-prefix",
+    "author": [
+      {
+        "literal": "Ranbaixin"
+      }
+    ],
+    "id": "Ranbaixin91e939f73808",
+    "note": "Lean 4 formalization. Git revision 91e939f73808391b7521237fceb88a0fe1583f18",
+    "publisher": "GitHub",
+    "title": "Exact counts and sums for Fibonacci shifts up to any cutoff",
+    "type": "software",
+    "version": "5.5.0-rc.b5e64f1c1a"
+  },
+  {
+    "URL": "https://github.com/Ranbaixin/tribonacci-shift-complexity/tree/333ed3351e4d861eb4aee74f33034c6c95802286/results/fib-threshold",
+    "author": [
+      {
+        "literal": "Ranbaixin"
+      }
+    ],
+    "id": "Ranbaixin333ed3351e4d",
+    "note": "Lean 4 formalization. Git revision 333ed3351e4d861eb4aee74f33034c6c95802286",
+    "publisher": "GitHub",
+    "title": "Linear dimensions of Fibonacci shift counts over commutative semirings",
+    "type": "software",
+    "version": "5.5.0-rc.ddd46ab7de"
+  },
+  {
+    "URL": "https://github.com/Ranbaixin/tribonacci-shift-complexity/tree/5bd53a7a0236dd1152188a89e456fd9d1bf91b8f",
+    "author": [
+      {
+        "literal": "Ranbaixin"
+      }
+    ],
+    "id": "Ranbaixin5bd53a7a0236",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          20
+        ]
+      ]
+    },
+    "note": "Lean 4 formalization. Git revision 5bd53a7a0236dd1152188a89e456fd9d1bf91b8f",
+    "publisher": "GitHub",
+    "title": "Exact state complexity of the first 33 shifts of the Tribonacci word",
+    "type": "software",
+    "version": "v1.0.0"
+  },
+  {
+    "URL": "https://github.com/Ranbaixin/tribonacci-shift-complexity/tree/5282d57149639e2db2e5039d5873de0f95c7e12f/results/six-shifts",
+    "author": [
+      {
+        "literal": "Ranbaixin"
+      }
+    ],
+    "id": "Ranbaixin5282d5714963",
+    "note": "Lean 4 formalization. Git revision 5282d57149639e2db2e5039d5873de0f95c7e12f",
+    "publisher": "GitHub",
+    "title": "Six exact live-state counts for shifted Tribonacci words",
+    "type": "software",
+    "version": "5.6.0-rc.0846e03176"
+  },
+  {
+    "URL": "https://github.com/Ranbaixin/tribonacci-shift-complexity/tree/1d1e342657ac8c63e853f5c5dca45243c05b5412/results/multinacci",
+    "author": [
+      {
+        "literal": "Ranbaixin"
+      }
+    ],
+    "id": "Ranbaixin1d1e342657ac",
+    "note": "Lean 4 formalization. Git revision 1d1e342657ac8c63e853f5c5dca45243c05b5412",
+    "publisher": "GitHub",
+    "title": "State lower bounds for positive shifts of d-bonacci words",
+    "type": "software",
+    "version": "5.2.0-rc.b4439a44cf"
+  },
+  {
+    "URL": "https://github.com/Ranbaixin/tribonacci-shift-complexity/tree/135682b6be15213a688de9c9942d98e2bc820b4e/results/canonical",
+    "author": [
+      {
+        "literal": "Ranbaixin"
+      }
+    ],
+    "id": "Ranbaixin135682b6be15",
+    "note": "Lean 4 formalization. Git revision 135682b6be15213a688de9c9942d98e2bc820b4e",
+    "publisher": "GitHub",
+    "title": "A Tribonacci state lower bound using only canonical inputs",
+    "type": "software",
+    "version": "5.2.0-rc.93a5afa4bf"
+  },
+  {
+    "URL": "https://github.com/Ranbaixin/tribonacci-shift-complexity/tree/a2ecd828cee1056b0a303c5a78b7cdd9d0d0f26b/results/late",
+    "author": [
+      {
+        "literal": "Ranbaixin"
+      }
+    ],
+    "id": "Ranbaixina2ecd828cee1",
+    "note": "Lean 4 formalization. Git revision a2ecd828cee1056b0a303c5a78b7cdd9d0d0f26b",
+    "publisher": "GitHub",
+    "title": "The last distinguishing suffix length for equal phases of shifted d-bonacci words",
+    "type": "software",
+    "version": "5.6.0-rc.c6ef3940e0"
+  },
+  {
+    "URL": "https://github.com/Ranbaixin/tribonacci-shift-complexity/tree/655e9385823f5ac940350f0828510bb4e4028d7c/results/positive-canonical",
+    "author": [
+      {
+        "literal": "Ranbaixin"
+      }
+    ],
+    "id": "Ranbaixin655e9385823f",
+    "note": "Lean 4 formalization. Git revision 655e9385823f5ac940350f0828510bb4e4028d7c",
+    "publisher": "GitHub",
+    "title": "Positive canonical inputs preserve the state complexity of shifted d-bonacci words",
+    "type": "software",
+    "version": "5.3.3-rc.1e71f97454"
+  },
+  {
+    "URL": "https://github.com/Ranbaixin/tribonacci-shift-complexity/tree/9ea6455fc12758402cbd674c97f15051b246ad48/results/phase-probes",
+    "author": [
+      {
+        "literal": "Ranbaixin"
+      }
+    ],
+    "id": "Ranbaixin9ea6455fc127",
+    "note": "Lean 4 formalization. Git revision 9ea6455fc12758402cbd674c97f15051b246ad48",
+    "publisher": "GitHub",
+    "title": "Classifying all single-suffix phase tests for shifted d-bonacci words",
+    "type": "software",
+    "version": "5.5.0-rc.c374ddbca5"
+  },
+  {
+    "URL": "https://github.com/Ranbaixin/tribonacci-shift-complexity/tree/2fccc19a4596fc4ec72d0cefc23daa53bcc01ca3/results/shift-checkpoints",
+    "author": [
+      {
+        "literal": "Ranbaixin"
+      }
+    ],
+    "id": "Ranbaixin2fccc19a4596",
+    "note": "Lean 4 formalization. Git revision 2fccc19a4596fc4ec72d0cefc23daa53bcc01ca3",
+    "publisher": "GitHub",
+    "title": "Two exact shifts and a place-value bound for d-bonacci words",
+    "type": "software",
+    "version": "5.5.0-rc.590fb20fc8"
+  },
+  {
+    "URL": "https://github.com/Ranbaixin/tribonacci-shift-complexity/tree/34052ea4e96e071fc086a94aa5dbf58d905f59ea/results/factor",
+    "author": [
+      {
+        "literal": "Ranbaixin"
+      }
+    ],
+    "id": "Ranbaixin34052ea4e96e",
+    "note": "Lean 4 formalization. Git revision 34052ea4e96e071fc086a94aa5dbf58d905f59ea",
+    "publisher": "GitHub",
+    "title": "A quadratic lower bound for factor equality in binary automatic sequences",
+    "type": "software",
+    "version": "5.6.0-rc.9200425b98"
+  },
+  {
+    "URL": "https://github.com/Ranbaixin/tribonacci-shift-complexity/tree/d2c9dfe7c0ddcf791a863e443396fc201974911c/results/factor-profile",
+    "author": [
+      {
+        "literal": "Ranbaixin"
+      }
+    ],
+    "id": "Ranbaixind2c9dfe7c0dd",
+    "note": "Lean 4 formalization. Git revision d2c9dfe7c0ddcf791a863e443396fc201974911c",
+    "publisher": "GitHub",
+    "title": "A partition bound for factor equality in automatic sequences",
+    "type": "software",
+    "version": "5.3.1-rc.8a105be5e5"
+  },
+  {
+    "URL": "https://github.com/Ranbaixin/tribonacci-shift-complexity/tree/a1b3b43518e3854410e6395f62e6b143078d0b93/results/factor-lower",
+    "author": [
+      {
+        "literal": "Ranbaixin"
+      }
+    ],
+    "id": "Ranbaixina1b3b43518e3",
+    "note": "Lean 4 formalization. Git revision a1b3b43518e3854410e6395f62e6b143078d0b93",
+    "publisher": "GitHub",
+    "title": "Lower bounds for comparing factors of automatic sequences",
+    "type": "software",
+    "version": "5.5.0-rc.7fe6b535b9"
+  },
+  {
+    "URL": "https://github.com/Ranbaixin/tribonacci-shift-complexity/tree/54d9b85026a03c31fe3311bbf34faae5fda00fd1/results/factor-order",
+    "author": [
+      {
+        "literal": "Ranbaixin"
+      }
+    ],
+    "id": "Ranbaixin54d9b85026a0",
+    "note": "Lean 4 formalization. Git revision 54d9b85026a03c31fe3311bbf34faae5fda00fd1",
+    "publisher": "GitHub",
+    "title": "Fixed-base factor comparison beyond the maximum order of a permutation",
+    "type": "software",
+    "version": "5.5.0-rc.3b8f64b86b"
+  },
+  {
+    "URL": "https://github.com/Ranbaixin/tribonacci-shift-complexity/tree/96a5cb6ff763f8a93332e5f1712c3e413e3fc9a1/results/power-marker",
+    "author": [
+      {
+        "literal": "Ranbaixin"
+      }
+    ],
+    "id": "Ranbaixin96a5cb6ff763",
+    "note": "Lean 4 formalization. Git revision 96a5cb6ff763f8a93332e5f1712c3e413e3fc9a1",
+    "publisher": "GitHub",
+    "title": "Quartic state complexity of factor equality for periodic markers",
+    "type": "software",
+    "version": "5.5.0-rc.3653ec1141"
+  },
+  {
+    "URL": "https://github.com/Ranbaixin/tribonacci-shift-complexity/tree/e06be6d88465821465c95f816ecce19289cd8513/results/marker-exact",
+    "author": [
+      {
+        "literal": "Ranbaixin"
+      }
+    ],
+    "id": "Ranbaixine06be6d88465",
+    "note": "Lean 4 formalization. Git revision e06be6d88465821465c95f816ecce19289cd8513",
+    "publisher": "GitHub",
+    "title": "Exact state counts for factor equality in a periodic sequence",
+    "type": "software",
+    "version": "5.5.0-rc.299004635d"
+  },
+  {
+    "URL": "https://github.com/Ranbaixin/tribonacci-shift-complexity/tree/834818f726cb638a1648ba3bae0c3016ae3e0ad4/results/factor-palette",
+    "author": [
+      {
+        "literal": "Ranbaixin"
+      }
+    ],
+    "id": "Ranbaixin834818f726cb",
+    "note": "Lean 4 formalization. Git revision 834818f726cb638a1648ba3bae0c3016ae3e0ad4",
+    "publisher": "GitHub",
+    "title": "Transversal partitions force large factor-equality automata",
+    "type": "software",
+    "version": "5.5.0-rc.5179c86f6f"
+  },
+  {
+    "URL": "https://github.com/Ranbaixin/tribonacci-shift-complexity/tree/dc10de79c4f2e589aca7cfc2709cca9898e381b9/results/factor-tables",
+    "author": [
+      {
+        "literal": "Ranbaixin"
+      }
+    ],
+    "id": "Ranbaixindc10de79c4f2",
+    "note": "Lean 4 formalization. Git revision dc10de79c4f2e589aca7cfc2709cca9898e381b9",
+    "publisher": "GitHub",
+    "title": "Longest row overlaps and factor equality at prescribed widths",
+    "type": "software",
+    "version": "5.6.0-rc.a32f283e84"
+  },
+  {
+    "URL": "https://github.com/Ranbaixin/tribonacci-shift-complexity/tree/31485ba5e62dae3602db21609ec5a418151ad12c/results/factor-masks",
+    "author": [
+      {
+        "literal": "Ranbaixin"
+      }
+    ],
+    "id": "Ranbaixin31485ba5e62d",
+    "note": "Lean 4 formalization. Git revision 31485ba5e62dae3602db21609ec5a418151ad12c",
+    "publisher": "GitHub",
+    "title": "Sharp position tests for a promised occurrence",
+    "type": "software",
+    "version": "5.5.0-rc.e3f0405af6"
+  },
+  {
+    "URL": "https://github.com/Ranbaixin/tribonacci-shift-complexity/tree/a3d2bb79866b1608be26adcc9d057c3e555aa4d4/results/marker-widths",
+    "author": [
+      {
+        "literal": "Ranbaixin"
+      }
+    ],
+    "id": "Ranbaixina3d2bb79866b",
+    "note": "Lean 4 formalization. Git revision a3d2bb79866b1608be26adcc9d057c3e555aa4d4",
+    "publisher": "GitHub",
+    "title": "When boundary layers determine the cost of factor equality for periodic markers",
+    "type": "software",
+    "version": "5.5.0-rc.84860b82e1"
+  },
+  {
+    "URL": "https://github.com/Ranbaixin/tribonacci-shift-complexity/tree/176f0ee3dc47337d934a1363215ab21042bfef7d/results/edge-periods",
+    "author": [
+      {
+        "literal": "Ranbaixin"
+      }
+    ],
+    "id": "Ranbaixin176f0ee3dc47",
+    "note": "Lean 4 formalization. Git revision 176f0ee3dc47337d934a1363215ab21042bfef7d",
+    "publisher": "GitHub",
+    "title": "A sharp onset bound for exact-length state equivalence",
+    "type": "software",
+    "version": "5.5.0-rc.2bc9030761"
+  },
+  {
+    "URL": "https://github.com/Ranbaixin/tribonacci-shift-complexity/tree/9d36bdc1b813ad7b08b1f2df49d51a4378a655d6/results/layer-cycles",
+    "author": [
+      {
+        "literal": "Ranbaixin"
+      }
+    ],
+    "id": "Ranbaixin9d36bdc1b813",
+    "note": "Lean 4 formalization. Git revision 9d36bdc1b813ad7b08b1f2df49d51a4378a655d6",
+    "publisher": "GitHub",
+    "title": "Repeated relations and permutation periods of uniform substitutions",
+    "type": "software",
+    "version": "5.6.0-rc.65d55c543d"
+  },
+  {
+    "URL": "https://github.com/Ranbaixin/tribonacci-shift-complexity/tree/f8373ce5d03797aa3504b903ff6aa6bb87b5d551/results/layer-solver",
+    "author": [
+      {
+        "literal": "Ranbaixin"
+      }
+    ],
+    "id": "Ranbaixinf8373ce5d037",
+    "note": "Lean 4 formalization. Git revision f8373ce5d03797aa3504b903ff6aa6bb87b5d551",
+    "publisher": "GitHub",
+    "title": "Computing the exact orbit of coded block relations",
+    "type": "software",
+    "version": "5.5.0-rc.aeb5c3d0eb"
+  },
+  {
+    "URL": "https://github.com/Ranbaixin/tribonacci-shift-complexity/tree/752829cd9c26cd2d26ca797dbad7e5b0ee9ed19b/results/layer-checkpoints",
+    "author": [
+      {
+        "literal": "Ranbaixin"
+      }
+    ],
+    "id": "Ranbaixin752829cd9c26",
+    "note": "Lean 4 formalization. Git revision 752829cd9c26cd2d26ca797dbad7e5b0ee9ed19b",
+    "publisher": "GitHub",
+    "title": "Period costs and permutation columns for coded uniform substitutions",
+    "type": "software",
+    "version": "5.5.0-rc.e71c6c5ab2"
+  },
+  {
+    "URL": "https://github.com/Ranbaixin/tribonacci-shift-complexity/tree/56c35d8a8bb03e458a2beb24ba290d71daf318e6/results/prime-oscillation",
+    "author": [
+      {
+        "literal": "Ranbaixin"
+      }
+    ],
+    "id": "Ranbaixin56c35d8a8bb0",
+    "note": "Lean 4 formalization. Git revision 56c35d8a8bb03e458a2beb24ba290d71daf318e6",
+    "publisher": "GitHub",
+    "title": "Dyadic oscillation of a sum of maximal prime powers",
+    "type": "software",
+    "version": "5.5.0-rc.dc1fe78f79"
+  }
+]
