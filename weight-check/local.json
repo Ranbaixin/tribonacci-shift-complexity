@@ -1,0 +1,11 @@
+{
+  "challenge_module": "WeightChallenge",
+  "solution_module": "AdditionalShifts",
+  "theorem_names": ["Tribonacci.six_additional_shifts"],
+  "definition_names": [],
+  "permitted_axioms": ["propext", "Classical.choice", "Quot.sound"],
+  "external_kernels": {
+    "con-ron": ["con-ron", "--verified", "--jobs=1"],
+    "nanoda": ["nanoda_bin"]
+  }
+}
