@@ -11,6 +11,8 @@ The table gives every exact value for $0 \le c \le 32$. In particular, increasin
 | 16–23 | 26, 29, 28, 31, 31, 33, 35, 36 |
 | 24–32 | 37, 35, 34, 29, 37, 35, 37, 37, 41 |
 
+**Further shifts.** With the same input and counting conventions, shifts 33, 34, 43, 45, 80 and 82 require exactly 37, 44, 55, 55, 78 and 60 live states, respectively. See the [six statements and proofs](https://github.com/Ranbaixin/discrete-theory-proofs/blob/0decb16cb67d56d0f2a0b4017d29713504a1bdb9/TARGETS.md#componentst3r) or use `components/T3R` in the [d-bonacci release](https://github.com/Ranbaixin/discrete-theory-proofs/releases/tag/dbonacci-shifts-v1.0.0). The same release includes the original 33 cases in `components/TRI33`.
+
 The upper bound keeps a length-$c+1$ factor window. Reading a digit substitutes the window and moves to the indicated child of its first letter. An induction on the remaining input relates the last output to a position in an iterate of the substitution. The certificate checks the quotient map from reachable windows to machine states. For the lower bound, each state of the completed machine has an access word and a distinct tuple of outputs on a finite list of suffixes. Any competing machine must distinguish the same access words. The Lean proof checks the finite data and both arguments. The Python generator is provided to reproduce the data.
 
 ## Replaying the proof
