@@ -56,8 +56,10 @@ sources:
   authors:
   - Xiao Yichen
   relationship: background
-  note: Section 5.1 gives a stronger asymptotic maximum at widths at least two. This
-    software does not formalize that estimate.
+  note: Section 2.2 gives the odd-input case of the dilation inequality. The Lean
+    statement covers all positive integers and charges zero for a maximal prime
+    power equal to 2. Section 5.1 gives a stronger asymptotic maximum at fixed
+    widths at least two. This software does not formalize that asymptotic.
 automation:
   methods:
   - method: agent
@@ -65,7 +67,7 @@ automation:
     models:
     - OpenAI GPT-6 family
     prompting_notes: Development of the mathematics, Lean implementation, separate
-      reviews, testing and preparation of the proof supplement.
+      reviews, testing, preparation of the proof supplement and revision of its citations.
   - method: agent
     models:
     - DeepSeek Flash
@@ -89,6 +91,15 @@ status:
     block certificates. The three permutation-column results do not assume them. No
     priority claim.
 related_formalizations:
+- id: https://github.com/Ranbaixin/tribonacci-shift-complexity/tree/752829cd9c26cd2d26ca797dbad7e5b0ee9ed19b/results/layer-checkpoints
+  relationship: supersedes
+  note: This revision updates the citations, provenance and verification workflow. All seven statements and their Lean proofs are unchanged.
+- id: https://github.com/LeanPool/lean-pool/tree/7543caefc8a278ea40cdd9ba779141584cbcd1ee/LeanPool/LayerRelations
+  relationship: other
+  note: The Lean Pool port combines counterparts of these seven statements with earlier results on layer relations. The present Lake project does not import the port.
+- id: https://github.com/Ranbaixin/discrete-theory-proofs/tree/0ff426471a3b53d3d51711ce8bd4a38f14ac179f/components/T22
+  relationship: other
+  note: The factor-comparisons software collection distributes the earlier project with the same proof inputs.
 - id: https://github.com/Ranbaixin/tribonacci-shift-complexity/tree/9d36bdc1b813ad7b08b1f2df49d51a4378a655d6/results/layer-cycles
   relationship: builds-on
   note: Sixteen unchanged modules up to LayerOrbit. The challenge in the present,
