@@ -38,9 +38,14 @@
       "identifier": "https://aixiv.online/pdf/2612.10256v2",
       "relation": "references",
       "resource_type": "publication"
+    },
+    {
+      "identifier": "https://aixiv.online/pdf/2612.10256v3",
+      "relation": "references",
+      "resource_type": "publication"
     }
   ],
   "title": "Period costs and permutation columns for coded uniform substitutions",
   "upload_type": "software",
-  "version": "5.5.0-rc.e71c6c5ab2"
+  "version": "6.0.0-rc.2"
 }

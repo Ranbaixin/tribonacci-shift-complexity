@@ -140,12 +140,27 @@ pair graph yields just one relation.
 The Lean argument uses inclusion of relations directly.
 
 The totient weight is the function $\ell'$ studied by Jean-Louis
-Nicolas. Xiao Yichen's preprint, Section 5.1, gives the stronger
-asymptotic formula $\log\max R\sim\sqrt{n\log n}$ for the maximum
-over systems of a fixed width at least two, without requiring a
-permutation column. The present proofs concern
-explicit bounds for individual systems and the numerical implication.
-They do not formalize that asymptotic formula. The related
+Nicolas. In *Short alphabets for prescribed periods*, v2, Section 2.2
+uses the odd-input cost $F$. In v3 the cost $C_0$ agrees with our $w$
+on every positive integer. A maximal prime power equal to 2 contributes
+zero, while 4 contributes 2. Equation (3) in Section 2.2 of v3 is
+equivalent to `weight_dilate`. Its right side $x\max(1,C_0(y))$ is at
+least one, so taking the maximum with one on the left changes nothing.
+
+The preprint uses $L$ for our least period $P$, not for the order of
+the chosen column. For $n\ge 2$, the proof of Theorem 10 in Section 5.2
+of v3 gives $C_0(P)\le n-1$ without assuming a permutation column.
+The maximum $R_k(n)$ there ranges over systems of width $k\ge 2$ with
+a fixed start $T_0(z)=z$ and no reachability requirement. It counts
+the maximum of $b+P$, where $b$ is the onset of periodicity.
+The paper proves $\log R_k(n)\sim\sqrt{n\log n}$ for fixed $k\ge 2$.
+
+Our unconditional system bounds use a permutation column and allow
+width one. They require no fixed start. They include divisibility
+by the order of the chosen column. The separate implication from
+`HasBlocks` is conditional. The general cost bound and the asymptotic
+maximum of Theorem 10 are outside the scope of this formalization.
+The related
 [solver](https://github.com/Ranbaixin/tribonacci-shift-complexity/tree/f8373ce5d03797aa3504b903ff6aa6bb87b5d551/results/layer-solver)
 computes exact repetition data using the same foundation.
 
@@ -154,10 +169,15 @@ computes exact repetition data using the same foundation.
 * François Nicolas, Yuri Pritykin. [On uniformly recurrent morphic sequences](https://doi.org/10.1142/S0129054109006966). Section 4.1, Lemmas 11 and 12, Question 13 and the proof of Theorem 19. We specialize the layer count problem to a bijective column and give an additional conditional estimate.
 * Jean-Louis Nicolas. [Comparaison des ordres maximaux dans les groupes GL(n, Z) et Sₙ](https://doi.org/10.4064/aa96-2-6). The same totient weight occurs in the study of orders of integral matrices.
 * Stefan Kiefer, Andrew Ryzhikov. [The complexity of computing the period and the exponent of a digraph](https://arxiv.org/abs/2408.05762v2). After Example 1.2, the description of the period by component cycle lengths gives another way to derive divisibility from the pair graph.
-* Xiao Yichen. [Short alphabets for prescribed periods of coded substitutions and the cost of one-bit comparisons](https://aixiv.online/pdf/2612.10256v2). Section 5.1 gives a stronger asymptotic maximum at widths at least two. This software does not formalize that estimate.
+* Xiao Yichen. [Short alphabets for prescribed periods of coded substitutions and the cost of one-bit comparisons](https://aixiv.online/pdf/2612.10256v2). Section 2.2 gives the odd-input case of the dilation inequality. Section 5.1 gives a stronger asymptotic maximum at fixed widths at least two. This software does not formalize that asymptotic.
+* Xiao Yichen. [Short alphabets for prescribed periods of coded substitutions and the cost of one-bit comparisons](https://aixiv.online/pdf/2612.10256v3). Section 2.2, equation (3), gives the same dilation bound on all positive integers. The proof of Theorem 10 in Section 5.2 bounds the cost of the least period for n at least two without a permutation column hypothesis. Its maximum counts labelled relations with a fixed start and width at least two.
 
 ## Related formalizations
 
+* [Previous documentation](https://github.com/Ranbaixin/tribonacci-shift-complexity/tree/e8ee36a12724e906a16b9bc6aedd13f3cd6ce136/results/layer-checkpoints). The earlier documentation revision cites v2. This edition adds the comparison with v3. The seven statements and their proofs are identical.
+* [Earlier project](https://github.com/Ranbaixin/tribonacci-shift-complexity/tree/752829cd9c26cd2d26ca797dbad7e5b0ee9ed19b/results/layer-checkpoints). This revision updates the citations, provenance and verification workflow. All seven statements and their Lean proofs are unchanged.
+* [Lean Pool port](https://github.com/LeanPool/lean-pool/tree/7543caefc8a278ea40cdd9ba779141584cbcd1ee/LeanPool/LayerRelations). The Lean Pool port combines counterparts of these seven statements with earlier results on layer relations. The present Lake project does not import the port.
+* [Software release](https://github.com/Ranbaixin/discrete-theory-proofs/tree/0ff426471a3b53d3d51711ce8bd4a38f14ac179f/components/T22). The factor-comparisons software collection distributes the earlier project with the same proof inputs.
 * [tribonacci-shift-complexity / layer-cycles at 9d36bdc1b8](https://github.com/Ranbaixin/tribonacci-shift-complexity/tree/9d36bdc1b813ad7b08b1f2df49d51a4378a655d6/results/layer-cycles). Sixteen unchanged modules up to LayerOrbit. The challenge in the present, separate Lake project has seven different targets.
 * [tribonacci-shift-complexity / layer-solver at f8373ce5d0](https://github.com/Ranbaixin/tribonacci-shift-complexity/tree/f8373ce5d03797aa3504b903ff6aa6bb87b5d551/results/layer-solver). The solver shares the sixteen input modules. No solver code is needed here.
 * [tribonacci-shift-complexity / edge-periods at 176f0ee3dc](https://github.com/Ranbaixin/tribonacci-shift-complexity/tree/176f0ee3dc47337d934a1363215ab21042bfef7d/results/edge-periods). Revision with the same counting ingredients as the earlier edge result.
@@ -174,8 +194,8 @@ The script checks SHA256, builds `LayerSolution`, replays all 28 solution module
 
 The seven controls omit the maxima in the dilation inequality, strengthen a cost bound, remove the weight, certificate or permutation hypotheses, reverse divisibility and remove the transient term. These are tests of proof types only.
 
-Comparator checks the [listed targets](comparator.json) separately. The summary in [VALIDATION.json](VALIDATION.json) records the local comparison using the Lean kernel, con-ron in verified mode and NanoDa. The [pinned workflow](https://github.com/PalomarRegistry/PalomarSubmission/tree/44e9b92236abf993fa0e97c7d01046bd661a8d61) is for a mechanical check. A successful check alone confers no registry entry.
+Comparator checks the [listed targets](comparator.json) separately. The summary in [VALIDATION.json](VALIDATION.json) records the local comparison using the Lean kernel, con-ron in verified mode and NanoDa. The [pinned workflow](https://github.com/PalomarRegistry/PalomarSubmission/tree/e6254aed82dfc3bace3b4a7109c2c29a1cca56e8) is for a mechanical check. A successful check alone confers no registry entry.
 
 ## Credits and license
 
-Ranbaixin is the project author and responsible maintainer. OpenAI Codex helped develop the mathematics and Lean proofs, check the sources and prepare the software. Separate Codex sessions reviewed the proofs and statements. DeepSeek Flash and MiMo assisted earlier work in the wider project. No model output is a proof premise. The software carries the MIT license. Dependencies and cited works retain their respective rights. No claim of priority or journal peer review is made.
+Ranbaixin directs and maintains the software project and selects results for release. OpenAI Codex developed the mathematical arguments and Lean proofs, checked sources and prepared the software and this documentation update. Separate Codex sessions reviewed the proofs and statements. DeepSeek Flash and MiMo assisted earlier work in the wider project. No model output is a proof premise. The software carries the MIT license. Dependencies and cited works retain their respective rights. No claim of priority or journal peer review is made.

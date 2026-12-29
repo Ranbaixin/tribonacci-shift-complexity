@@ -11,7 +11,7 @@ abstract: Count the distinct labelled equality relations on n letters induced by
   conditional theorem gives the same asymptotic inequality given numerical block certificates
   for the least period. We prove three arithmetic lemmas including a dilation bound
   and the implication from certificates to cost.
-version: 5.5.0-rc.e71c6c5ab2
+version: 6.0.0-rc.2
 authors:
 - family-names: Ranbaixin
 license: MIT
@@ -51,6 +51,13 @@ references:
   title: Short alphabets for prescribed periods of coded substitutions and the cost
     of one-bit comparisons
   url: https://aixiv.online/pdf/2612.10256v2
+  authors:
+  - family-names: Xiao
+    given-names: Yichen
+- type: article
+  title: Short alphabets for prescribed periods of coded substitutions and the cost
+    of one-bit comparisons
+  url: https://aixiv.online/pdf/2612.10256v3
   authors:
   - family-names: Xiao
     given-names: Yichen

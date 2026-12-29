@@ -2,17 +2,17 @@ name: Period costs and permutation columns for coded uniform substitutions prefl
 'on':
   push:
     branches:
-    - research/v55-preflight-layer-checkpoints
+    - research/v60-layer-checkpoints-dilation
 permissions:
   contents: read
 jobs:
   mechanical:
-    uses: PalomarRegistry/PalomarSubmission/.github/workflows/submission.yml@44e9b92236abf993fa0e97c7d01046bd661a8d61
+    uses: PalomarRegistry/PalomarSubmission/.github/workflows/submission.yml@e6254aed82dfc3bace3b4a7109c2c29a1cca56e8
     with:
       repository: ${{ github.repository }}
       commit: ${{ github.sha }}
-      pipeline_commit: 44e9b92236abf993fa0e97c7d01046bd661a8d61
-      request_id: 771cbeb3691a
+      pipeline_commit: e6254aed82dfc3bace3b4a7109c2c29a1cca56e8
+      request_id: 1f7263bd475a
       mode: full
       execution_profile: palomar-standard-v1
       options: '{"authorization_relationship": "I am a responsible author or maintainer",
